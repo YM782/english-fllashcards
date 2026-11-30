@@ -49,7 +49,7 @@
     <div class="prompt-label">中文句子 · CHINESE</div>
     <div class="chinese-prompt" id="chinesePrompt"></div>
     <p class="situation" id="situation"></p>
-    <div class="prompt-label">本题重点词汇 · KEY WORDS</div>
+    <button class="primary-btn" id="listenWordBtn" type="button" hidden style="margin:12px 0">🔊 播放美式语音</button><div class="prompt-label" id="vocabHeading">本题重点词汇 · KEY WORDS</div>
     <div class="vocab-list" id="vocabList"></div>
     <div class="structure" id="structureTip"></div>
    </section>
@@ -86,40 +86,40 @@
 'use strict';
 const lessons = [
  {id:1,title:'餐厅点餐',subtitle:'从看菜单到结账，完整体验美国餐厅对话。',emoji:'🍔',questions:[
-  {zh:'请问，我可以看看菜单吗？',en:'Could I see the menu please',situation:'场景：刚在餐厅坐下，向服务员要菜单。',focus:[['menu','/ˈmɛnju/','菜单']],structure:'句型：Could I + 动词原形……？礼貌地提出请求。',tip:'Could I see…? 是礼貌请求；please 可以放在句尾。'},
-  {zh:'你有什么推荐的吗？',en:'What do you recommend',situation:'场景：看完菜单后，想听听服务员的建议。',focus:[['recommend','/ˌrɛkəˈmɛnd/','推荐；建议']],structure:'句型：What do you + 动词原形？用来询问对方的建议。',tip:'recommend 后面可以接食物、饮料或活动。'},
-  {zh:'我想要一个芝士汉堡和一杯可乐。',en:'I would like a cheeseburger and a Coke',situation:'场景：向服务员正式点餐。',focus:[['cheeseburger','/ˈtʃizˌbɝɡɚ/','芝士汉堡'],['Coke','/koʊk/','可乐'],['cheese','/tʃiz/','奶酪；芝士']],structure:'句型：I would like + 名词。比 I want 更礼貌。',tip:'would like 后面直接接你想要的东西；and 用来连接两样物品。'},
-  {zh:'请多加一点芝士。',en:'Can I get extra cheese please',situation:'场景：你想让汉堡多加一份芝士。',focus:[['extra','/ˈɛkstrə/','额外的；另外的'],['cheese','/tʃiz/','奶酪；芝士']],structure:'句型：Can I get + 名词？在餐厅点单非常常用。',tip:'extra 放在名词前面，表示额外的、多加的。'},
-  {zh:'你们接受信用卡吗？',en:'Do you accept credit cards',situation:'场景：准备结账，先确认能否刷卡。',focus:[['accept','/əkˈsɛpt/','接受'],['credit cards','/ˈkrɛdɪt ˌkɑrdz/','信用卡']],structure:'句型：Do you + 动词原形……？用于一般现在时提问。',tip:'credit card 是信用卡；复数形式 credit cards。'},
-  {zh:'当然，我们接受信用卡。',en:'Absolutely we accept credit cards',situation:'场景：服务员回答顾客的付款问题。',focus:[['Absolutely','/ˌæbsəˈluːtli/','当然；绝对地'],['accept','/əkˈsɛpt/','接受'],['credit cards','/ˈkrɛdɪt ˌkɑrdz/','信用卡']],structure:'Absolutely! 可以单独表示“当然！”；后面再补充完整回答。',tip:'Absolutely 常用于肯定回答，比简单的 yes 更有强调语气。'},
-  {zh:'我们有品尝套餐。',en:'We have a tasting menu',situation:'场景：服务员介绍餐厅提供的套餐。',focus:[['tasting','/ˈteɪstɪŋ/','品尝；品鉴'],['menu','/ˈmɛnju/','菜单']],structure:'tasting 放在名词前面作定语；tasting menu 指品尝套餐。',tip:'tasting 来自动词 taste；tasting menu 是餐厅常见的套餐形式。'},
-  {zh:'生菜可以，但请不要加番茄。',en:'Lettuce is fine but no tomato please',situation:'场景：点汉堡时告诉服务员你喜欢的配料。',focus:[['lettuce','/ˈlɛtɪs/','生菜']],structure:'A is fine, but no B, please. 表示接受 A，但不要 B。',tip:'lettuce 是生菜；no tomato 表示不要番茄。'}
+  {zh:'请问，我可以看看菜单吗？',en:'Could I see the menu please',chunks:['Could I','see','the menu','please'],situation:'场景：刚在餐厅坐下，向服务员要菜单。',focus:[['menu','/ˈmɛnju/','菜单']],structure:'句型：Could I + 动词原形……？礼貌地提出请求。',tip:'Could I see…? 是礼貌请求；please 可以放在句尾。'},
+  {zh:'你有什么推荐的吗？',en:'What do you recommend',chunks:['What do you','recommend'],situation:'场景：看完菜单后，想听听服务员的建议。',focus:[['recommend','/ˌrɛkəˈmɛnd/','推荐；建议']],structure:'句型：What do you + 动词原形？用来询问对方的建议。',tip:'recommend 后面可以接食物、饮料或活动。'},
+  {zh:'我想要一个芝士汉堡和一杯可乐。',en:'I would like a cheeseburger and a Coke',chunks:['I would like','a cheeseburger','and a Coke'],situation:'场景：向服务员正式点餐。',focus:[['cheeseburger','/ˈtʃizˌbɝɡɚ/','芝士汉堡'],['Coke','/koʊk/','可乐'],['cheese','/tʃiz/','奶酪；芝士']],structure:'句型：I would like + 名词。比 I want 更礼貌。',tip:'would like 后面直接接你想要的东西；and 用来连接两样物品。'},
+  {zh:'请多加一点芝士。',en:'Can I get extra cheese please',chunks:['Can I get','extra cheese','please'],situation:'场景：你想让汉堡多加一份芝士。',focus:[['extra','/ˈɛkstrə/','额外的；另外的'],['cheese','/tʃiz/','奶酪；芝士']],structure:'句型：Can I get + 名词？在餐厅点单非常常用。',tip:'extra 放在名词前面，表示额外的、多加的。'},
+  {zh:'你们接受信用卡吗？',en:'Do you accept credit cards',chunks:['Do you accept','credit cards'],situation:'场景：准备结账，先确认能否刷卡。',focus:[['accept','/əkˈsɛpt/','接受'],['credit cards','/ˈkrɛdɪt ˌkɑrdz/','信用卡']],structure:'句型：Do you + 动词原形……？用于一般现在时提问。',tip:'credit card 是信用卡；复数形式 credit cards。'},
+  {zh:'当然，我们接受信用卡。',en:'Absolutely we accept credit cards',chunks:['Absolutely','we accept','credit cards'],situation:'场景：服务员回答顾客的付款问题。',focus:[['Absolutely','/ˌæbsəˈluːtli/','当然；绝对地'],['accept','/əkˈsɛpt/','接受'],['credit cards','/ˈkrɛdɪt ˌkɑrdz/','信用卡']],structure:'Absolutely! 可以单独表示“当然！”；后面再补充完整回答。',tip:'Absolutely 常用于肯定回答，比简单的 yes 更有强调语气。'},
+  {zh:'我们有品尝套餐。',en:'We have a tasting menu',chunks:['We have','a tasting menu'],situation:'场景：服务员介绍餐厅提供的套餐。',focus:[['tasting','/ˈteɪstɪŋ/','品尝；品鉴'],['menu','/ˈmɛnju/','菜单']],structure:'tasting 放在名词前面作定语；tasting menu 指品尝套餐。',tip:'tasting 来自动词 taste；tasting menu 是餐厅常见的套餐形式。'},
+  {zh:'生菜可以，但请不要加番茄。',en:'Lettuce is fine but no tomato please',chunks:['Lettuce is fine','but','no tomato','please'],situation:'场景：点汉堡时告诉服务员你喜欢的配料。',focus:[['lettuce','/ˈlɛtɪs/','生菜']],structure:'A is fine, but no B, please. 表示接受 A，但不要 B。',tip:'lettuce 是生菜；no tomato 表示不要番茄。'}
  ]},
  {id:2,title:'日常交流',subtitle:'问问题、表达观点、谈感受，让对话自然继续。',emoji:'💬',questions:[
   {zh:'我可以问你一个问题吗？',en:'Can I ask you a question',situation:'场景：想向朋友请教一件事情。',focus:[['ask','/æsk/','问；询问；请求']],structure:'句型：Can I + 动词原形……？表示“我可以……吗？”',tip:'ask someone a question = 问某人一个问题。'},
-  {zh:'我有几个问题。',en:'I have several questions',situation:'场景：上课或开会时准备提问。',focus:[['several','/ˈsɛvərəl/','几个；若干']],structure:'several + 可数名词复数。',tip:'question 是问题；多个问题要用 questions。'},
+  {zh:'我有几个问题。',en:'I have several questions',chunks:['I have','several questions'],situation:'场景：上课或开会时准备提问。',focus:[['several','/ˈsɛvərəl/','几个；若干']],structure:'several + 可数名词复数。',tip:'question 是问题；多个问题要用 questions。'},
   {zh:'确切地说，这就是我的意思。',en:'Exactly that is what I mean',situation:'场景：朋友理解了你的想法，你表示赞同。',focus:[['exactly','/ɪɡˈzæktli/','正是；完全正确']],structure:'Exactly! 可以单独使用；That is what I mean 表示“这就是我的意思”。',tip:'Exactly 常用于对话中表示“完全正确”。'},
-  {zh:'我有点担心这次考试。',en:'I am a little worried about the test',situation:'场景：和朋友谈论即将到来的考试。',focus:[['worried','/ˈwɝid/','担心的；忧虑的']],structure:'be worried about + 名词：对某事感到担心。',tip:'worried 是形容词，前面通常搭配 am / is / are。'},
-  {zh:'我非常感谢你的帮助。',en:'I really appreciate your help',situation:'场景：朋友帮助你解决了一个问题。',focus:[['appreciate','/əˈpriʃiˌeɪt/','感激；欣赏']],structure:'appreciate + 名词 / 动名词，表示感激。',tip:'appreciate your help 是很自然、礼貌的表达。'},
-  {zh:'他决定保持沉默。',en:'He decided to remain silent',situation:'场景：讨论中，有人选择暂时不发表意见。',focus:[['remain','/rɪˈmeɪn/','保持；仍然是'],['silent','/ˈsaɪlənt/','沉默的；安静的']],structure:'remain + 形容词：保持某种状态；decide to + 动词原形。',tip:'remain silent 是固定搭配，意思是“保持沉默”。'},
+  {zh:'我有点担心这次考试。',en:'I am a little worried about the test',chunks:['I am','a little worried','about the test'],situation:'场景：和朋友谈论即将到来的考试。',focus:[['worried','/ˈwɝid/','担心的；忧虑的']],structure:'be worried about + 名词：对某事感到担心。',tip:'worried 是形容词，前面通常搭配 am / is / are。'},
+  {zh:'我非常感谢你的帮助。',en:'I really appreciate your help',chunks:['I really appreciate','your help'],situation:'场景：朋友帮助你解决了一个问题。',focus:[['appreciate','/əˈpriʃiˌeɪt/','感激；欣赏']],structure:'appreciate + 名词 / 动名词，表示感激。',tip:'appreciate your help 是很自然、礼貌的表达。'},
+  {zh:'他决定保持沉默。',en:'He decided to remain silent',chunks:['He decided','to','remain silent'],situation:'场景：讨论中，有人选择暂时不发表意见。',focus:[['remain','/rɪˈmeɪn/','保持；仍然是'],['silent','/ˈsaɪlənt/','沉默的；安静的']],structure:'remain + 形容词：保持某种状态；decide to + 动词原形。',tip:'remain silent 是固定搭配，意思是“保持沉默”。'},
   {zh:'这真是太棒了！',en:'That is awesome',situation:'场景：朋友告诉你一个好消息，你表达兴奋和赞赏。',focus:[['awesome','/ˈɔsəm/','太棒了；极好的']],structure:'That is + 形容词。口语中也常把 That is 缩写成 That’s。',tip:'awesome 是非常常见的美式口语赞美词。'}
  ]},
  {id:3,title:'生活与购物',subtitle:'描述日常情况，表达喜好，完成简单交流。',emoji:'🛍️',questions:[
   {zh:'这家餐厅非常受欢迎。',en:'This restaurant is very popular',situation:'场景：向朋友介绍一家评价不错的餐厅。',focus:[['popular','/ˈpɑpjələr/','受欢迎的；流行的']],structure:'主语 + be 动词 + very + 形容词。',tip:'popular 是形容词，常用来描述餐厅、歌曲、商品或人物。'},
-  {zh:'一般来说，我同意你的看法。',en:'Generally speaking I agree with your opinion',situation:'场景：讨论某个话题时，表达总体立场。',focus:[['generally','/ˈdʒɛnərəli/','通常；一般来说'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'Generally speaking 是常用句首表达，意为“一般来说”。',tip:'agree with someone = 同意某人的观点。'},
+  {zh:'一般来说，我同意你的看法。',en:'Generally speaking I agree with your opinion',chunks:['Generally speaking','I agree with','your opinion'],situation:'场景：讨论某个话题时，表达总体立场。',focus:[['generally','/ˈdʒɛnərəli/','通常；一般来说'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'Generally speaking 是常用句首表达，意为“一般来说”。',tip:'agree with someone = 同意某人的观点。'},
   {zh:'我们的谈话很有意思。',en:'Our conversation was interesting',situation:'场景：和朋友聊天结束后，评价这次交流。',focus:[['conversation','/ˌkɑːn.vɚˈseɪ.ʃən/','对话；交谈']],structure:'Our + 名词 + was + 形容词。',tip:'conversation 指人与人之间的交谈；interesting 描述“令人感兴趣的”。'},
   {zh:'他是一个诚实的人。',en:'He is an honest person',situation:'场景：向别人介绍一个人的性格。',focus:[['honest','/ˈɑː.nɪst/','诚实的；正直的']],structure:'He is + a/an + 形容词 + 名词。',tip:'honest 的 h 不发音，所以前面用 an，而不是 a。'},
-  {zh:'他们因为政治问题发生了争论。',en:'They had an argument about politics',situation:'场景：描述两个人意见不一致。',focus:[['argument','/ˈɑːrɡ.jə.mənt/','争论；论点'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'have an argument about + 话题：因某事发生争论。',tip:'argument 是名词；argue 是动词，表示争论。'},
+  {zh:'他们因为政治问题发生了争论。',en:'They had an argument about politics',chunks:['They had','an argument','about politics'],situation:'场景：描述两个人意见不一致。',focus:[['argument','/ˈɑːrɡ.jə.mənt/','争论；论点'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'have an argument about + 话题：因某事发生争论。',tip:'argument 是名词；argue 是动词，表示争论。'},
   {zh:'请平静地说话。',en:'Please speak calmly',situation:'场景：希望对方放慢语气、冷静表达。',focus:[['calmly','/ˈkɑːm.li/','平静地；冷静地']],structure:'Please + 动词 + 副词。副词 calmly 修饰 speak。',tip:'calm 是形容词；calmly 是副词，表示“平静地”。'}
  ]},
  {id:4,title:'社会与法律',subtitle:'用英语谈论权利、宪法、民主和法律帮助。',emoji:'⚖️',questions:[
   {zh:'宪法保护我们的权利。',en:'The Constitution protects our rights',situation:'场景：讨论一个国家的基本法律制度。',focus:[['Constitution','/ˌkɑnstəˈtuʃən/','宪法'],['responsibility','/rɪˌspɑnsəˈbɪləti/','责任；职责']],structure:'第三人称单数主语 + 动词-s：The Constitution protects…',tip:'Constitution 在这里指一国的宪法，通常首字母大写。'},
-  {zh:'第一修正案保护言论自由。',en:'The First Amendment protects freedom of speech',situation:'场景：介绍美国宪法第一修正案。',focus:[['Amendment','/əˈmɛndmənt/','修正案'],['Constitution','/ˌkɑnstəˈtuʃən/','宪法']],structure:'The First Amendment = 美国宪法第一修正案。',tip:'freedom of speech 是“言论自由”，是常见固定短语。'},
-  {zh:'人们有权批评政府。',en:'People have the right to criticize the government',situation:'场景：讨论公民表达意见的权利。',focus:[['criticize','/ˈkrɪtɪsaɪz/','批评；批判'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'have the right to + 动词原形：有权做某事。',tip:'criticize 后面直接接被批评的人或事物。'},
+  {zh:'第一修正案保护言论自由。',en:'The First Amendment protects freedom of speech',chunks:['The First Amendment','protects','freedom of speech'],situation:'场景：介绍美国宪法第一修正案。',focus:[['Amendment','/əˈmɛndmənt/','修正案'],['Constitution','/ˌkɑnstəˈtuʃən/','宪法']],structure:'The First Amendment = 美国宪法第一修正案。',tip:'freedom of speech 是“言论自由”，是常见固定短语。'},
+  {zh:'人们有权批评政府。',en:'People have the right to criticize the government',chunks:['People','have the right to','criticize the government'],situation:'场景：讨论公民表达意见的权利。',focus:[['criticize','/ˈkrɪtɪsaɪz/','批评；批判'],['opinion','/əˈpɪnjən/','观点；意见']],structure:'have the right to + 动词原形：有权做某事。',tip:'criticize 后面直接接被批评的人或事物。'},
   {zh:'我们应该认真对待这些威胁。',en:'We should take these threats seriously',situation:'场景：讨论安全风险或公共安全问题。',focus:[['threats','/θrɛts/','威胁；恐吓（复数）']],structure:'should + 动词原形；take something seriously = 认真对待某事。',tip:'threat 是单数；threats 是复数。'},
-  {zh:'我需要法律顾问。',en:'I need legal counsel',situation:'场景：遇到法律问题，想寻求专业帮助。',focus:[['counsel','/ˈkaʊnsəl/','法律顾问；忠告']],structure:'legal + 名词：legal counsel 指法律顾问或法律意见。',tip:'counsel 是建议/法律顾问；council 是委员会，注意拼写。'},
+  {zh:'我需要法律顾问。',en:'I need legal counsel',chunks:['I need','legal counsel'],situation:'场景：遇到法律问题，想寻求专业帮助。',focus:[['counsel','/ˈkaʊnsəl/','法律顾问；忠告']],structure:'legal + 名词：legal counsel 指法律顾问或法律意见。',tip:'counsel 是建议/法律顾问；council 是委员会，注意拼写。'},
   {zh:'民主需要公民参与。',en:'Democracy requires citizen participation',situation:'场景：讨论民主制度与公民责任。',focus:[['democracy','/dɪˈmɑːkrəsi/','民主；民主制度'],['responsibility','/rɪˌspɑnsəˈbɪləti/','责任；职责']],structure:'主语 + requires + 名词：表示“需要……”。',tip:'democracy 是民主制度；citizen 是公民；participation 是参与。'},
-  {zh:'自由伴随着责任。',en:'Freedom comes with responsibility',situation:'场景：讨论自由与个人责任之间的关系。',focus:[['responsibility','/rɪˌspɑnsəˈbɪləti/','责任；职责']],structure:'come with + 名词：伴随着……；主语是第三人称单数时用 comes。',tip:'responsibility 是不可数名词，表示责任或职责。'}
+  {zh:'自由伴随着责任。',en:'Freedom comes with responsibility',chunks:['Freedom','comes with','responsibility'],situation:'场景：讨论自由与个人责任之间的关系。',focus:[['responsibility','/rɪˌspɑnsəˈbɪləti/','责任；职责']],structure:'come with + 名词：伴随着……；主语是第三人称单数时用 comes。',tip:'responsibility 是不可数名词，表示责任或职责。'}
  ]},
  {id:5,title:'综合词汇挑战',subtitle:'把网络安全、人物和其他已学词汇放进真实句子。',emoji:'🧠',questions:[
   {zh:'安全团队在系统中发现了一个漏洞。',en:'The security team found a vulnerability in the system',situation:'场景：网络安全团队汇报一次漏洞发现。',focus:[['vulnerability','/ˌvʌl.nɚ.əˈbɪl.ə.t̬i/','漏洞；弱点']],structure:'find + 名词；a vulnerability 是“一个漏洞”。',tip:'vulnerability 是名词；vulnerable 是形容词，表示“易受攻击的”。'},
@@ -133,7 +133,8 @@ const lessons = [
 ];
 const STORE='english-quest-progress-v1';
 let saved={};try{saved=JSON.parse(localStorage.getItem(STORE)||'{}')}catch(e){saved={}}
-const progress={xp:Number(saved.xp)||0,completed:Array.isArray(saved.completed)?saved.completed:[],best:Number(saved.best)||0,unlocked:Number(saved.unlocked)||1};
+const progress={xp:Number(saved.xp)||0,completed:Array.isArray(saved.completed)?saved.completed:[],best:Number(saved.best)||0,unlocked:Number(saved.unlocked)||1,listeningRuns:Number(saved.listeningRuns)||0,listeningCorrect:Number(saved.listeningCorrect)||0};
+let deckWords=[];
 let currentLesson=null,currentIndex=0,selected=[],tiles=[],firstTry=0,wrongTries=0,earned=0,sessionCorrect=0,checked=false;
 const $=id=>document.getElementById(id);
 function save(){try{localStorage.setItem(STORE,JSON.stringify(progress))}catch(e){}}
@@ -143,22 +144,104 @@ function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.flo
 function toast(s){$('toast').textContent=s;$('toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.remove('show'),2100)}
 function showScreen(id){['homeScreen','playScreen','completeScreen'].forEach(x=>$(x).classList.toggle('active',x===id));window.scrollTo({top:0,behavior:'smooth'})}
 function refreshStats(){$('xpTop').textContent=progress.xp;$('xpHome').textContent=progress.xp;$('doneHome').textContent=progress.completed.length+' / '+lessons.length;$('bestHome').textContent=progress.best}
-function renderUnits(){refreshStats();$('unitGrid').innerHTML=lessons.map(function(u,i){let done=progress.completed.includes(u.id),unlocked=u.id<=progress.unlocked,percent=done?100:0;return '<button class="unit-card" data-unit="'+u.id+'" '+(unlocked?'':'disabled')+'><div class="unit-emoji">'+u.emoji+'</div><div class="unit-info"><h3>'+escapeHtml('第'+(i+1)+'关 · '+u.title)+'</h3><p>'+escapeHtml(u.subtitle)+'</p><div class="unit-progress"><span style="width:'+percent+'%"></span></div><div class="unit-meta">'+(done?'✓ 已通关':unlocked?u.questions.length+' 道练习 · 点击开始':'🔒 完成上一关解锁')+'</div></div><div class="unit-arrow">'+(done?'✓':unlocked?'›':'🔒')+'</div></button>'}).join('')}
+function renderUnits(){
+ refreshStats();
+ const regular=lessons.map(function(u,i){
+  let done=progress.completed.includes(u.id),unlocked=u.id<=progress.unlocked,percent=done?100:0;
+  return '<button class="unit-card" data-unit="'+u.id+'" '+(unlocked?'':'disabled')+'><div class="unit-emoji">'+u.emoji+'</div><div class="unit-info"><h3>'+escapeHtml('第'+(i+1)+'关 · '+u.title)+'</h3><p>'+escapeHtml(u.subtitle)+'</p><div class="unit-progress"><span style="width:'+percent+'%"></span></div><div class="unit-meta">'+(done?'✓ 已通关':unlocked?u.questions.length+' 道练习 · 点击开始':'🔒 完成上一关解锁')+'</div></div><div class="unit-arrow">'+(done?'✓':unlocked?'›':'🔒')+'</div></button>';
+ }).join('');
+ const listen='<button class="unit-card" data-mode="listen" '+(deckWords.length?'':'disabled')+'><div class="unit-emoji">🎧</div><div class="unit-info"><h3>每日挑战 · 听音辨词</h3><p>听美式英语发音，从现有卡片词库中识别单词和短语。</p><div class="unit-progress"><span style="width:'+(progress.listeningRuns?Math.min(100,progress.listeningCorrect/Math.max(1,progress.listeningRuns*10)*100):0)+'%"></span></div><div class="unit-meta">'+(deckWords.length?deckWords.length+' 个现有词条 · 每轮 10 题':'正在读取网站词库…')+'</div></div><div class="unit-arrow">›</div></button>';
+ $('unitGrid').innerHTML=regular+listen;
+}
 function startLesson(id){currentLesson=lessons.find(x=>x.id===id);if(!currentLesson)return;currentIndex=0;firstTry=0;wrongTries=0;earned=0;sessionCorrect=0;showScreen('playScreen');renderQuestion()}
-function renderQuestion(){let q=currentLesson.questions[currentIndex];selected=[];checked=false;$('clearBtn').disabled=false;tiles=shuffle(q.en.replace(/[.!?]+$/g,'').split(/\s+/).map(function(word,i){return {id:i,word:word}}));$('lessonTitle').textContent='第'+currentLesson.id+'关 · '+currentLesson.title;$('questionCount').textContent=(currentIndex+1)+' / '+currentLesson.questions.length;$('questionProgress').style.width=(currentIndex/currentLesson.questions.length*100)+'%';$('xpGame').textContent=progress.xp+earned;$('chinesePrompt').textContent=q.zh;$('situation').textContent=q.situation;$('structureTip').innerHTML='<b>句型结构：</b>'+escapeHtml(q.structure);$('vocabList').innerHTML=q.focus.map(function(v){let url='https://dictionary.cambridge.org/dictionary/english/'+encodeURIComponent(v[0].toLowerCase());return '<div class="vocab-item"><div class="vocab-row"><span class="vocab-word">'+escapeHtml(v[0])+'</span><span class="vocab-ipa">'+escapeHtml(v[1])+'</span></div><div class="vocab-meaning">'+escapeHtml(v[2])+'</div><div class="vocab-tools"><button type="button" data-speak="'+escapeHtml(v[0])+'">🔊 听发音</button><a href="'+url+'" target="_blank" rel="noopener">剑桥词典 US ↗</a></div></div>'}).join('');$('answerArea').innerHTML='<span class="answer-placeholder">你的英文句子会出现在这里……</span>';$('wordBank').innerHTML=tiles.map(function(t){return '<button class="tile" data-tile="'+t.id+'" type="button">'+escapeHtml(t.word)+'</button>'}).join('');$('feedback').className='feedback';$('feedback').innerHTML='';$('checkBtn').textContent='检查答案';$('checkBtn').disabled=true}
+async function loadDeckWords(){
+ try{
+  const response=await fetch('./index.html',{cache:'no-store'});if(!response.ok)throw new Error('词库读取失败');
+  const html=await response.text();const start=html.indexOf('const seed = ['),end=html.indexOf('];\nconst KEY',start);
+  if(start<0||end<0)throw new Error('没有找到卡片词库');
+  const source=html.slice(start,end);
+  const re=/\{w:'((?:\\.|[^'])*)',ipa:'((?:\\.|[^'])*)',zh:'((?:\\.|[^'])*)',cat:'((?:\\.|[^'])*)',ex:'((?:\\.|[^'])*)',tr:'((?:\\.|[^'])*)'\}/g;
+  const found=[...source.matchAll(re)].map(m=>({w:m[1],ipa:m[2],zh:m[3],cat:m[4],ex:m[5],tr:m[6]}));
+  if(found.length)deckWords=found;
+ }catch(e){
+  deckWords=[];const seen=new Set();
+  lessons.forEach(l=>l.questions.forEach(q=>(q.focus||[]).forEach(v=>{const k=v[0].toLowerCase();if(!seen.has(k)){seen.add(k);deckWords.push({w:v[0],ipa:v[1],zh:v[2],cat:'复习词汇',ex:'',tr:''})}})));
+ }
+ renderUnits();
+}
+function shuffleValues(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startListening(){
+ if(!deckWords.length){toast('词库暂时无法读取，请刷新页面再试。');return}
+ const pool=deckWords.filter(x=>x.w&&x.zh);const picked=shuffleValues(pool).slice(0,10);
+ const questions=picked.map(function(item){
+  const distractors=shuffleValues(pool.filter(x=>x.w.toLowerCase()!==item.w.toLowerCase())).slice(0,3).map(x=>x.w);
+  return {mode:'listen',zh:item.zh,en:item.w,ipa:item.ipa,situation:'先听发音，再根据中文意思判断你听到的是哪个英语单词或短语。可以重复播放。',focus:[],options:shuffleValues([item.w].concat(distractors)),structure:'听力策略：先听重音，再辨认元音和词尾；不要只依赖中文翻译。',tip:'词义：'+item.zh+'。'+(item.ex?'例句：'+item.ex:'')};
+ });
+ currentLesson={id:99,title:'每日词汇听力',questions:questions,mode:'listen'};
+ currentIndex=0;firstTry=0;wrongTries=0;earned=0;sessionCorrect=0;showScreen('playScreen');renderQuestion();
+}
+function playCurrentListeningWord(){
+ if(!currentLesson||currentLesson.mode!=='listen')return;const q=currentLesson.questions[currentIndex];
+ if(!('speechSynthesis'in window)){toast('当前浏览器不支持语音播放');return}
+ speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.en);u.lang='en-US';u.rate=.86;
+ const voices=speechSynthesis.getVoices();const voice=voices.find(v=>/^en-US$/i.test(v.lang)&&/natural|google|samantha|jenny|aria|ava/i.test(v.name))||voices.find(v=>/^en-US$/i.test(v.lang));
+ if(voice)u.voice=voice;speechSynthesis.speak(u);
+}
+function renderQuestion(){
+ let q=currentLesson.questions[currentIndex];
+ selected=[];checked=false;$('clearBtn').disabled=false;
+ const sourceWords=q.mode==='listen'?q.options:(q.chunks||q.en.replace(/[.!?]+$/g,'').split(/\s+/));
+ tiles=shuffle(sourceWords.map(function(word,i){return {id:i,word:word}}));
+ $('listenWordBtn').hidden=q.mode!=='listen';
+ $('vocabHeading').hidden=q.mode==='listen';
+ $('vocabList').style.display=q.mode==='listen'?'none':'grid';
+ $('lessonTitle').textContent=(currentLesson.mode==='listen'?'听力挑战':'第'+currentLesson.id+'关')+' · '+currentLesson.title;
+ $('questionCount').textContent=(currentIndex+1)+' / '+currentLesson.questions.length;
+ $('questionProgress').style.width=(currentIndex/currentLesson.questions.length*100)+'%';
+ $('xpGame').textContent=progress.xp+earned;
+ $('chinesePrompt').textContent=q.zh;$('situation').textContent=q.situation;
+ $('structureTip').innerHTML='<b>'+(q.mode==='listen'?'听力技巧：':'句型结构：')+'</b>'+escapeHtml(q.structure);
+ $('vocabList').innerHTML=(q.focus||[]).map(function(v){
+  let url='https://dictionary.cambridge.org/dictionary/english/'+encodeURIComponent(v[0].toLowerCase());
+  return '<div class="vocab-item"><div class="vocab-row"><span class="vocab-word">'+escapeHtml(v[0])+'</span><span class="vocab-ipa">'+escapeHtml(v[1])+'</span></div><div class="vocab-meaning">'+escapeHtml(v[2])+'</div><div class="vocab-tools"><button type="button" data-speak="'+escapeHtml(v[0])+'">🔊 听发音</button><a href="'+url+'" target="_blank" rel="noopener">剑桥词典 US ↗</a></div></div>';
+ }).join('');
+ $('answerArea').innerHTML='<span class="answer-placeholder">'+(q.mode==='listen'?'选择你听到的英文单词或短语……':'你的英文句子会出现在这里……')+'</span>';
+ $('wordBank').innerHTML=tiles.map(function(t){return '<button class="tile" data-tile="'+t.id+'" type="button">'+escapeHtml(t.word)+'</button>'}).join('');
+ $('feedback').className='feedback';$('feedback').innerHTML='';$('checkBtn').textContent='检查答案';$('checkBtn').disabled=true;
+}
 function selectedText(){return selected.map(function(id){return tiles.find(t=>t.id===id).word}).join(' ')}
-function renderAssembly(){let chosen=selected.map(function(id){return tiles.find(t=>t.id===id)});$('answerArea').innerHTML=chosen.length?chosen.map(function(t){return '<button type="button" class="tile selected" data-remove="'+t.id+'">'+escapeHtml(t.word)+' ×</button>'}).join(''):'<span class="answer-placeholder">你的英文句子会出现在这里……</span>';$('wordBank').innerHTML=tiles.map(function(t){let used=selected.includes(t.id);return '<button class="tile" data-tile="'+t.id+'" type="button" '+(used?'disabled':'')+'>'+escapeHtml(t.word)+'</button>'}).join('');$('checkBtn').disabled=selected.length===0}
-$('wordBank').addEventListener('click',function(e){let b=e.target.closest('[data-tile]');if(!b||checked)return;let id=Number(b.dataset.tile);if(!selected.includes(id)){selected.push(id);renderAssembly()}});
+function renderAssembly(){
+ let chosen=selected.map(function(id){return tiles.find(t=>t.id===id)});
+ $('answerArea').innerHTML=chosen.length?chosen.map(function(t){return '<button type="button" class="tile selected" data-remove="'+t.id+'">'+escapeHtml(t.word)+' ×</button>'}).join(''):'<span class="answer-placeholder">'+(currentLesson&&currentLesson.mode==='listen'?'选择你听到的英文单词或短语……':'你的英文句子会出现在这里……')+'</span>';
+ $('wordBank').innerHTML=tiles.map(function(t){let used=selected.includes(t.id);return '<button class="tile" data-tile="'+t.id+'" type="button" '+(used?'disabled':'')+'>'+escapeHtml(t.word)+'</button>'}).join('');
+ $('checkBtn').disabled=selected.length===0;
+}
+
+$('wordBank').addEventListener('click',function(e){let b=e.target.closest('[data-tile]');if(!b||checked)return;let id=Number(b.dataset.tile);if(currentLesson&&currentLesson.mode==='listen')selected=[id];else if(!selected.includes(id))selected.push(id);renderAssembly()});
 $('answerArea').addEventListener('click',function(e){let b=e.target.closest('[data-remove]');if(!b||checked)return;selected=selected.filter(x=>x!==Number(b.dataset.remove));renderAssembly()});
 $('clearBtn').addEventListener('click',function(){if(checked)return;selected=[];renderAssembly()});
 $('checkBtn').addEventListener('click',function(){if(checked){if(currentIndex<currentLesson.questions.length-1){currentIndex++;wrongTries=0;$('clearBtn').disabled=false;renderQuestion()}else{finishLesson()}return}let q=currentLesson.questions[currentIndex];let correct=normalize(selectedText())===normalize(q.en);let box=$('feedback');if(correct){checked=true;sessionCorrect++;let points=wrongTries===0?10:5;earned+=points;if(wrongTries===0)firstTry++;box.className='feedback show good';box.innerHTML='<b>✓ 太棒了，句子正确！ +'+points+' XP</b>'+escapeHtml(q.tip)+'<small>完整表达：'+escapeHtml(q.en)+'.</small>';$('checkBtn').textContent=currentIndex===currentLesson.questions.length-1?'完成本关':'下一题 →';$('checkBtn').disabled=false;$('clearBtn').disabled=true}else{wrongTries++;box.className='feedback show bad';box.innerHTML='<b>再试一次！注意英语语序。</b>'+escapeHtml(q.tip)+'<small>提示：先找主语，再找动词，最后补充对象或其他信息。可以点击已选词块撤回。</small>';toast('顺序还不太对，再调整一下。')}});
-function finishLesson(){let total=currentLesson.questions.length;progress.xp+=earned;progress.best+=sessionCorrect;if(!progress.completed.includes(currentLesson.id))progress.completed.push(currentLesson.id);progress.unlocked=Math.max(progress.unlocked,Math.min(lessons.length,currentLesson.id+1));save();refreshStats();$('questionProgress').style.width='100%';$('completeTitle').textContent='恭喜！'+currentLesson.title+'通关！';$('completeText').textContent='你已经完成本关 '+total+' 道生活英语句子拼接练习。继续练习，让表达变得更自然。';let stars=firstTry>=total?3:firstTry>=Math.ceil(total*.5)?2:1;$('starDisplay').textContent='★'.repeat(stars)+'☆'.repeat(3-stars);$('earnedXp').textContent=earned;$('correctCount').textContent=firstTry+' / '+total;$('accuracyCount').textContent=Math.round(firstTry/total*100)+'%';$('nextUnitBtn').style.display=currentLesson.id===lessons.length?'none':'inline-block';showScreen('completeScreen');renderUnits()}
+function finishLesson(){
+ let total=currentLesson.questions.length;progress.xp+=earned;progress.best+=sessionCorrect;
+ if(currentLesson.mode==='listen'){progress.listeningRuns++;progress.listeningCorrect+=sessionCorrect}
+ else{if(!progress.completed.includes(currentLesson.id))progress.completed.push(currentLesson.id);progress.unlocked=Math.max(progress.unlocked,Math.min(lessons.length,currentLesson.id+1))}
+ save();refreshStats();$('questionProgress').style.width='100%';
+ $('completeTitle').textContent=currentLesson.mode==='listen'?'听力挑战完成！':'恭喜！'+currentLesson.title+'通关！';
+ $('completeText').textContent=currentLesson.mode==='listen'?'本轮完成 '+total+' 道听音辨词。继续练习，逐渐做到听到英语就能理解意思。':'你已经完成本关 '+total+' 道生活英语句子拼接练习。继续练习，让表达变得更自然。';
+ let stars=firstTry>=total?3:firstTry>=Math.ceil(total*.5)?2:1;
+ $('starDisplay').textContent='★'.repeat(stars)+'☆'.repeat(3-stars);
+ $('earnedXp').textContent=earned;$('correctCount').textContent=firstTry+' / '+total;$('accuracyCount').textContent=Math.round(firstTry/total*100)+'%';
+ $('nextUnitBtn').style.display=currentLesson.mode==='listen'||currentLesson.id===lessons.length?'none':'inline-block';
+ showScreen('completeScreen');renderUnits();
+}
+
 $('exitBtn').addEventListener('click',function(){if(confirm('确定退出本关？本关尚未完成的答题进度不会保存。')){renderUnits();showScreen('homeScreen')}});
 $('homeBtn').addEventListener('click',function(){renderUnits();showScreen('homeScreen')});
 $('nextUnitBtn').addEventListener('click',function(){let next=currentLesson.id+1;if(next<=lessons.length)startLesson(next);else{renderUnits();showScreen('homeScreen')}});
-$('unitGrid').addEventListener('click',function(e){let b=e.target.closest('[data-unit]');if(b&&!b.disabled)startLesson(Number(b.dataset.unit))});
+$('unitGrid').addEventListener('click',function(e){let listen=e.target.closest('[data-mode="listen"]');if(listen&&!listen.disabled){startListening();return}let b=e.target.closest('[data-unit]');if(b&&!b.disabled)startLesson(Number(b.dataset.unit))});
+$('listenWordBtn').addEventListener('click',playCurrentListeningWord);
 $('vocabList').addEventListener('click',function(e){let b=e.target.closest('[data-speak]');if(!b)return;let text=b.dataset.speak;if(!('speechSynthesis' in window)){toast('当前浏览器不支持语音播放');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.9;let vs=speechSynthesis.getVoices();let voice=vs.find(v=>/^en-US$/i.test(v.lang)&&/natural|google|samantha|jenny|aria/i.test(v.name))||vs.find(v=>/^en-US$/i.test(v.lang));if(voice)u.voice=voice;speechSynthesis.speak(u)});
-renderUnits();
+renderUnits();loadDeckWords();
 </script>
 </body>
 </html>
