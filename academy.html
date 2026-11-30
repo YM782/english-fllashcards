@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#172f63">
-<title>英语学习学院 · A1–A2 闯关课程</title>
+<title>英语学习学院 · Pre-A1–A2 闯关课程</title>
 <style>
 :root{--navy:#172f63;--blue:#2d62d5;--blue-soft:#edf3ff;--ink:#192438;--muted:#718096;--line:#e5eaf1;--paper:#fff;--bg:#f5f7fb;--green:#1e8056;--green-soft:#e8f7ef;--red:#b74747;--red-soft:#fff0f0;--gold:#9b6817;--gold-soft:#fff5df;--shadow:0 10px 28px rgba(25,48,91,.07)}
 *{box-sizing:border-box}
@@ -137,9 +137,9 @@ a{color:inherit}
 <main id="homeView">
  <section class="section">
   <div class="section-head">
-   <div><h2>选择学习等级</h2><div class="section-sub">先完成 A1，再进入 A2。课程会记录在当前浏览器。</div></div>
+   <div><h2>选择学习等级</h2><div class="section-sub">建议按 Pre-A1 → A1 → A2 学习。课程与复习记录保存在当前浏览器。</div></div>
    <div class="controls">
-    <div class="field"><label for="levelSelect">CEFR 等级</label><select id="levelSelect"><option value="A1">A1 · 初级</option><option value="A2">A2 · 初级进阶</option></select></div>
+    <div class="field"><label for="levelSelect">CEFR 等级</label><select id="levelSelect"><option value="Pre-A1">Pre-A1 · 入门预备</option><option value="A1">A1 · 初级</option><option value="A2">A2 · 初级进阶</option></select></div>
     <div class="field search"><label for="wordSearch">查找词汇</label><input id="wordSearch" type="search" placeholder="输入英文或中文，例如 travel、旅行"></div>
    </div>
   </div>
@@ -193,8 +193,8 @@ a{color:inherit}
 </section>
 
 <footer class="footer">
- 词库、释义、例句及美式发音资源：Word Atlas contributors，CC BY 4.0。<br>
- 本站筛选并整理 A1/A2 词条，学习记录保存在本机浏览器，不会上传到服务器。词条由 AI 辅助生成并经自动校验，未逐条人工审校，重要用法请结合权威词典核对。<br>
+ Pre-A1 词汇、释义与例句为本站独立整理；A1/A2 词库及美式发音资源采用 Word Atlas contributors 内容，CC BY 4.0。<br>
+ 学习记录保存在本机浏览器，不会上传到服务器。Pre-A1 例句与释义经自动校验，仍建议结合权威词典学习。<br>
  <a href="https://github.com/designfuchen/word-atlas" target="_blank" rel="noopener">Word Atlas 来源</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
 </footer>
 </div>
@@ -203,6 +203,7 @@ a{color:inherit}
 <script>
 "use strict";
 const DATA_URL="./cefr-vocabulary.json";
+const PRE_A1_URL="./pre-a1-vocabulary.json";
 const AUDIO_BASE="https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/us/";
 const TOPICS=[
  {id:"daily",name:"日常生活",icon:"🏠",desc:"家庭、购物、饮食、时间与日常动作"},
@@ -227,13 +228,13 @@ const TOPICS=[
  {id:"history",name:"历史",icon:"🏛️",desc:"过去、年代、人物与历史事件"}
 ];
 const CATEGORY_LABELS={
- "日常生活":"daily","生活":"daily","餐饮":"food","餐厅点餐":"food","旅行":"travel","职场":"work","教育":"education","科技":"technology","健康":"health","社会":"society","政法":"government","经济":"economy","媒体":"media","艺术":"arts","科学":"science","环境":"environment","自然":"nature","情绪与情感":"emotion","思维表达":"thinking","运动":"sport","历史":"history","城市":"city"
+ "日常生活":"daily","生活":"daily","餐饮":"food","餐厅点餐":"food","旅行":"travel","职场":"work","购物":"economy","教育":"education","科技":"technology","健康":"health","社会":"society","政法":"government","经济":"economy","媒体":"media","艺术":"arts","科学":"science","环境":"environment","自然":"nature","情绪与情感":"emotion","思维表达":"thinking","运动":"sport","历史":"history","城市":"city"
 };
 const $=id=>document.getElementById(id);
 const STORAGE_KEY="ym782-english-academy-v1";
 const DAILY_GOAL=20;
 let words=[];
-let selectedLevel="A1";
+let selectedLevel="Pre-A1";
 let selectedMode="learn";
 let session=null;
 let lastSession={mode:"learn",topic:"all"};
@@ -260,8 +261,8 @@ function updateStudyDay(){
  }
 }
 function awardXP(n){updateStudyDay();store.todayXp+=n;store.totalXp+=n;saveStore();renderStats();}
-function wordKey(w){return String(w.w||"").toLowerCase().trim();}
-function getProgress(w){const k=wordKey(w);return store.progress[k]||{correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};}
+function wordKey(w){return String(w.level||"A1")+"::"+String(w.w||"").toLowerCase().trim();}
+function getProgress(w){const k=wordKey(w);if(store.progress[k])return store.progress[k];const legacy=String(w.w||"").toLowerCase().trim();if(w.level!=="Pre-A1"&&store.progress[legacy])return store.progress[legacy];return {correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};}
 function escapeHTML(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
 const FOOD_WORDS=new Set(["food","menu","restaurant","waiter","waitress","breakfast","lunch","dinner","meal","snack","drink","water","coffee","tea","milk","juice","bread","rice","meat","chicken","fish","egg","cheese","pizza","burger","cheeseburger","sandwich","vegetable","fruit","apple","banana","orange","potato","tomato","lettuce","salt","sugar","sweet","spicy","bill","check","tip","hungry","thirsty","taste","tasty","delicious","cook","cooking","order","dessert","soup","salad","beef","pork","ice cream","coke","cola"]);
@@ -504,15 +505,27 @@ $("againBtn").addEventListener("click",()=>{const x=lastSession;startSession(x.m
 $("homeBtn").addEventListener("click",()=>{session=null;renderHome();});
 async function init(){
  try{
-  const response=await fetch(DATA_URL,{cache:"force-cache"});
-  if(!response.ok)throw new Error("词库文件读取失败（"+response.status+"）");
-  const data=await response.json();
-  if(!Array.isArray(data.words))throw new Error("词库数据格式不正确");
-  words=data.words.filter(w=>w&&(w.level==="A1"||w.level==="A2")&&w.w&&w.zh);
-  $("topicCount").textContent=words.length+" 个词汇 · "+TOPICS.length+" 个主题";
+  const responses=await Promise.all([
+   fetch(DATA_URL,{cache:"force-cache"}),
+   fetch(PRE_A1_URL,{cache:"force-cache"})
+  ]);
+  if(!responses[0].ok)throw new Error("A1/A2 词库读取失败（"+responses[0].status+"）");
+  if(!responses[1].ok)throw new Error("Pre-A1 词库读取失败（"+responses[1].status+"）");
+  const data=await responses[0].json();
+  const preA1=await responses[1].json();
+  if(!Array.isArray(data.words)||!Array.isArray(preA1.words))throw new Error("词库数据格式不正确");
+  const core=data.words.filter(w=>w&&(w.level==="A1"||w.level==="A2")&&w.w&&w.zh);
+  const starter=preA1.words.filter(w=>w&&w.level==="Pre-A1"&&w.w&&w.zh);
+  const unique=new Set();
+  words=starter.concat(core).filter(w=>{
+   const key=String(w.level)+"::"+String(w.w).toLowerCase().trim();
+   if(unique.has(key))return false;
+   unique.add(key);return true;
+  });
+  $("topicCount").textContent=words.length+" 个词汇";
   renderHome();
  }catch(err){
-  $("topicGrid").innerHTML='<div class="loading">词库暂时无法加载。请确认已部署 cefr-vocabulary.json，稍后刷新页面重试。<br><small>'+escapeHTML(err.message)+'</small></div>';
+  $("topicGrid").innerHTML='<div class="loading">词库暂时无法加载。请确认已部署 cefr-vocabulary.json 和 pre-a1-vocabulary.json，稍后刷新页面重试。<br><small>'+escapeHTML(err.message)+'</small></div>';
   $("topicCount").textContent="加载失败";
  }
 }
