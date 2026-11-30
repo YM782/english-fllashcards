@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172f63">
+<title>英语学习学院 · A1–A2 闯关课程</title>
+<style>
+:root{--navy:#172f63;--blue:#2d62d5;--blue-soft:#edf3ff;--ink:#192438;--muted:#718096;--line:#e5eaf1;--paper:#fff;--bg:#f5f7fb;--green:#1e8056;--green-soft:#e8f7ef;--red:#b74747;--red-soft:#fff0f0;--gold:#9b6817;--gold-soft:#fff5df;--shadow:0 10px 28px rgba(25,48,91,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",Arial,sans-serif;line-height:1.55}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a9c3ff;outline-offset:2px}
+a{color:inherit}
+.app{max-width:1120px;margin:auto;padding:24px 20px 60px}
+.hero{background:linear-gradient(125deg,#152b5a,#2859b5 70%,#477fd5);border-radius:24px;color:#fff;padding:25px 28px;box-shadow:0 14px 34px rgba(31,66,139,.18)}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.15em;opacity:.78}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.links a{background:#ffffff18;border:1px solid #ffffff45;border-radius:10px;padding:7px 11px;text-decoration:none;font-size:12px;font-weight:700}
+.hero h1{font-size:clamp(25px,4vw,36px);margin:12px 0 5px;line-height:1.2}
+.hero p{margin:0;color:#e3ecff;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.stat{background:#ffffff16;border:1px solid #ffffff35;border-radius:13px;padding:10px 13px}
+.stat strong{display:block;font-size:23px;line-height:1.2}
+.stat span{font-size:11px;color:#e1eaff}
+.goal{margin-top:15px;background:#ffffff1b;border-radius:999px;height:8px;overflow:hidden}
+.goal>span{display:block;height:100%;width:0;background:#a9e4c4;border-radius:999px;transition:width .25s}
+.goal-label{display:flex;justify-content:space-between;font-size:11px;color:#e5edff;margin-top:6px}
+.section{margin-top:22px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.section h2{font-size:18px;margin:0}
+.section-sub{font-size:12px;color:var(--muted);margin-top:3px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.field{display:flex;flex-direction:column;gap:5px;min-width:140px}
+.field label{font-size:11px;font-weight:750;color:var(--muted)}
+.field select,.field input{border:1px solid #dce4ef;background:#fff;border-radius:11px;padding:9px 12px;min-height:42px;color:var(--ink)}
+.field.search{flex:1;min-width:220px}
+.btn{border:1px solid var(--line);background:#fff;color:#35445b;border-radius:11px;padding:9px 14px;min-height:40px;font-size:13px;font-weight:750}
+.btn:hover{border-color:#b7c8e4;background:#fbfdff}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:#2454bf}
+.btn.soft{background:var(--blue-soft);border-color:#dce7ff;color:#2858b8}
+.btn.good{background:var(--green-soft);border-color:#ccebd9;color:var(--green)}
+.btn.warn{background:var(--gold-soft);border-color:#f3e1b9;color:var(--gold)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.mode-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mode{border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px;text-align:left;min-height:105px;box-shadow:var(--shadow)}
+.mode.active{border:2px solid var(--blue);padding:13px;background:#f5f8ff}
+.mode .emoji{font-size:21px}
+.mode strong{display:block;font-size:13px;margin-top:6px}
+.mode small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;min-height:146px}
+.topic-top{display:flex;align-items:center;gap:10px}
+.topic-icon{width:38px;height:38px;display:grid;place-items:center;background:#eef3ff;border-radius:12px;font-size:19px;flex:none}
+.topic h3{font-size:14px;margin:0}
+.topic p{font-size:11px;color:var(--muted);margin:2px 0 0}
+.topic-meta{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted)}
+.progress{height:6px;background:#edf0f5;border-radius:99px;overflow:hidden}
+.progress span{display:block;height:100%;background:#55ad82;border-radius:99px}
+.topic .btn{margin-top:auto;width:100%}
+.review-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;justify-content:space-between;align-items:center;gap:14px;box-shadow:var(--shadow)}
+.review-panel p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.review-count{font-size:26px;font-weight:850;color:var(--red)}
+.search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:9px}
+.search-item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 11px}
+.search-item strong{font-size:13px}
+.search-item small{display:block;color:var(--muted);font-size:11px}
+.search-item button{border:0;background:var(--blue-soft);color:var(--blue);border-radius:8px;padding:6px 9px;font-size:11px;font-weight:750}
+.session{margin-top:18px}
+.session-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.session-label{font-size:12px;color:var(--muted)}
+.session-progress{height:8px;background:#e8edf5;border-radius:99px;overflow:hidden;margin:12px 0 18px}
+.session-progress span{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
+.question{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,32px);box-shadow:var(--shadow);min-height:300px}
+.q-kicker{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+.q-title{font-size:clamp(19px,3vw,25px);font-weight:800;margin:9px 0 5px}
+.q-sub{font-size:13px;color:var(--muted);margin:0 0 18px}
+.word-display{font-size:clamp(30px,6vw,42px);font-weight:850;letter-spacing:-.03em;margin:13px 0 2px;overflow-wrap:anywhere}
+.ipa{font-size:17px;color:#63718a;margin-bottom:10px}
+.meaning{font-size:18px;font-weight:750;color:#2c4161}
+.example{margin-top:18px;padding:13px 15px;background:#f7f9fc;border-radius:12px}
+.example-en{font-size:15px;font-weight:650}
+.example-zh{font-size:12px;color:var(--muted);margin-top:5px}
+.audio-btn{border:1px solid #d9e4f7;background:#eef4ff;color:#2457bd;border-radius:11px;padding:9px 13px;font-size:13px;font-weight:750}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.option{border:1px solid #dce4ef;background:#fff;border-radius:12px;padding:13px;text-align:left;font-size:14px;font-weight:700;min-height:48px}
+.option:hover{border-color:#a9bee5;background:#f8faff}
+.option.correct{border-color:#80c6a1;background:var(--green-soft);color:#176a43}
+.option.wrong{border-color:#e7aaaa;background:var(--red-soft);color:#a53d3d}
+.answer-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.answer-row input{flex:1;min-width:180px;border:1px solid #dce4ef;border-radius:11px;padding:11px 13px;min-height:46px}
+.token-zone{display:flex;gap:8px;flex-wrap:wrap;min-height:52px;padding:10px;background:#f7f9fc;border:1px dashed #d4deeb;border-radius:12px;margin-top:10px}
+.token{border:1px solid #d9e3f2;background:#fff;border-radius:9px;padding:8px 11px;font-size:13px;font-weight:700}
+.token.used{opacity:.32;cursor:default}
+.token.answer{background:#eaf1ff;border-color:#bfd1f5;color:#254f9d}
+.feedback{margin-top:16px;padding:13px 15px;border-radius:12px;font-size:13px}
+.feedback.good{background:var(--green-soft);color:#176a43}
+.feedback.bad{background:var(--red-soft);color:#9e3f3f}
+.feedback strong{display:block;margin-bottom:3px}
+.explain{font-size:12px;margin-top:5px;line-height:1.6}
+.session-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:15px}
+.end-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center;box-shadow:var(--shadow)}
+.end-score{font-size:45px;font-weight:900;color:var(--blue)}
+.end-card h2{margin:4px 0}
+.end-card p{color:var(--muted);font-size:13px}
+.hidden{display:none!important}
+.loading{background:#fff;border:1px solid var(--line);padding:28px;border-radius:16px;text-align:center;color:var(--muted)}
+.footer{text-align:center;color:#8490a2;font-size:11px;margin-top:24px;line-height:1.7}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1c2b45;color:#fff;padding:10px 16px;border-radius:10px;font-size:12px;display:none;z-index:10}
+.toast.show{display:block}
+@media(max-width:850px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.app{padding:13px 12px 35px}.hero{padding:20px 17px;border-radius:19px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-grid{grid-template-columns:1fr}.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.search-results{grid-template-columns:1fr}.options{grid-template-columns:1fr}.review-panel{align-items:flex-start;flex-direction:column}.controls{width:100%}.field.search{min-width:100%}.question{min-height:0;padding:18px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+ <div class="topline">
+  <div class="eyebrow">ENGLISH LEARNING ACADEMY · A1 TO A2</div>
+  <nav class="links"><a href="./index.html">← 发音卡片</a><a href="./game.html">🎮 闯关游戏</a></nav>
+ </div>
+ <h1>英语学习学院</h1>
+ <p>每天学一点：听发音、拼单词、组句子，把认识的词变成真正会用的英语。</p>
+ <div class="stats">
+  <div class="stat"><strong id="todayXp">0</strong><span>今日经验 XP</span></div>
+  <div class="stat"><strong id="streak">0</strong><span>连续学习天数</span></div>
+  <div class="stat"><strong id="knownCount">0</strong><span>已掌握词汇</span></div>
+  <div class="stat"><strong id="dueCount">0</strong><span>待复习词汇</span></div>
+ </div>
+ <div class="goal"><span id="goalFill"></span></div>
+ <div class="goal-label"><span>每日目标：20 XP</span><span id="goalText">0 / 20 XP</span></div>
+</header>
+
+<main id="homeView">
+ <section class="section">
+  <div class="section-head">
+   <div><h2>选择学习等级</h2><div class="section-sub">先完成 A1，再进入 A2。课程会记录在当前浏览器。</div></div>
+   <div class="controls">
+    <div class="field"><label for="levelSelect">CEFR 等级</label><select id="levelSelect"><option value="A1">A1 · 初级</option><option value="A2">A2 · 初级进阶</option></select></div>
+    <div class="field search"><label for="wordSearch">查找词汇</label><input id="wordSearch" type="search" placeholder="输入英文或中文，例如 travel、旅行"></div>
+   </div>
+  </div>
+  <div id="searchResults"></div>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><div><h2>选择训练方式</h2><div class="section-sub">先选择一种训练方式，再选择下面的主题课程。</div></div></div>
+  <div class="mode-grid" id="modeGrid">
+   <button class="mode active" data-mode="learn"><span class="emoji">📖</span><strong>单词学习</strong><small>看词义、例句和美式发音</small></button>
+   <button class="mode" data-mode="listen"><span class="emoji">🎧</span><strong>听音辨词</strong><small>听发音，选择正确单词</small></button>
+   <button class="mode" data-mode="spell"><span class="emoji">⌨️</span><strong>拼写训练</strong><small>根据中文意思拼出英文</small></button>
+   <button class="mode" data-mode="sentence"><span class="emoji">🧩</span><strong>句子组装</strong><small>把打乱的单词排成正确句子</small></button>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><div><h2>主题课程</h2><div class="section-sub">按真实生活和工作场景学习。每次自动安排一组 10 个词。</div></div><div class="section-sub" id="topicCount">正在统计课程…</div></div>
+  <div class="topic-grid" id="topicGrid"><div class="loading">正在准备主题课程…</div></div>
+ </section>
+
+ <section class="section">
+  <div class="review-panel">
+   <div><h2>🧠 错题本与间隔复习</h2><p id="reviewText">答错的单词会进入错题本；答对后逐步延长复习间隔。</p></div>
+   <div style="display:flex;align-items:center;gap:12px"><strong class="review-count" id="reviewNumber">0</strong><button class="btn warn" id="reviewBtn">开始复习</button></div>
+  </div>
+ </section>
+</main>
+
+<section id="sessionView" class="session hidden">
+ <div class="session-head">
+  <div><div class="session-label" id="sessionLabel">A1 · 日常生活 · 单词学习</div><div class="section-sub" id="sessionCount">第 1 / 10 题</div></div>
+  <button class="btn" id="exitSession">退出课程</button>
+ </div>
+ <div class="session-progress"><span id="sessionProgress"></span></div>
+ <div id="questionArea" class="question"></div>
+ <div class="session-actions"><button class="btn" id="skipQuestion">暂时跳过</button><span class="session-label">答题记录会自动保存</span></div>
+</section>
+
+<section id="endView" class="session hidden">
+ <div class="end-card">
+  <div class="eyebrow" style="color:#2d62d5">SESSION COMPLETE</div>
+  <div class="end-score" id="endXp">+0 XP</div>
+  <h2>本轮学习完成！</h2>
+  <p id="endSummary">你完成了本轮训练。</p>
+  <div class="actions" style="display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:18px">
+   <button class="btn primary" id="againBtn">再练一轮</button>
+   <button class="btn" id="homeBtn">返回课程首页</button>
+  </div>
+ </div>
+</section>
+
+<footer class="footer">
+ 词库、释义、例句及美式发音资源：Word Atlas contributors，CC BY 4.0。<br>
+ 本站筛选并整理 A1/A2 词条，学习记录保存在本机浏览器，不会上传到服务器。词条由 AI 辅助生成并经自动校验，未逐条人工审校，重要用法请结合权威词典核对。<br>
+ <a href="https://github.com/designfuchen/word-atlas" target="_blank" rel="noopener">Word Atlas 来源</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+</footer>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+const DATA_URL="./cefr-vocabulary.json";
+const AUDIO_BASE="https://raw.githubusercontent.com/designfuchen/word-atlas/main/public/atlas/audio/us/";
+const TOPICS=[
+ {id:"daily",name:"日常生活",icon:"🏠",desc:"家庭、购物、饮食、时间与日常动作"},
+ {id:"travel",name:"旅行",icon:"✈️",desc:"交通、酒店、出行与旅行交流"},
+ {id:"work",name:"职场",icon:"💼",desc:"工作、同事、会议与职业沟通"},
+ {id:"education",name:"教育",icon:"📚",desc:"学校、学习、课程与知识"},
+ {id:"technology",name:"科技",icon:"💻",desc:"电脑、网络、设备与数字生活"},
+ {id:"health",name:"健康",icon:"🩺",desc:"身体、看病、运动与健康习惯"},
+ {id:"food",name:"餐饮",icon:"🍔",desc:"食物、餐厅、点餐与口味"},
+ {id:"city",name:"城市",icon:"🏙️",desc:"地点、建筑、社区与公共设施"},
+ {id:"society",name:"社会",icon:"🌍",desc:"人与人、社区、权利与公共生活"},
+ {id:"government",name:"政府与法律",icon:"⚖️",desc:"规则、法律、政府与公民生活"},
+ {id:"economy",name:"经济",icon:"💳",desc:"金钱、价格、消费与经济活动"},
+ {id:"media",name:"媒体",icon:"📰",desc:"新闻、信息、网络与沟通"},
+ {id:"arts",name:"艺术",icon:"🎨",desc:"音乐、电影、绘画与文化"},
+ {id:"science",name:"科学",icon:"🔬",desc:"科学、研究、自然现象"},
+ {id:"environment",name:"环境",icon:"🌱",desc:"天气、环境保护与自然资源"},
+ {id:"nature",name:"自然",icon:"🌳",desc:"动物、植物、地理与户外"},
+ {id:"emotion",name:"情绪与情感",icon:"❤️",desc:"感受、性格、人际关系"},
+ {id:"thinking",name:"思维与表达",icon:"💬",desc:"观点、原因、解释与讨论"},
+ {id:"sport",name:"运动",icon:"⚽",desc:"体育、健身与比赛"},
+ {id:"history",name:"历史",icon:"🏛️",desc:"过去、年代、人物与历史事件"}
+];
+const CATEGORY_LABELS={
+ "日常生活":"daily","生活":"daily","餐饮":"food","餐厅点餐":"food","旅行":"travel","职场":"work","教育":"education","科技":"technology","健康":"health","社会":"society","政法":"government","经济":"economy","媒体":"media","艺术":"arts","科学":"science","环境":"environment","自然":"nature","情绪与情感":"emotion","思维表达":"thinking","运动":"sport","历史":"history","城市":"city"
+};
+const $=id=>document.getElementById(id);
+const STORAGE_KEY="ym782-english-academy-v1";
+const DAILY_GOAL=20;
+let words=[];
+let selectedLevel="A1";
+let selectedMode="learn";
+let session=null;
+let lastSession={mode:"learn",topic:"all"};
+let audioPlayer=null;
+let toastTimer=null;
+let store=loadStore();
+
+function loadStore(){
+ try{
+  const raw=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");
+  return {progress:raw.progress&&typeof raw.progress==="object"?raw.progress:{},today:raw.today||"",todayXp:Number(raw.todayXp)||0,streak:Number(raw.streak)||0,lastStudyDate:raw.lastStudyDate||"",totalXp:Number(raw.totalXp)||0,sessions:Number(raw.sessions)||0};
+ }catch(_){return {progress:{},today:"",todayXp:0,streak:0,lastStudyDate:"",totalXp:0,sessions:0};}
+}
+function saveStore(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(store));}catch(_){notify("浏览器存储空间不足，学习进度可能无法保存。");}}
+function todayString(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function dayNumber(s){if(!s)return 0;const p=s.split("-").map(Number);return Math.floor(Date.UTC(p[0],p[1]-1,p[2])/86400000);}
+function updateStudyDay(){
+ const today=todayString();
+ if(store.today!==today){store.today=today;store.todayXp=0;}
+ if(store.lastStudyDate!==today){
+  const gap=dayNumber(today)-dayNumber(store.lastStudyDate);
+  store.streak=gap===1?store.streak+1:1;
+  store.lastStudyDate=today;
+ }
+}
+function awardXP(n){updateStudyDay();store.todayXp+=n;store.totalXp+=n;saveStore();renderStats();}
+function wordKey(w){return String(w.w||"").toLowerCase().trim();}
+function getProgress(w){const k=wordKey(w);if(!store.progress[k])store.progress[k]={correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};return store.progress[k];}
+function escapeHTML(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function topicId(w){return CATEGORY_LABELS[w.cat]||w.topic||"daily";}
+function topicName(id){const t=TOPICS.find(x=>x.id===id);return t?t.name:"综合";}
+function levelWords(){return words.filter(w=>w.level===selectedLevel);}
+function masteredCount(list){return list.filter(w=>getProgress(w).mastered).length;}
+function dueWords(){const now=Date.now();return words.filter(w=>{const p=getProgress(w);return p.inWrongBook||(p.due>0&&p.due<=now);});}
+function renderStats(){
+ const due=dueWords().length;
+ $("todayXp").textContent=store.today===todayString()?store.todayXp:0;
+ $("streak").textContent=store.streak;
+ $("knownCount").textContent=words.length?masteredCount(words):0;
+ $("dueCount").textContent=due;
+ const xp=store.today===todayString()?store.todayXp:0;
+ $("goalFill").style.width=Math.min(100,xp/DAILY_GOAL*100)+"%";
+ $("goalText").textContent=xp+" / "+DAILY_GOAL+" XP";
+ $("reviewNumber").textContent=due;
+ $("reviewText").textContent=due?"有 "+due+" 个单词需要复习。答对后会逐步延长复习间隔。":"暂时没有到期的复习词。可以先学习新词，错题会自动收集。";
+ $("reviewBtn").disabled=due===0;
+}
+function renderSearch(){
+ const q=$("wordSearch").value.trim().toLowerCase();
+ if(!q){$("searchResults").innerHTML="";return;}
+ const found=words.filter(w=>(w.level===selectedLevel)&&[w.w,w.zh,w.ex,w.tr].join(" ").toLowerCase().includes(q)).slice(0,8);
+ if(!found.length){$("searchResults").innerHTML='<div class="section-sub">没有找到匹配的词汇。</div>';return;}
+ $("searchResults").innerHTML='<div class="search-results">'+found.map(w=>'<div class="search-item"><div><strong>'+escapeHTML(w.w)+'</strong><small>'+escapeHTML(w.zh)+'</small></div><button data-single="'+escapeHTML(wordKey(w))+'">学习这个词</button></div>').join("")+'</div>';
+}
+function renderTopics(){
+ const list=levelWords();
+ $("topicCount").textContent=list.length+" 个词汇 · "+TOPICS.length+" 个主题";
+ $("topicGrid").innerHTML=TOPICS.map(t=>{
+  const pool=list.filter(w=>topicId(w)===t.id);
+  const known=masteredCount(pool);
+  const percent=pool.length?Math.round(known/pool.length*100):0;
+  return '<article class="topic"><div class="topic-top"><div class="topic-icon">'+t.icon+'</div><div><h3>'+t.name+'</h3><p>'+t.desc+'</p></div></div><div class="topic-meta"><span>'+pool.length+' 个词 · '+Math.ceil(pool.length/10)+' 课</span><span>'+known+'/'+pool.length+' 已掌握</span></div><div class="progress"><span style="width:'+percent+'%"></span></div><button class="btn primary" data-topic="'+t.id+'" '+(pool.length?'':'disabled')+'>'+(pool.length?'开始课程':'该等级暂无词汇')+'</button></article>';
+ }).join("");
+}
+function renderHome(){
+ $("homeView").classList.remove("hidden");$("sessionView").classList.add("hidden");$("endView").classList.add("hidden");
+ $("levelSelect").value=selectedLevel;
+ document.querySelectorAll("[data-mode]").forEach(b=>b.classList.toggle("active",b.dataset.mode===selectedMode));
+ renderStats();renderTopics();renderSearch();
+}
+function notify(message){
+ const el=$("toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400);
+}
+function playWord(w){
+ if(audioPlayer){audioPlayer.pause();audioPlayer=null;}
+ const id=w.audioId||String(w.w||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+ const url=AUDIO_BASE+encodeURIComponent(id)+".mp3";
+ let fallbackUsed=false;
+ const fallback=function(){if(fallbackUsed)return;fallbackUsed=true;speakUS(w.w);};
+ try{
+  audioPlayer=new Audio(url);audioPlayer.preload="none";
+  audioPlayer.onerror=fallback;
+  const promise=audioPlayer.play();
+  if(promise&&promise.catch)promise.catch(fallback);
+ }catch(_){fallback();}
+}
+function speakUS(text){
+ if(!("speechSynthesis" in window)||typeof SpeechSynthesisUtterance==="undefined"){notify("当前浏览器无法播放语音，请检查音频连接。");return;}
+ window.speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.88;
+ const voices=window.speechSynthesis.getVoices();
+ const voice=voices.find(v=>/^en-US$/i.test(v.lang)&&/natural|google|samantha|jenny|aria|ava/i.test(v.name))||voices.find(v=>/^en-US$/i.test(v.lang));
+ if(voice)u.voice=voice;
+ window.speechSynthesis.speak(u);
+}
+function sessionPool(mode,topic){
+ let pool=words.filter(w=>w.level===selectedLevel&&(topic==="all"||topicId(w)===topic));
+ if(mode==="review"){
+  const due=dueWords();pool=due.length?due:words.filter(w=>getProgress(w).inWrongBook);
+ }else if(mode==="learn"){
+  pool=pool.filter(w=>!getProgress(w).mastered);
+  pool.sort((a,b)=>(getProgress(a).due||0)-(getProgress(b).due||0));
+ }else{
+  pool=shuffle(pool);
+ }
+ return pool;
+}
+function startSession(mode,topic,singleWord){
+ let pool=singleWord?[singleWord]:sessionPool(mode,topic);
+ if(mode==="review")pool=sessionPool("review","all");
+ if(!pool.length){notify(mode==="review"?"错题本目前是空的，先去学习一些新词吧。":"这个主题暂时没有可练习的词汇。");return;}
+ const batch=mode==="learn"?pool.slice(0,10):shuffle(pool).slice(0,10);
+ lastSession={mode:mode,topic:topic||"all"};
+ session={mode:mode,topic:topic||"all",words:batch,index:0,correct:0,wrong:0,xp:0,answered:false,selected:[],tokens:[],single:!!singleWord};
+ $("homeView").classList.add("hidden");$("endView").classList.add("hidden");$("sessionView").classList.remove("hidden");
+ renderQuestion();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function modeLabel(mode){return {learn:"单词学习",listen:"听音辨词",spell:"拼写训练",sentence:"句子组装",review:"错题复习"}[mode]||"学习";}
+function renderQuestion(){
+ const w=session.words[session.index];session.answered=false;session.selected=[];session.tokens=[];
+ $("sessionLabel").textContent=selectedLevel+" · "+(session.mode==="review"?"错题复习":topicName(session.topic))+" · "+modeLabel(session.mode);
+ $("sessionCount").textContent="第 "+(session.index+1)+" / "+session.words.length+" 题";
+ $("sessionProgress").style.width=(session.index/session.words.length*100)+"%";
+ const area=$("questionArea");
+ if(session.mode==="learn"){
+  area.innerHTML='<div class="q-kicker">WORD CARD · '+escapeHTML(w.level)+'</div><div class="word-display">'+escapeHTML(w.w)+'</div><div class="ipa">'+escapeHTML(w.ipa||"")+'</div><div class="meaning">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 播放美式发音</button><div class="example"><div class="example-en">'+escapeHTML(w.ex||"")+'</div><div class="example-zh">'+escapeHTML(w.tr||"")+'</div></div><div class="q-sub" style="margin-top:16px">你是否已经认识并能使用这个词？</div><div class="answer-row"><button class="btn good" data-answer="yes">✓ 认识，记住了</button><button class="btn warn" data-answer="no">↻ 还不熟，再练习</button></div>';
+ }else if(session.mode==="listen"){
+  const distractors=shuffle(words.filter(x=>x.level===selectedLevel&&wordKey(x)!==wordKey(w))).slice(0,3);
+  const options=shuffle([w].concat(distractors));
+  session.options=options;
+  area.innerHTML='<div class="q-kicker">LISTENING</div><div class="q-title">听发音，选择你听到的单词</div><p class="q-sub">先听声音，再判断单词。可以重复播放。</p><button class="audio-btn" data-audio="yes">▶ 播放美式发音</button><div class="options">'+options.map(x=>'<button class="option" data-option="'+escapeHTML(wordKey(x))+'">'+escapeHTML(x.w)+'</button>').join("")+'</div>';
+ }else if(session.mode==="spell"){
+  area.innerHTML='<div class="q-kicker">SPELLING</div><div class="q-title">根据中文意思拼写英文</div><p class="q-sub">注意字母顺序、单词结尾和空格。</p><div class="meaning" style="font-size:21px;margin:18px 0">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 听单词发音</button><div class="answer-row"><input id="spellInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="在这里输入英文单词"><button class="btn primary" id="checkSpell">检查答案</button></div>';
+  setTimeout(()=>{const input=$("spellInput");if(input)input.focus();},60);
+ }else if(session.mode==="sentence"){
+  const sentence=w.ex||"";
+  session.tokens=sentence.trim().split(/\s+/).map((text,index)=>({id:index,text:text}));
+  session.scrambled=shuffle(session.tokens);
+  area.innerHTML='<div class="q-kicker">SENTENCE BUILDER</div><div class="q-title">把单词排列成正确的英文句子</div><p class="q-sub">根据中文意思组织句子。点击下方单词，按正确顺序排列。</p><div class="meaning" style="font-size:16px;margin:14px 0">'+escapeHTML(w.tr||w.zh)+'</div><div class="section-sub">你的句子</div><div class="token-zone" id="answerTokens"></div><div class="section-sub" style="margin-top:13px">可选单词</div><div class="token-zone" id="availableTokens"></div><div class="answer-row"><button class="btn soft" id="clearTokens">清空重排</button><button class="btn primary" id="checkSentence">检查句子</button><button class="audio-btn" data-audio="yes">🔊 听正确发音</button></div>';
+  renderSentenceTokens();
+ }
+}
+function renderSentenceTokens(){
+ if(!session||session.mode!=="sentence")return;
+ const selected=new Set(session.selected);
+ $("answerTokens").innerHTML=session.selected.length?session.selected.map(id=>{const t=session.tokens.find(x=>x.id===id);return '<button class="token answer" data-remove-token="'+id+'">'+escapeHTML(t.text)+'</button>';}).join(""):'<span class="section-sub">点击下面的单词，把句子放在这里。</span>';
+ $("availableTokens").innerHTML=session.scrambled.map(t=>'<button class="token '+(selected.has(t.id)?"used":"")+'" data-pick-token="'+t.id+'" '+(selected.has(t.id)?"disabled":"")+'>'+escapeHTML(t.text)+'</button>').join("");
+}
+function normalizeAnswer(s){return String(s||"").toLowerCase().trim().replace(/[’']/g,"'").replace(/[.!?,;:]+$/g,"").replace(/\s+/g," ");}
+function recordAnswer(w,correct){
+ const p=getProgress(w);
+ if(correct){
+  p.correct++;p.streak++;
+  const intervals=[1,3,7,14,30];p.interval=intervals[Math.min(p.streak-1,intervals.length-1)];
+  p.due=Date.now()+p.interval*86400000;
+  p.mastered=p.streak>=3;
+  if(p.streak>=2)p.inWrongBook=false;
+ }else{
+  p.wrong++;p.streak=0;p.interval=0;p.due=Date.now()+30*60*1000;p.mastered=false;p.inWrongBook=true;
+ }
+ saveStore();renderStats();
+}
+function showFeedback(correct,title,detail){
+ const area=$("questionArea");
+ const feedback=document.createElement("div");feedback.className="feedback "+(correct?"good":"bad");
+ feedback.innerHTML="<strong>"+(correct?"✓ "+escapeHTML(title||"回答正确！"):"✗ "+escapeHTML(title||"再试一次。"))+"</strong>"+(detail?'<div class="explain">'+escapeHTML(detail)+'</div>':"");
+ area.appendChild(feedback);
+ const next=document.createElement("button");next.className="btn primary";next.style.marginTop="14px";next.textContent=session.index===session.words.length-1?"完成本轮":"下一题 →";next.id="nextQuestion";area.appendChild(next);
+}
+function submitAnswer(correct,detail){
+ if(session.answered)return;
+ session.answered=true;
+ const w=session.words[session.index];
+ recordAnswer(w,correct);
+ if(correct){session.correct++;session.xp+=10;awardXP(10);}
+ else{session.wrong++;session.xp+=2;awardXP(2);}
+ const mode=session.mode;
+ if(mode==="listen"){
+  document.querySelectorAll("[data-option]").forEach(b=>{
+   b.disabled=true;
+   if(b.dataset.option===wordKey(w))b.classList.add("correct");
+   else if(b.classList.contains("chosen"))b.classList.add("wrong");
+  });
+ }
+ if(mode==="spell"||mode==="sentence"||mode==="learn"){
+  document.querySelectorAll("#questionArea button").forEach(b=>{if(b.dataset.answer||b.id==="checkSpell"||b.id==="checkSentence")b.disabled=true;});
+ }
+ showFeedback(correct,correct?"很好！":"正确答案："+w.w,(detail||"")+((mode==="spell"||mode==="sentence"||!correct)?" 例句："+w.ex+"（"+w.tr+"）":""));
+}
+function finishSession(){
+ $("sessionView").classList.add("hidden");$("homeView").classList.add("hidden");$("endView").classList.remove("hidden");
+ $("endXp").textContent="+"+session.xp+" XP";
+ $("endSummary").textContent="本轮完成 "+session.words.length+" 题，答对 "+session.correct+" 题，需要再练习 "+session.wrong+" 题。掌握词汇会在连续答对后逐步增加。";
+ store.sessions++;saveStore();renderStats();
+}
+function nextQuestion(){
+ if(!session)return;
+ if(session.index+1>=session.words.length){finishSession();return;}
+ session.index++;renderQuestion();
+}
+function handleQuestionClick(e){
+ const target=e.target.closest("button");if(!target||!session)return;
+ if(target.dataset.audio){playWord(session.words[session.index]);return;}
+ if(target.dataset.answer){submitAnswer(target.dataset.answer==="yes",target.dataset.answer==="yes"?"你标记为已认识。":"这个词已加入错题复习。");return;}
+ if(target.dataset.option){
+  if(session.answered)return;
+  const correct=target.dataset.option===wordKey(session.words[session.index]);
+  target.classList.add("chosen");
+  submitAnswer(correct,correct?"听力辨认正确。":"再听一次，注意单词的重音和元音。");return;
+ }
+ if(target.dataset.pickToken!==undefined){
+  if(session.answered)return;
+  const id=Number(target.dataset.pickToken);if(!session.selected.includes(id))session.selected.push(id);renderSentenceTokens();return;
+ }
+ if(target.dataset.removeToken!==undefined){
+  if(session.answered)return;
+  const id=Number(target.dataset.removeToken);session.selected=session.selected.filter(x=>x!==id);renderSentenceTokens();return;
+ }
+ if(target.id==="clearTokens"&&!session.answered){session.selected=[];renderSentenceTokens();return;}
+ if(target.id==="checkSentence"&&!session.answered){
+  const answer=session.selected.map(id=>session.tokens.find(t=>t.id===id).text).join(" ");
+  const correct=normalizeAnswer(answer)===normalizeAnswer(session.words[session.index].ex);
+  submitAnswer(correct,correct?"句子顺序正确。":"正确句子："+session.words[session.index].ex);return;
+ }
+ if(target.id==="checkSpell"&&!session.answered){checkSpelling();return;}
+ if(target.id==="nextQuestion"){nextQuestion();return;}
+}
+function checkSpelling(){
+ const input=$("spellInput");if(!input||session.answered)return;
+ const w=session.words[session.index],answer=input.value;
+ const correct=normalizeAnswer(answer)===normalizeAnswer(w.w);
+ submitAnswer(correct,correct?"拼写正确。":"正确拼写："+w.w);
+}
+function exitSession(){
+ if(session&&!session.answered){const w=session.words[session.index];}
+ session=null;renderHome();window.scrollTo({top:0,behavior:"smooth"});
+}
+function startReview(){startSession("review","all");}
+$("levelSelect").addEventListener("change",e=>{selectedLevel=e.target.value;renderHome();});
+$("modeGrid").addEventListener("click",e=>{
+ const b=e.target.closest("[data-mode]");if(!b)return;
+ selectedMode=b.dataset.mode;document.querySelectorAll("[data-mode]").forEach(x=>x.classList.toggle("active",x===b));
+});
+$("topicGrid").addEventListener("click",e=>{
+ const b=e.target.closest("[data-topic]");if(!b)return;
+ startSession(selectedMode,b.dataset.topic);
+});
+$("reviewBtn").addEventListener("click",startReview);
+$("wordSearch").addEventListener("input",renderSearch);
+$("searchResults").addEventListener("click",e=>{
+ const b=e.target.closest("[data-single]");if(!b)return;
+ const w=words.find(x=>wordKey(x)===b.dataset.single);if(w)startSession("learn",topicId(w),w);
+});
+$("questionArea").addEventListener("click",handleQuestionClick);
+$("questionArea").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="spellInput"){e.preventDefault();checkSpelling();}});
+$("exitSession").addEventListener("click",exitSession);
+$("skipQuestion").addEventListener("click",()=>{
+ if(!session)return;
+ if(!session.answered){const w=session.words[session.index];recordAnswer(w,false);session.wrong++;session.xp+=2;awardXP(2);session.answered=true;showFeedback(false,"已加入复习", "正确答案："+w.w);}
+ nextQuestion();
+});
+$("againBtn").addEventListener("click",()=>{const x=lastSession;startSession(x.mode,x.topic);});
+$("homeBtn").addEventListener("click",()=>{session=null;renderHome();});
+async function init(){
+ try{
+  const response=await fetch(DATA_URL,{cache:"force-cache"});
+  if(!response.ok)throw new Error("词库文件读取失败（"+response.status+"）");
+  const data=await response.json();
+  if(!Array.isArray(data.words))throw new Error("词库数据格式不正确");
+  words=data.words.filter(w=>w&&(w.level==="A1"||w.level==="A2")&&w.w&&w.zh);
+  $("topicCount").textContent=words.length+" 个词汇 · "+TOPICS.length+" 个主题";
+  renderHome();
+ }catch(err){
+  $("topicGrid").innerHTML='<div class="loading">词库暂时无法加载。请确认已部署 cefr-vocabulary.json，稍后刷新页面重试。<br><small>'+escapeHTML(err.message)+'</small></div>';
+  $("topicCount").textContent="加载失败";
+ }
+}
+init();
+</script>
+</body>
+</html>
