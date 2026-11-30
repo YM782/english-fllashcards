@@ -142,7 +142,7 @@ function readAloud(){
  const voices=synth.getVoices().filter(v=>/^en[-_]us$/i.test(v.lang));if(voices.length)u.voice=voices[0];synth.speak(u);
 }
 $('readingList').addEventListener('click',e=>{const b=e.target.closest('[data-index]');if(!b)return;current=Number(b.dataset.index);renderList();renderArticle()});
-$('article').addEventListener('change',e=>{const el=e.target;if(!el.matches('input[type=radio]')||checked[current])return;const n=Number(el.name.slice(1));answers[current]=answers[current]||{};answers[current][n]=Number(el.value)});
+$('article').addEventListener('change',e=>{const el=e.target;if(!el.matches('input[type=radio]')||checked[current])return;const n=Number(el.name.slice(1));answers[current]=answers[current]||{};answers[current][n]=Number(el.value);$('result').classList.remove('show')});
 $('article').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='readAloud')readAloud();
