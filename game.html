@@ -281,9 +281,9 @@ function playCurrentListeningWord(){
  if(voice)u.voice=voice;speechSynthesis.speak(u);
 }
 const roleplayTurns=[
- {waiter:'Hi! Welcome! How are you doing today?',waiterZh:'你好！欢迎光临！今天过得怎么样？',task:'友好地回答：我很好，谢谢。你呢？',hint:'使用 How about you? 把问题礼貌地问回去。',answer:"I'm good, thanks. How about you?",options:["I'm good, thanks. How about you?","I want a cheeseburger.","Just one menu, please."],tip:'How about you? = 你呢？这是自然的寒暄方式。'},
+ {waiter:'Hi! Welcome! How are you doing today?',waiterZh:'你好！欢迎光临！今天过得怎么样？',alternatives:["I'm doing well, thanks. How about you?","Pretty good, thanks. How about you?"],task:'友好地回答：我很好，谢谢。你呢？',hint:'使用 How about you? 把问题礼貌地问回去。',answer:"I'm good, thanks. How about you?",options:["I'm good, thanks. How about you?","I want a cheeseburger.","Just one menu, please."],tip:'How about you? = 你呢？这是自然的寒暄方式。'},
  {waiter:'Is it just you today?',waiterZh:'今天就你一个人吗？',task:'回答：是的，就我一个人。',hint:'简短自然地回答即可。',answer:'Yes, just me.',options:['Yes, just me.','No, I am menu.','I like credit cards.'],tip:'just me 是口语中表示“就我一个人”的自然说法。'},
- {waiter:'You can sit right over here.',waiterZh:'你可以坐在这边。',task:'向服务员道谢。',hint:'一个简单的礼貌表达。',answer:'Thank you.',options:['Thank you.','What do you recommend?','Can I pay by card?'],tip:'Thank you. 是最常见、自然的感谢表达。'},
+ {waiter:'You can sit right over here.',waiterZh:'你可以坐在这边。',alternatives:['Thanks.'],task:'向服务员道谢。',hint:'一个简单的礼貌表达。',answer:'Thank you.',options:['Thank you.','What do you recommend?','Can I pay by card?'],tip:'Thank you. 是最常见、自然的感谢表达。'},
  {waiter:'Are you ready to order?',waiterZh:'你准备好点餐了吗？',task:'礼貌地询问：我可以看看菜单吗？',hint:'用 Could I…? 提出礼貌请求。',answer:'Could I see the menu, please?',options:['Could I see the menu, please?','I am worried about the menu.','The menu is popular.'],tip:'Could I + 动词原形…? 是礼貌请求句型。'},
  {waiter:'Of course! Here you go.',waiterZh:'当然！给你。',task:'接过菜单后表示感谢。',hint:'可以简单回答。',answer:'Thanks.',options:['Thanks.','I have several questions.','No tomato, please.'],tip:'Thanks. 比 Thank you 稍微随意，适合日常交流。'},
  {waiter:'What can I get for you?',waiterZh:'您想点些什么？',task:'询问服务员有什么推荐。',hint:'用 What do you…? 询问建议。',answer:'What do you recommend?',options:['What do you recommend?','Where is the Constitution?','I remain silent.'],tip:'recommend = 推荐；What do you recommend? 是餐厅常用句。'},
@@ -296,14 +296,14 @@ const roleplayTurns=[
  {waiter:'Would you like the check?',waiterZh:'您需要账单吗？',task:'回答：是的，谢谢。我可以刷卡吗？',hint:'Can I pay by card? 是结账时的常用表达。',answer:'Yes, please. Can I pay by card?',options:['Yes, please. Can I pay by card?','No, I would like a cheeseburger.','I agree with your opinion.'],tip:'Can I pay by card? = 我可以刷卡吗？'},
  {waiter:'Absolutely. We accept credit cards.',waiterZh:'当然。我们接受信用卡。',task:'表示感谢并结束对话。',hint:'用 Great, thanks! 自然收尾。',answer:'Great, thank you!',options:['Great, thank you!','I need an auxiliary menu.','Remain silent, please.'],tip:'Great! 表示“太好了”；thank you 礼貌地结束交流。'}
 ];
-let roleIndex=0,roleFirstTry=0,roleCorrect=0,roleAnswered=false,roleRecognition=null;
+let roleIndex=0,roleFirstTry=0,roleCorrect=0,roleAnswered=false,roleAttempts=0,roleRecognition=null;
 function speakEnglishLine(line){
  if(!('speechSynthesis'in window)){toast('当前浏览器不支持语音播放');return}
  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(line);u.lang='en-US';u.rate=.9;
  const vs=speechSynthesis.getVoices();const v=vs.find(x=>/^en-US$/i.test(x.lang)&&/natural|google|samantha|jenny|aria|ava/i.test(x.name))||vs.find(x=>/^en-US$/i.test(x.lang));if(v)u.voice=v;speechSynthesis.speak(u);
 }
 function renderRoleTurn(){
- const t=roleplayTurns[roleIndex];roleAnswered=false;
+ const t=roleplayTurns[roleIndex];roleAnswered=false;roleAttempts=0;
  $('roleCount').textContent=(roleIndex+1)+' / '+roleplayTurns.length;
  $('roleProgress').style.width=(roleIndex/roleplayTurns.length*100)+'%';
  $('roleXp').textContent=progress.xp;
@@ -320,14 +320,18 @@ function answerRoleplay(text,source){
  if(roleAnswered)return;
  const t=roleplayTurns[roleIndex],answer=normalizeSpoken(text);
  const accepted=[t.answer].concat(t.alternatives||[]).map(normalizeSpoken);
+ const reviewQuestion={en:t.answer,zh:t.task,focus:[],structure:t.hint,tip:t.tip,situation:'美国餐厅角色扮演'};
+ roleAttempts++;
  if(accepted.includes(answer)){
-  roleAnswered=true;roleCorrect++;if(source==='first')roleFirstTry++;
+  roleAnswered=true;roleCorrect++;if(roleAttempts===1)roleFirstTry++;
+  recordReview(reviewQuestion,true);
   progress.xp+=5;save();$('roleXp').textContent=progress.xp;
   $('roleFeedback').className='role-feedback show good';
   $('roleFeedback').innerHTML='<b>✓ 回答正确！+5 XP</b>'+escapeHtml(t.tip)+'<small>自然表达：'+escapeHtml(t.answer)+'</small>';
   Array.from($('roleOptions').querySelectorAll('button')).forEach(b=>{b.disabled=true;if(normalizeSpoken(b.textContent)===normalizeSpoken(t.answer))b.style.borderColor='#18845c'});
   $('roleNextBtn').disabled=false;
  }else{
+  recordReview(reviewQuestion,false);
   $('roleFeedback').className='role-feedback show bad';
   $('roleFeedback').innerHTML='<b>再试一次。</b>你说的是：'+escapeHtml(text)+'<small>提示：'+escapeHtml(t.hint)+' 可以再听一遍服务员的问题，或选择其他表达。</small>';
  }
@@ -350,9 +354,9 @@ function startRoleMic(){
   roleRecognition=new SR();roleRecognition.lang='en-US';roleRecognition.interimResults=false;roleRecognition.maxAlternatives=3;
   $('roleMicBtn').textContent='🎙️ 正在聆听…';
   roleRecognition.onresult=function(event){
-   const result=event.results[0];const transcript=result[0].transcript;
+   const result=event.results[0];const transcripts=Array.from(result).map(x=>x.transcript);const t=roleplayTurns[roleIndex];const accepted=[t.answer].concat(t.alternatives||[]).map(normalizeSpoken);const matched=transcripts.find(x=>accepted.includes(normalizeSpoken(x)));
    $('roleMicBtn').textContent='🎙️ 用麦克风回答';
-   answerRoleplay(transcript,'first');
+   answerRoleplay(matched||transcripts[0],'voice');
   };
   roleRecognition.onerror=function(){ $('roleMicBtn').textContent='🎙️ 用麦克风回答';toast('没有识别到语音，请检查麦克风权限或改用文字选项。')};
   roleRecognition.onend=function(){ $('roleMicBtn').textContent='🎙️ 用麦克风回答'};
