@@ -398,7 +398,7 @@ function answerRoleplay(text,source){
  if(roleAnswered)return;
  const t=roleplayTurns[roleIndex],answer=normalizeSpoken(text);
  const accepted=[t.answer].concat(t.alternatives||[]).map(normalizeSpoken);
- const reviewQuestion={en:t.answer,zh:t.task,focus:[],structure:t.hint,tip:t.tip,situation:'美国餐厅角色扮演'};
+ const reviewQuestion={en:t.answer,zh:t.task,focus:[],structure:t.hint,tip:t.tip,situation:currentRoleplayScenario.title+'情景对话'};
  roleAttempts++;
  if(accepted.includes(answer)){
   roleAnswered=true;roleCorrect++;if(roleAttempts===1)roleFirstTry++;
@@ -605,7 +605,7 @@ $('unitGrid').addEventListener('click',function(e){
  let roleCard=e.target.closest('[data-roleplay]');
  if(roleCard){startRoleplay(roleCard.dataset.roleplay);return}
  let mode=e.target.closest('[data-mode]');
- if(mode){if(mode.dataset.mode==='listen')startListening();else if(mode.dataset.mode==='review')startReview();else if(mode.dataset.mode==='roleplay')startRoleplay();else if(mode.dataset.mode==='freetalk')startFreeTalk();return}
+ if(mode){if(mode.dataset.mode==='listen')startListening();else if(mode.dataset.mode==='review')startReview();else if(mode.dataset.mode==='freetalk')startFreeTalk();return}
  let b=e.target.closest('[data-unit]');if(b&&!b.disabled)startLesson(Number(b.dataset.unit));
 });
 $('listenWordBtn').addEventListener('click',playCurrentListeningWord);
