@@ -261,10 +261,11 @@ function updateStudyDay(){
 }
 function awardXP(n){updateStudyDay();store.todayXp+=n;store.totalXp+=n;saveStore();renderStats();}
 function wordKey(w){return String(w.w||"").toLowerCase().trim();}
-function getProgress(w){const k=wordKey(w);if(!store.progress[k])store.progress[k]={correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};return store.progress[k];}
+function getProgress(w){const k=wordKey(w);return store.progress[k]||{correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};}
 function escapeHTML(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
-function topicId(w){return CATEGORY_LABELS[w.cat]||w.topic||"daily";}
+const FOOD_WORDS=new Set(["food","menu","restaurant","waiter","waitress","breakfast","lunch","dinner","meal","snack","drink","water","coffee","tea","milk","juice","bread","rice","meat","chicken","fish","egg","cheese","pizza","burger","cheeseburger","sandwich","vegetable","fruit","apple","banana","orange","potato","tomato","lettuce","salt","sugar","sweet","spicy","bill","check","tip","hungry","thirsty","taste","tasty","delicious","cook","cooking","order","dessert","soup","salad","beef","pork","ice cream","coke","cola"]);
+function topicId(w){return FOOD_WORDS.has(wordKey(w))?"food":CATEGORY_LABELS[w.cat]||w.topic||"daily";}
 function topicName(id){const t=TOPICS.find(x=>x.id===id);return t?t.name:"综合";}
 function levelWords(){return words.filter(w=>w.level===selectedLevel);}
 function masteredCount(list){return list.filter(w=>getProgress(w).mastered).length;}
@@ -291,8 +292,9 @@ function renderSearch(){
 }
 function renderTopics(){
  const list=levelWords();
- $("topicCount").textContent=list.length+" 个词汇 · "+TOPICS.length+" 个主题";
- $("topicGrid").innerHTML=TOPICS.map(t=>{
+ const activeTopics=TOPICS.filter(t=>list.some(w=>topicId(w)===t.id));
+ $("topicCount").textContent=list.length+" 个词汇 · "+activeTopics.length+" 个主题";
+ $("topicGrid").innerHTML=activeTopics.map(t=>{
   const pool=list.filter(w=>topicId(w)===t.id);
   const known=masteredCount(pool);
   const percent=pool.length?Math.round(known/pool.length*100):0;
@@ -386,7 +388,7 @@ function renderSentenceTokens(){
 }
 function normalizeAnswer(s){return String(s||"").toLowerCase().trim().replace(/[’']/g,"'").replace(/[.!?,;:]+$/g,"").replace(/\s+/g," ");}
 function recordAnswer(w,correct){
- const p=getProgress(w);
+ const p=getProgress(w);store.progress[wordKey(w)]=p;
  if(correct){
   p.correct++;p.streak++;
   const intervals=[1,3,7,14,30];p.interval=intervals[Math.min(p.streak-1,intervals.length-1)];
