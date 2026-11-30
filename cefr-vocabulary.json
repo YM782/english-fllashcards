@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Curated CEFR English Vocabulary",
-    "description": "Original American English vocabulary for A1, A2 and B1 learners, with IPA, Chinese meanings, examples and translations.",
+    "description": "Original curated American English vocabulary for Pre-A1 through B1 learners, with IPA, Chinese meanings, examples and translations. B1 vocabulary is expanded in topic-based batches.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 125,
+    "count": 225,
     "levels": {
       "A1": 30,
       "A2": 40,
-      "B1": 55
+      "B1": 155
     }
   },
   "words": [
@@ -1134,6 +1134,906 @@
       "cat": "思维表达",
       "ex": "Artificial intelligence has a growing impact on work.",
       "tr": "人工智能对工作的影响越来越大。",
+      "level": "B1"
+    },
+    {
+      "w": "employer",
+      "ipa": "/ɪmˈplɔɪɚ/",
+      "zh": "雇主；用人单位",
+      "cat": "职场",
+      "ex": "My employer offers training.",
+      "tr": "我的雇主提供培训。",
+      "level": "B1"
+    },
+    {
+      "w": "employee",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "zh": "雇员；员工",
+      "cat": "职场",
+      "ex": "Every employee has an ID card.",
+      "tr": "每位员工都有一张员工卡。",
+      "level": "B1"
+    },
+    {
+      "w": "career",
+      "ipa": "/kəˈrɪr/",
+      "zh": "职业；职业生涯",
+      "cat": "职场",
+      "ex": "She wants to build a career in technology.",
+      "tr": "她想在科技行业发展职业生涯。",
+      "level": "B1"
+    },
+    {
+      "w": "achievement",
+      "ipa": "/əˈtʃiːvmənt/",
+      "zh": "成就；成绩",
+      "cat": "职场",
+      "ex": "Finishing the project was a big achievement.",
+      "tr": "完成这个项目是一项很大的成就。",
+      "level": "B1"
+    },
+    {
+      "w": "training",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "zh": "培训；训练",
+      "cat": "职场",
+      "ex": "The company provides technical training.",
+      "tr": "公司提供技术培训。",
+      "level": "B1"
+    },
+    {
+      "w": "apply for",
+      "ipa": "/əˈplaɪ fɔːr/",
+      "zh": "申请（职位、机会等）",
+      "cat": "职场",
+      "ex": "I plan to apply for the position.",
+      "tr": "我计划申请这个职位。",
+      "level": "B1"
+    },
+    {
+      "w": "attend",
+      "ipa": "/əˈtend/",
+      "zh": "参加；出席",
+      "cat": "职场",
+      "ex": "All team members must attend the meeting.",
+      "tr": "所有团队成员都必须参加会议。",
+      "level": "B1"
+    },
+    {
+      "w": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "zh": "安排；筹备",
+      "cat": "职场",
+      "ex": "Can you arrange an interview?",
+      "tr": "你能安排一次面试吗？",
+      "level": "B1"
+    },
+    {
+      "w": "solve",
+      "ipa": "/sɑːlv/",
+      "zh": "解决",
+      "cat": "职场",
+      "ex": "We need to solve this problem quickly.",
+      "tr": "我们需要尽快解决这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "suggest",
+      "ipa": "/səˈdʒest/",
+      "zh": "建议；提议",
+      "cat": "职场",
+      "ex": "I suggest starting with a small project.",
+      "tr": "我建议从一个小项目开始。",
+      "level": "B1"
+    },
+    {
+      "w": "support",
+      "ipa": "/səˈpɔːrt/",
+      "zh": "支持；支援",
+      "cat": "职场",
+      "ex": "The IT team supports all departments.",
+      "tr": "IT 团队为所有部门提供支持。",
+      "level": "B1"
+    },
+    {
+      "w": "flexible",
+      "ipa": "/ˈfleksəbəl/",
+      "zh": "灵活的",
+      "cat": "职场",
+      "ex": "The company offers flexible working hours.",
+      "tr": "公司提供灵活的工作时间。",
+      "level": "B1"
+    },
+    {
+      "w": "professional",
+      "ipa": "/prəˈfeʃənəl/",
+      "zh": "专业的；职业的",
+      "cat": "职场",
+      "ex": "Please keep a professional attitude.",
+      "tr": "请保持专业的态度。",
+      "level": "B1"
+    },
+    {
+      "w": "hardware",
+      "ipa": "/ˈhɑːrdwer/",
+      "zh": "硬件",
+      "cat": "科技",
+      "ex": "The problem may be caused by faulty hardware.",
+      "tr": "这个问题可能由硬件故障引起。",
+      "level": "B1"
+    },
+    {
+      "w": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "zh": "安装",
+      "cat": "科技",
+      "ex": "Please install the latest security update.",
+      "tr": "请安装最新的安全更新。",
+      "level": "B1"
+    },
+    {
+      "w": "download",
+      "ipa": "/ˈdaʊnˌloʊd/",
+      "zh": "下载",
+      "cat": "科技",
+      "ex": "You can download the report as a PDF.",
+      "tr": "你可以将报告下载为 PDF。",
+      "level": "B1"
+    },
+    {
+      "w": "upload",
+      "ipa": "/ˈʌpˌloʊd/",
+      "zh": "上传",
+      "cat": "科技",
+      "ex": "Please upload the file to the shared folder.",
+      "tr": "请把文件上传到共享文件夹。",
+      "level": "B1"
+    },
+    {
+      "w": "feature",
+      "ipa": "/ˈfiːtʃɚ/",
+      "zh": "功能；特点",
+      "cat": "科技",
+      "ex": "This feature makes the app easier to use.",
+      "tr": "这个功能让应用更容易使用。",
+      "level": "B1"
+    },
+    {
+      "w": "operate",
+      "ipa": "/ˈɑːpəˌreɪt/",
+      "zh": "操作；运行",
+      "cat": "科技",
+      "ex": "Only trained staff can operate this machine.",
+      "tr": "只有受过培训的员工才能操作这台机器。",
+      "level": "B1"
+    },
+    {
+      "w": "identify",
+      "ipa": "/aɪˈdentəˌfaɪ/",
+      "zh": "识别；确认",
+      "cat": "科技",
+      "ex": "The system can identify unusual activity.",
+      "tr": "该系统能够识别异常活动。",
+      "level": "B1"
+    },
+    {
+      "w": "secure",
+      "ipa": "/sɪˈkjʊr/",
+      "zh": "安全的；保护",
+      "cat": "科技",
+      "ex": "Use a secure connection when sending private data.",
+      "tr": "发送私人数据时请使用安全连接。",
+      "level": "B1"
+    },
+    {
+      "w": "threat",
+      "ipa": "/θret/",
+      "zh": "威胁；风险",
+      "cat": "科技",
+      "ex": "The report describes a new security threat.",
+      "tr": "报告描述了一种新的安全威胁。",
+      "level": "B1"
+    },
+    {
+      "w": "attack",
+      "ipa": "/əˈtæk/",
+      "zh": "攻击；袭击",
+      "cat": "科技",
+      "ex": "The company detected an attack on its network.",
+      "tr": "公司检测到针对其网络的一次攻击。",
+      "level": "B1"
+    },
+    {
+      "w": "recover",
+      "ipa": "/rɪˈkʌvɚ/",
+      "zh": "恢复；康复",
+      "cat": "科技",
+      "ex": "We can recover the files from a backup.",
+      "tr": "我们可以从备份中恢复文件。",
+      "level": "B1"
+    },
+    {
+      "w": "monitor",
+      "ipa": "/ˈmɑːnɪtɚ/",
+      "zh": "监控；持续观察",
+      "cat": "科技",
+      "ex": "The team monitors network activity.",
+      "tr": "团队持续监控网络活动。",
+      "level": "B1"
+    },
+    {
+      "w": "remote",
+      "ipa": "/rɪˈmoʊt/",
+      "zh": "远程的；偏远的",
+      "cat": "科技",
+      "ex": "She works remotely three days a week.",
+      "tr": "她每周有三天远程办公。",
+      "level": "B1"
+    },
+    {
+      "w": "software update",
+      "ipa": "/ˈsɔːftˌwer ˈʌpˌdeɪt/",
+      "zh": "软件更新",
+      "cat": "科技",
+      "ex": "The software update fixes several problems.",
+      "tr": "这次软件更新修复了几个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "technical issue",
+      "ipa": "/ˈteknɪkəl ˈɪʃuː/",
+      "zh": "技术问题",
+      "cat": "科技",
+      "ex": "Please report any technical issue to the support team.",
+      "tr": "如有技术问题，请向支持团队报告。",
+      "level": "B1"
+    },
+    {
+      "w": "data breach",
+      "ipa": "/ˈdeɪtə briːtʃ/",
+      "zh": "数据泄露",
+      "cat": "科技",
+      "ex": "The company informed users about the data breach.",
+      "tr": "公司将数据泄露事件通知了用户。",
+      "level": "B1"
+    },
+    {
+      "w": "user account",
+      "ipa": "/ˈjuːzɚ əˈkaʊnt/",
+      "zh": "用户账户",
+      "cat": "科技",
+      "ex": "You need a user account to access the service.",
+      "tr": "你需要用户账户才能使用这项服务。",
+      "level": "B1"
+    },
+    {
+      "w": "agree",
+      "ipa": "/əˈɡriː/",
+      "zh": "同意",
+      "cat": "思维表达",
+      "ex": "I agree with your main point.",
+      "tr": "我同意你的主要观点。",
+      "level": "B1"
+    },
+    {
+      "w": "disagree",
+      "ipa": "/ˌdɪsəˈɡriː/",
+      "zh": "不同意",
+      "cat": "思维表达",
+      "ex": "We can disagree and still respect each other.",
+      "tr": "我们可以意见不同，但仍然互相尊重。",
+      "level": "B1"
+    },
+    {
+      "w": "argument",
+      "ipa": "/ˈɑːrɡjəmənt/",
+      "zh": "论点；争论",
+      "cat": "思维表达",
+      "ex": "She gave a clear argument for the proposal.",
+      "tr": "她为这项提议提出了清晰的论据。",
+      "level": "B1"
+    },
+    {
+      "w": "reason",
+      "ipa": "/ˈriːzən/",
+      "zh": "原因；理由",
+      "cat": "思维表达",
+      "ex": "What is the main reason for this change?",
+      "tr": "这次改变的主要原因是什么？",
+      "level": "B1"
+    },
+    {
+      "w": "point of view",
+      "ipa": "/ˌpɔɪnt əv ˈvjuː/",
+      "zh": "观点；看法",
+      "cat": "思维表达",
+      "ex": "I understand your point of view.",
+      "tr": "我理解你的观点。",
+      "level": "B1"
+    },
+    {
+      "w": "attitude",
+      "ipa": "/ˈætəˌtuːd/",
+      "zh": "态度",
+      "cat": "思维表达",
+      "ex": "A positive attitude can help you learn.",
+      "tr": "积极的态度能帮助你学习。",
+      "level": "B1"
+    },
+    {
+      "w": "behavior",
+      "ipa": "/bɪˈheɪvjɚ/",
+      "zh": "行为；举止",
+      "cat": "思维表达",
+      "ex": "The study looks at human behavior.",
+      "tr": "这项研究关注人类行为。",
+      "level": "B1"
+    },
+    {
+      "w": "relationship",
+      "ipa": "/rɪˈleɪʃənˌʃɪp/",
+      "zh": "关系",
+      "cat": "思维表达",
+      "ex": "Trust is important in a working relationship.",
+      "tr": "信任在工作关系中很重要。",
+      "level": "B1"
+    },
+    {
+      "w": "decision",
+      "ipa": "/dɪˈsɪʒən/",
+      "zh": "决定；决策",
+      "cat": "思维表达",
+      "ex": "We need more information before making a decision.",
+      "tr": "做决定前我们需要更多信息。",
+      "level": "B1"
+    },
+    {
+      "w": "consider",
+      "ipa": "/kənˈsɪdɚ/",
+      "zh": "考虑",
+      "cat": "思维表达",
+      "ex": "Please consider all the options.",
+      "tr": "请考虑所有选项。",
+      "level": "B1"
+    },
+    {
+      "w": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "zh": "避免",
+      "cat": "思维表达",
+      "ex": "Try to avoid making the same mistake.",
+      "tr": "尽量避免犯同样的错误。",
+      "level": "B1"
+    },
+    {
+      "w": "involve",
+      "ipa": "/ɪnˈvɑːlv/",
+      "zh": "涉及；使参与",
+      "cat": "思维表达",
+      "ex": "The project involves several departments.",
+      "tr": "这个项目涉及几个部门。",
+      "level": "B1"
+    },
+    {
+      "w": "require",
+      "ipa": "/rɪˈkwaɪr/",
+      "zh": "需要；要求",
+      "cat": "思维表达",
+      "ex": "This job requires strong communication skills.",
+      "tr": "这份工作需要很强的沟通能力。",
+      "level": "B1"
+    },
+    {
+      "w": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "zh": "提供",
+      "cat": "思维表达",
+      "ex": "The website provides useful learning materials.",
+      "tr": "这个网站提供有用的学习材料。",
+      "level": "B1"
+    },
+    {
+      "w": "allow",
+      "ipa": "/əˈlaʊ/",
+      "zh": "允许",
+      "cat": "思维表达",
+      "ex": "The rules allow students to ask questions.",
+      "tr": "规则允许学生提问。",
+      "level": "B1"
+    },
+    {
+      "w": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "zh": "拒绝",
+      "cat": "思维表达",
+      "ex": "He refused to share his password.",
+      "tr": "他拒绝分享自己的密码。",
+      "level": "B1"
+    },
+    {
+      "w": "accept",
+      "ipa": "/əkˈsept/",
+      "zh": "接受；认可",
+      "cat": "思维表达",
+      "ex": "The company accepted her application.",
+      "tr": "公司接受了她的申请。",
+      "level": "B1"
+    },
+    {
+      "w": "affect",
+      "ipa": "/əˈfekt/",
+      "zh": "影响（动词）",
+      "cat": "思维表达",
+      "ex": "Lack of sleep can affect your concentration.",
+      "tr": "睡眠不足会影响你的注意力。",
+      "level": "B1"
+    },
+    {
+      "w": "effect",
+      "ipa": "/ɪˈfekt/",
+      "zh": "影响；效果（名词）",
+      "cat": "思维表达",
+      "ex": "The new policy had a positive effect.",
+      "tr": "新政策产生了积极影响。",
+      "level": "B1"
+    },
+    {
+      "w": "cause",
+      "ipa": "/kɔːz/",
+      "zh": "导致；原因",
+      "cat": "思维表达",
+      "ex": "Stress can cause problems with sleep.",
+      "tr": "压力可能导致睡眠问题。",
+      "level": "B1"
+    },
+    {
+      "w": "likely",
+      "ipa": "/ˈlaɪkli/",
+      "zh": "可能的；很可能",
+      "cat": "思维表达",
+      "ex": "The meeting is likely to finish early.",
+      "tr": "会议很可能会提前结束。",
+      "level": "B1"
+    },
+    {
+      "w": "probably",
+      "ipa": "/ˈprɑːbəbli/",
+      "zh": "很可能；大概",
+      "cat": "思维表达",
+      "ex": "She will probably arrive before noon.",
+      "tr": "她很可能会在中午前到达。",
+      "level": "B1"
+    },
+    {
+      "w": "although",
+      "ipa": "/ɔːlˈðoʊ/",
+      "zh": "虽然；尽管",
+      "cat": "思维表达",
+      "ex": "Although it was raining, we went outside.",
+      "tr": "虽然下雨了，我们还是出去了。",
+      "level": "B1"
+    },
+    {
+      "w": "however",
+      "ipa": "/haʊˈevɚ/",
+      "zh": "然而；不过",
+      "cat": "思维表达",
+      "ex": "The plan is simple. However, it may take time.",
+      "tr": "这个计划很简单。不过，它可能需要时间。",
+      "level": "B1"
+    },
+    {
+      "w": "therefore",
+      "ipa": "/ˈðerˌfɔːr/",
+      "zh": "因此；所以",
+      "cat": "思维表达",
+      "ex": "The data was incomplete; therefore, we checked it again.",
+      "tr": "数据不完整，因此我们再次进行了检查。",
+      "level": "B1"
+    },
+    {
+      "w": "instead",
+      "ipa": "/ɪnˈsted/",
+      "zh": "代替；反而",
+      "cat": "思维表达",
+      "ex": "We took the train instead of driving.",
+      "tr": "我们没有开车，而是坐了火车。",
+      "level": "B1"
+    },
+    {
+      "w": "despite",
+      "ipa": "/dɪˈspaɪt/",
+      "zh": "尽管；不管",
+      "cat": "思维表达",
+      "ex": "Despite the difficulty, she finished the course.",
+      "tr": "尽管有困难，她还是完成了课程。",
+      "level": "B1"
+    },
+    {
+      "w": "according to",
+      "ipa": "/əˈkɔːrdɪŋ tuː/",
+      "zh": "根据；按照",
+      "cat": "思维表达",
+      "ex": "According to the report, costs have increased.",
+      "tr": "根据报告，成本已经上升。",
+      "level": "B1"
+    },
+    {
+      "w": "in addition",
+      "ipa": "/ɪn əˈdɪʃən/",
+      "zh": "此外；另外",
+      "cat": "思维表达",
+      "ex": "In addition, the service is free for students.",
+      "tr": "此外，这项服务对学生免费。",
+      "level": "B1"
+    },
+    {
+      "w": "as a result",
+      "ipa": "/æz ə rɪˈzʌlt/",
+      "zh": "因此；结果",
+      "cat": "思维表达",
+      "ex": "The road was closed. As a result, we arrived late.",
+      "tr": "道路封闭了，因此我们迟到了。",
+      "level": "B1"
+    },
+    {
+      "w": "on the other hand",
+      "ipa": "/ɑːn ði ˈʌðɚ hænd/",
+      "zh": "另一方面",
+      "cat": "思维表达",
+      "ex": "The job is demanding. On the other hand, it offers experience.",
+      "tr": "这份工作要求很高，另一方面，它也能提供经验。",
+      "level": "B1"
+    },
+    {
+      "w": "journalist",
+      "ipa": "/ˈdʒɝːnəlɪst/",
+      "zh": "记者",
+      "cat": "媒体",
+      "ex": "The journalist interviewed local residents.",
+      "tr": "记者采访了当地居民。",
+      "level": "B1"
+    },
+    {
+      "w": "publish",
+      "ipa": "/ˈpʌblɪʃ/",
+      "zh": "发布；出版",
+      "cat": "媒体",
+      "ex": "The newspaper will publish the article tomorrow.",
+      "tr": "报纸明天将刊登这篇文章。",
+      "level": "B1"
+    },
+    {
+      "w": "survey",
+      "ipa": "/ˈsɝːveɪ/",
+      "zh": "调查；问卷",
+      "cat": "媒体",
+      "ex": "The survey asked people about their daily habits.",
+      "tr": "这项调查询问了人们的日常习惯。",
+      "level": "B1"
+    },
+    {
+      "w": "accurate",
+      "ipa": "/ˈækjərət/",
+      "zh": "准确的",
+      "cat": "媒体",
+      "ex": "Please check that the information is accurate.",
+      "tr": "请确认信息准确无误。",
+      "level": "B1"
+    },
+    {
+      "w": "comment",
+      "ipa": "/ˈkɑːment/",
+      "zh": "评论；意见",
+      "cat": "媒体",
+      "ex": "Readers can leave a comment below the article.",
+      "tr": "读者可以在文章下方留言。",
+      "level": "B1"
+    },
+    {
+      "w": "respond",
+      "ipa": "/rɪˈspɑːnd/",
+      "zh": "回应；答复",
+      "cat": "媒体",
+      "ex": "The company responded to the questions.",
+      "tr": "公司回应了这些问题。",
+      "level": "B1"
+    },
+    {
+      "w": "announce",
+      "ipa": "/əˈnaʊns/",
+      "zh": "宣布；公布",
+      "cat": "媒体",
+      "ex": "The school announced a change to its schedule.",
+      "tr": "学校宣布了日程调整。",
+      "level": "B1"
+    },
+    {
+      "w": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "zh": "声明；陈述",
+      "cat": "媒体",
+      "ex": "The organization released an official statement.",
+      "tr": "该组织发布了一份官方声明。",
+      "level": "B1"
+    },
+    {
+      "w": "treatment",
+      "ipa": "/ˈtriːtmənt/",
+      "zh": "治疗；处理",
+      "cat": "健康",
+      "ex": "The doctor explained the available treatment options.",
+      "tr": "医生解释了可选择的治疗方案。",
+      "level": "B1"
+    },
+    {
+      "w": "mental",
+      "ipa": "/ˈmentəl/",
+      "zh": "心理的；精神的",
+      "cat": "健康",
+      "ex": "Regular exercise can support mental health.",
+      "tr": "规律运动有助于心理健康。",
+      "level": "B1"
+    },
+    {
+      "w": "stress",
+      "ipa": "/stres/",
+      "zh": "压力；使紧张",
+      "cat": "健康",
+      "ex": "Too much stress can affect your sleep.",
+      "tr": "压力过大会影响睡眠。",
+      "level": "B1"
+    },
+    {
+      "w": "pressure",
+      "ipa": "/ˈpreʃɚ/",
+      "zh": "压力；压强",
+      "cat": "健康",
+      "ex": "Many students feel pressure before exams.",
+      "tr": "许多学生在考试前会感到压力。",
+      "level": "B1"
+    },
+    {
+      "w": "reduce",
+      "ipa": "/rɪˈduːs/",
+      "zh": "减少；降低",
+      "cat": "健康",
+      "ex": "Walking can help reduce stress.",
+      "tr": "散步有助于减轻压力。",
+      "level": "B1"
+    },
+    {
+      "w": "destination",
+      "ipa": "/ˌdestəˈneɪʃən/",
+      "zh": "目的地",
+      "cat": "旅行",
+      "ex": "Our final destination is Seattle.",
+      "tr": "我们的最终目的地是西雅图。",
+      "level": "B1"
+    },
+    {
+      "w": "journey",
+      "ipa": "/ˈdʒɝːni/",
+      "zh": "旅程；行程",
+      "cat": "旅行",
+      "ex": "The train journey takes about two hours.",
+      "tr": "火车行程大约需要两个小时。",
+      "level": "B1"
+    },
+    {
+      "w": "accommodation",
+      "ipa": "/əˌkɑːməˈdeɪʃən/",
+      "zh": "住宿；住处",
+      "cat": "旅行",
+      "ex": "We booked accommodation near the station.",
+      "tr": "我们预订了车站附近的住宿。",
+      "level": "B1"
+    },
+    {
+      "w": "abroad",
+      "ipa": "/əˈbrɔːd/",
+      "zh": "在国外；到国外",
+      "cat": "旅行",
+      "ex": "She hopes to study abroad next year.",
+      "tr": "她希望明年出国留学。",
+      "level": "B1"
+    },
+    {
+      "w": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "zh": "延误；推迟",
+      "cat": "旅行",
+      "ex": "The flight was delayed because of bad weather.",
+      "tr": "航班因天气恶劣而延误。",
+      "level": "B1"
+    },
+    {
+      "w": "cancel",
+      "ipa": "/ˈkænsəl/",
+      "zh": "取消",
+      "cat": "旅行",
+      "ex": "We had to cancel our hotel reservation.",
+      "tr": "我们不得不取消酒店预订。",
+      "level": "B1"
+    },
+    {
+      "w": "neighborhood",
+      "ipa": "/ˈneɪbɚˌhʊd/",
+      "zh": "街区；社区",
+      "cat": "城市",
+      "ex": "This neighborhood has several small parks.",
+      "tr": "这个社区有几个小公园。",
+      "level": "B1"
+    },
+    {
+      "w": "purchase",
+      "ipa": "/ˈpɝːtʃəs/",
+      "zh": "购买；采购",
+      "cat": "经济",
+      "ex": "Keep the receipt after your purchase.",
+      "tr": "购买后请保留收据。",
+      "level": "B1"
+    },
+    {
+      "w": "afford",
+      "ipa": "/əˈfɔːrd/",
+      "zh": "负担得起",
+      "cat": "经济",
+      "ex": "I can't afford a new laptop right now.",
+      "tr": "我现在买不起一台新笔记本电脑。",
+      "level": "B1"
+    },
+    {
+      "w": "expense",
+      "ipa": "/ɪkˈspens/",
+      "zh": "费用；开支",
+      "cat": "经济",
+      "ex": "Travel expenses can be quite high.",
+      "tr": "旅行开支可能相当高。",
+      "level": "B1"
+    },
+    {
+      "w": "refund",
+      "ipa": "/ˈriːˌfʌnd/",
+      "zh": "退款；退还",
+      "cat": "经济",
+      "ex": "You can ask for a refund if the item is damaged.",
+      "tr": "如果商品损坏，你可以申请退款。",
+      "level": "B1"
+    },
+    {
+      "w": "public service",
+      "ipa": "/ˈpʌblɪk ˈsɝːvɪs/",
+      "zh": "公共服务",
+      "cat": "社会",
+      "ex": "Public services should be accessible to everyone.",
+      "tr": "公共服务应当让每个人都能获得。",
+      "level": "B1"
+    },
+    {
+      "w": "legal",
+      "ipa": "/ˈliːɡəl/",
+      "zh": "法律的；合法的",
+      "cat": "社会",
+      "ex": "You may want to get legal advice before signing.",
+      "tr": "签字前你可能需要寻求法律建议。",
+      "level": "B1"
+    },
+    {
+      "w": "equality",
+      "ipa": "/ɪˈkwɑːləti/",
+      "zh": "平等",
+      "cat": "社会",
+      "ex": "Equality before the law is an important principle.",
+      "tr": "法律面前人人平等是一项重要原则。",
+      "level": "B1"
+    },
+    {
+      "w": "environment",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "zh": "环境",
+      "cat": "社会",
+      "ex": "We should protect the environment for future generations.",
+      "tr": "我们应该为后代保护环境。",
+      "level": "B1"
+    },
+    {
+      "w": "waste",
+      "ipa": "/weɪst/",
+      "zh": "浪费；废弃物",
+      "cat": "社会",
+      "ex": "The city is trying to reduce plastic waste.",
+      "tr": "这座城市正努力减少塑料垃圾。",
+      "level": "B1"
+    },
+    {
+      "w": "recycle",
+      "ipa": "/ˌriːˈsaɪkəl/",
+      "zh": "回收利用",
+      "cat": "社会",
+      "ex": "Many communities recycle paper and glass.",
+      "tr": "许多社区回收纸张和玻璃。",
+      "level": "B1"
+    },
+    {
+      "w": "resource",
+      "ipa": "/ˈriːsɔːrs/",
+      "zh": "资源",
+      "cat": "社会",
+      "ex": "Clean water is an important natural resource.",
+      "tr": "清洁水是一种重要的自然资源。",
+      "level": "B1"
+    },
+    {
+      "w": "researcher",
+      "ipa": "/ˈriːsɝːtʃɚ/",
+      "zh": "研究人员",
+      "cat": "教育",
+      "ex": "The researchers published their results.",
+      "tr": "研究人员发表了他们的研究结果。",
+      "level": "B1"
+    },
+    {
+      "w": "course",
+      "ipa": "/kɔːrs/",
+      "zh": "课程；过程",
+      "cat": "教育",
+      "ex": "I signed up for an online programming course.",
+      "tr": "我报名参加了一门在线编程课程。",
+      "level": "B1"
+    },
+    {
+      "w": "confident",
+      "ipa": "/ˈkɑːnfɪdənt/",
+      "zh": "自信的",
+      "cat": "教育",
+      "ex": "She feels more confident speaking English now.",
+      "tr": "她现在说英语更有自信了。",
+      "level": "B1"
+    },
+    {
+      "w": "independent",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "zh": "独立的",
+      "cat": "教育",
+      "ex": "The course helps learners become more independent.",
+      "tr": "这门课程帮助学习者变得更加独立。",
+      "level": "B1"
+    },
+    {
+      "w": "responsible",
+      "ipa": "/rɪˈspɑːnsəbəl/",
+      "zh": "负责任的；承担责任的",
+      "cat": "职场",
+      "ex": "Everyone is responsible for protecting customer data.",
+      "tr": "每个人都有责任保护客户数据。",
+      "level": "B1"
+    },
+    {
+      "w": "priority",
+      "ipa": "/praɪˈɔːrəti/",
+      "zh": "优先事项；优先权",
+      "cat": "职场",
+      "ex": "Safety is our top priority.",
+      "tr": "安全是我们的首要任务。",
+      "level": "B1"
+    },
+    {
+      "w": "participate",
+      "ipa": "/pɑːrˈtɪsəˌpeɪt/",
+      "zh": "参加；参与",
+      "cat": "职场",
+      "ex": "All team members are encouraged to participate.",
+      "tr": "鼓励所有团队成员参与。",
+      "level": "B1"
+    },
+    {
+      "w": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "zh": "推荐；建议",
+      "cat": "职场",
+      "ex": "Can you recommend a good English course?",
+      "tr": "你能推荐一门好的英语课程吗？",
       "level": "B1"
     }
   ]
