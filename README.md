@@ -1,0 +1,44 @@
+# YM782 英语发音与闯关学习站
+
+在线地址：<https://ym782.github.io/english-fllashcards/>
+
+## 学习入口
+
+| 页面 | 地址 | 主要功能 |
+|---|---|---|
+| 美式英语发音卡片 | <https://ym782.github.io/english-fllashcards/> | 美式 IPA、中文释义、例句、发音、搜索、收藏 |
+| 英语闯关游戏 | <https://ym782.github.io/english-fllashcards/game.html> | 中文提示拼英文、听音辨词、角色对话、自由表达、错题复习 |
+| 分级学习学院 | <https://ym782.github.io/english-fllashcards/academy.html> | Pre-A1、A1、A2、B1；学习、听力、拼写、句子组装、间隔复习 |
+| B1 阅读训练 | <https://ym782.github.io/english-fllashcards/reading.html> | 原创短文、阅读理解、核心词汇、中文参考、美式语音朗读 |
+
+## 词库
+
+- `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
+- `cefr-vocabulary.json`：370 个 A1–B1 词汇，其中 A1 30 个、A2 40 个、B1 300 个。
+- 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
+- 词库含单词与常用短语；B1 部分也收录少量职场和数字生活拓展词。
+
+## 闯关游戏
+
+- 20 个关卡、125 道句子拼接题。
+- 第 13–20 关为 B1 主题课程，覆盖网络安全、求职、新闻观点、独立生活、健康预约、旅行、购物和学习表达。
+- 课程按顺序解锁；完成前一关后才能进入下一关。已完成的关卡仍可重练。
+- 听力挑战从网站词库中随机抽词；错题进入复习本。
+
+## 阅读训练
+
+阅读训练页包含 4 篇原创 B1 难度短文和 12 道理解题。短文主题包括数字安全、求职面试、航班延误和社区公共服务。文章可使用浏览器的 en-US 语音朗读，并可切换中文参考。
+
+## 发音说明
+
+网站优先尝试查找符合许可条件的真人录音；没有可用录音时，默认使用浏览器/设备提供的 en-US 文字转语音。真人录音并非每个词都有，也不等同于完整嵌入 Cambridge Dictionary 音频。安卓设备可在设置中选择“仅真人录音”，但开启后没有真人录音的词不会自动播放合成音。
+
+## 学习记录与隐私
+
+收藏、掌握状态、闯关进度、错题和阅读记录保存在当前浏览器的 localStorage。清除浏览器网站数据或更换设备后，这些记录可能不会保留；目前没有跨设备云同步。
+
+## 等级参考
+
+B1 词汇主题参考 Cambridge English《B1 Preliminary and Preliminary for Schools Vocabulary List》（August 2025）及日常职场、科技情境。Cambridge 明确说明该列表是备考参考，并非所有考试词汇的穷尽清单；单词不同义项的 CEFR 难度也可能不同。因此，本项目的 B1 是便于学习的整理分级，不应理解为官方发布的唯一完整 B1 词表。
+
+参考：<https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf>
