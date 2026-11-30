@@ -335,7 +335,7 @@ function speakUS(text){
 function sessionPool(mode,topic){
  let pool=words.filter(w=>w.level===selectedLevel&&(topic==="all"||topicId(w)===topic));
  if(mode==="review"){
-  const due=dueWords();pool=due.length?due:words.filter(w=>getProgress(w).inWrongBook);
+  const due=dueWords().filter(w=>w.level===selectedLevel);pool=due.length?due:words.filter(w=>w.level===selectedLevel&&getProgress(w).inWrongBook);
  }else if(mode==="learn"){
   pool=pool.filter(w=>!getProgress(w).mastered);
   pool.sort((a,b)=>(getProgress(a).due||0)-(getProgress(b).due||0));
