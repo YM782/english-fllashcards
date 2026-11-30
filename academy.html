@@ -119,7 +119,7 @@ a{color:inherit}
 <div class="app">
 <header class="hero">
  <div class="topline">
-  <div class="eyebrow">ENGLISH LEARNING ACADEMY · A1 TO A2</div>
+  <div class="eyebrow">ENGLISH LEARNING ACADEMY · PRE-A1 TO A2</div>
   <nav class="links"><a href="./index.html">← 发音卡片</a><a href="./game.html">🎮 闯关游戏</a></nav>
  </div>
  <h1>英语学习学院</h1>
@@ -261,12 +261,13 @@ function updateStudyDay(){
  }
 }
 function awardXP(n){updateStudyDay();store.todayXp+=n;store.totalXp+=n;saveStore();renderStats();}
-function wordKey(w){return String(w.level||"A1")+"::"+String(w.w||"").toLowerCase().trim();}
+function lexicalKey(w){return String(w.w||"").toLowerCase().trim();}
+function wordKey(w){return String(w.level||"A1")+"::"+lexicalKey(w);}
 function getProgress(w){const k=wordKey(w);if(store.progress[k])return store.progress[k];const legacy=String(w.w||"").toLowerCase().trim();if(w.level!=="Pre-A1"&&store.progress[legacy])return store.progress[legacy];return {correct:0,wrong:0,streak:0,interval:0,due:0,mastered:false,inWrongBook:false};}
 function escapeHTML(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
 const FOOD_WORDS=new Set(["food","menu","restaurant","waiter","waitress","breakfast","lunch","dinner","meal","snack","drink","water","coffee","tea","milk","juice","bread","rice","meat","chicken","fish","egg","cheese","pizza","burger","cheeseburger","sandwich","vegetable","fruit","apple","banana","orange","potato","tomato","lettuce","salt","sugar","sweet","spicy","bill","check","tip","hungry","thirsty","taste","tasty","delicious","cook","cooking","order","dessert","soup","salad","beef","pork","ice cream","coke","cola"]);
-function topicId(w){return FOOD_WORDS.has(wordKey(w))?"food":CATEGORY_LABELS[w.cat]||w.topic||"daily";}
+function topicId(w){return FOOD_WORDS.has(lexicalKey(w))?"food":CATEGORY_LABELS[w.cat]||w.topic||"daily";}
 function topicName(id){const t=TOPICS.find(x=>x.id===id);return t?t.name:"综合";}
 function levelWords(){return words.filter(w=>w.level===selectedLevel);}
 function masteredCount(list){return list.filter(w=>getProgress(w).mastered).length;}
