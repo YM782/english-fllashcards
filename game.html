@@ -114,18 +114,18 @@
  <div class="game-head">
   <button class="icon-btn" id="roleExitBtn" aria-label="退出情景对话">×</button>
   <div class="progress-wrap">
-   <div class="progress-top"><span>美国餐厅 · 角色扮演</span><span id="roleCount">1 / 14</span></div>
+   <div class="progress-top"><span id="roleScenarioTitle">美国餐厅 · 情景对话</span><span id="roleCount">1 / 14</span></div>
    <div class="progress-track"><span id="roleProgress"></span></div>
   </div>
   <div class="pill">⭐ <span id="roleXp">0</span> XP</div>
  </div>
  <div class="game-card">
-  <div class="instruction">你是顾客 · YOU ARE THE CUSTOMER</div>
+  <div class="instruction">你是对话参与者 · YOU ARE THE LEARNER</div>
   <div class="role-dialogue" id="roleWaiterPanel">
-   <div class="role-speaker">WAITER · 服务员</div>
+   <div class="role-speaker">CONVERSATION PARTNER · 对话伙伴</div>
    <div class="role-line" id="roleWaiterLine"></div>
    <div class="role-translation" id="roleWaiterZh"></div>
-   <button class="role-mic" id="roleSpeakWaiter" type="button">🔊 听服务员说话</button>
+   <button class="role-mic" id="roleSpeakWaiter" type="button">🔊 听对话伙伴说话</button>
   </div>
   <div class="role-task">
    <strong>YOUR TURN · 轮到你回答</strong>
@@ -288,7 +288,7 @@ function renderUnits(){
  const reviewItems=Object.values(progress.reviewItems||{});
  const dueCount=reviewItems.filter(x=>(Number(x.due)||0)<=Date.now()).length;
  const review='<button class="unit-card" data-mode="review" '+(reviewItems.length?'':'disabled')+'><div class="unit-emoji">🧠</div><div class="unit-info"><h3>错题本 · 间隔复习</h3><p>自动收集答错的单词和句型，按复习时间重新练习。</p><div class="unit-meta">'+(reviewItems.length?dueCount+' 道到期 · 共 '+reviewItems.length+' 道错题':'答错的题目会自动加入这里')+'</div></div><div class="unit-arrow">›</div></button>';
- const role='<button class="unit-card" data-mode="roleplay"><div class="unit-emoji">🗣️</div><div class="unit-info"><h3>情景对话 · 美国餐厅</h3><p>你扮演顾客，和服务员完成点餐、付款等真实交流。</p><div class="unit-meta">14 个对话回合 · 支持文字选择和可选麦克风</div></div><div class="unit-arrow">›</div></button>';
+ const role=roleplayScenarios.map(function(s){return '<button class="unit-card" data-roleplay="'+s.id+'"><div class="unit-emoji">'+s.emoji+'</div><div class="unit-info"><h3>情景对话 · '+escapeHtml(s.title)+'</h3><p>'+escapeHtml(s.subtitle)+'</p><div class="unit-meta">'+s.turns.length+' 个对话回合 · 文字选择和可选麦克风</div></div><div class="unit-arrow">›</div></button>'}).join("");
  const freeTalk='<button class="unit-card" data-mode="freetalk"><div class="unit-emoji">💭</div><div class="unit-info"><h3>自由对话 · Free Talk</h3><p>不看选项，自己组织英语回答；覆盖生活、旅行、工作科技和社会话题。</p><div class="unit-meta">4 个主题 · 20 个开放式问题 · 支持语音输入</div></div><div class="unit-arrow">›</div></button>';
  $('unitGrid').innerHTML=regular+listen+review+role+freeTalk;
 }
@@ -350,7 +350,7 @@ function playCurrentListeningWord(){
  const voices=speechSynthesis.getVoices();const voice=voices.find(v=>/^en-US$/i.test(v.lang)&&/natural|google|samantha|jenny|aria|ava/i.test(v.name))||voices.find(v=>/^en-US$/i.test(v.lang));
  if(voice)u.voice=voice;speechSynthesis.speak(u);
 }
-const roleplayTurns=[
+const restaurantRoleplayTurns=[
  {waiter:'Hi! Welcome! How are you doing today?',waiterZh:'你好！欢迎光临！今天过得怎么样？',alternatives:["I'm doing well, thanks. How about you?","Pretty good, thanks. How about you?"],task:'友好地回答：我很好，谢谢。你呢？',hint:'使用 How about you? 把问题礼貌地问回去。',answer:"I'm good, thanks. How about you?",options:["I'm good, thanks. How about you?","I want a cheeseburger.","Just one menu, please."],tip:'How about you? = 你呢？这是自然的寒暄方式。'},
  {waiter:'Is it just you today?',waiterZh:'今天就你一个人吗？',task:'回答：是的，就我一个人。',hint:'简短自然地回答即可。',answer:'Yes, just me.',options:['Yes, just me.','No, I am menu.','I like credit cards.'],tip:'just me 是口语中表示“就我一个人”的自然说法。'},
  {waiter:'You can sit right over here.',waiterZh:'你可以坐在这边。',alternatives:['Thanks.'],task:'向服务员道谢。',hint:'一个简单的礼貌表达。',answer:'Thank you.',options:['Thank you.','What do you recommend?','Can I pay by card?'],tip:'Thank you. 是最常见、自然的感谢表达。'},
@@ -366,6 +366,10 @@ const roleplayTurns=[
  {waiter:'Would you like the check?',waiterZh:'您需要账单吗？',task:'回答：是的，谢谢。我可以刷卡吗？',hint:'Can I pay by card? 是结账时的常用表达。',answer:'Yes, please. Can I pay by card?',options:['Yes, please. Can I pay by card?','No, I would like a cheeseburger.','I agree with your opinion.'],tip:'Can I pay by card? = 我可以刷卡吗？'},
  {waiter:'Absolutely. We accept credit cards.',waiterZh:'当然。我们接受信用卡。',task:'表示感谢并结束对话。',hint:'用 Great, thanks! 自然收尾。',answer:'Great, thank you!',options:['Great, thank you!','I need an auxiliary menu.','Remain silent, please.'],tip:'Great! 表示“太好了”；thank you 礼貌地结束交流。'}
 ];
+const roleplayScenarios=[{"id":"restaurant","title":"美国餐厅","subtitle":"点餐、询问推荐、付款与礼貌交流。","emoji":"🍔","turns":[]},{"id":"supermarket","title":"超市购物","subtitle":"找商品、询问位置、购物结账。","emoji":"🛒","turns":[{"waiter":"Hi! Can I help you find something?","waiterZh":"你好！需要我帮你找什么吗？","task":"回答：我想找牛奶。","hint":"用 I'd like to... 礼貌地表达需求。","answer":"I'd like to find the milk, please.","options":["I'd like to find the milk, please.","How much is the hotel?","I am going to the station."],"tip":"I'd like to... 是表达需求的礼貌说法。"},{"waiter":"The milk is in aisle five.","waiterZh":"牛奶在五号通道。","task":"询问：鸡蛋在哪里？","hint":"Where can I find...? 用来询问某物在哪里。","answer":"Where can I find the eggs?","options":["Where can I find the eggs?","I can pay by cash.","The eggs are delicious."],"tip":"aisle /aɪl/ 指商店里的通道；Where can I find...? 很实用。"},{"waiter":"The eggs are right next to the milk.","waiterZh":"鸡蛋就在牛奶旁边。","task":"表示感谢。","hint":"简单说 Thank you. 就可以。","answer":"Thank you for your help.","alternatives":["Thanks for your help.","Thank you."],"options":["Thank you for your help.","I need a room key.","Turn left at the bank."],"tip":"Thank you for your help. 是自然、礼貌的感谢表达。"},{"waiter":"Would you like a basket?","waiterZh":"您需要一个购物篮吗？","task":"回答：是的，谢谢。","hint":"Yes, please. 是礼貌接受的常见表达。","answer":"Yes, please.","options":["Yes, please.","No, I have a reservation.","I would like to check out."],"tip":"Would you like...? 常用于礼貌地询问对方是否需要某物。"},{"waiter":"Do you need a bag for your groceries?","waiterZh":"您的这些商品需要购物袋吗？","task":"回答：是的，请给我一个袋子。","hint":"用 Yes, please. I'd like a bag. 表达需求。","answer":"Yes, please. I'd like a bag.","options":["Yes, please. I'd like a bag.","No, I don't know the way.","I need a table for two."],"tip":"groceries 指购买的食品和日用品；a bag 指一个购物袋。"},{"waiter":"Your total is twelve dollars and fifty cents.","waiterZh":"总共是12美元50美分。","task":"询问：我可以刷卡吗？","hint":"Can I pay by card? 是结账时常用的问法。","answer":"Can I pay by card?","options":["Can I pay by card?","Can I see the room?","Where is the bus stop?"],"tip":"pay by card = 刷卡付款；pay in cash = 现金付款。"},{"waiter":"Of course. Here's your receipt.","waiterZh":"当然。这是您的收据。","task":"接过收据并道谢。","hint":"Thanks. Have a nice day! 可以自然结束对话。","answer":"Thanks. Have a nice day!","options":["Thanks. Have a nice day!","I would like a window seat.","The station is across the street."],"tip":"receipt /rɪˈsiːt/ 指收据，字母 p 不发音。"}]},{"id":"directions","title":"问路与交通","subtitle":"询问车站、听懂方向、购买车票。","emoji":"🚉","turns":[{"waiter":"Good morning. Can I help you?","waiterZh":"早上好。有什么可以帮您的吗？","task":"礼貌地询问：请问，火车站在哪里？","hint":"Excuse me, where is...? 是问路的常用开头。","answer":"Excuse me, where is the train station?","options":["Excuse me, where is the train station?","I'd like a cup of coffee.","I have a hotel reservation."],"tip":"Excuse me 用来礼貌地引起陌生人的注意。"},{"waiter":"It's near the city library.","waiterZh":"它在市图书馆附近。","task":"确认：是在图书馆附近吗？","hint":"So, it's near the library? 用来确认自己听到的信息。","answer":"So, it's near the library?","options":["So, it's near the library?","Can I have the bill?","I need a shopping basket."],"tip":"near 表示“在……附近”；So...? 常用于确认信息。"},{"waiter":"Yes. Go straight and turn left at the traffic lights.","waiterZh":"是的。一直往前走，在红绿灯处左转。","task":"确认路线：直走，然后左转。","hint":"So I go straight and turn left? 可以复述路线。","answer":"So I go straight and turn left?","options":["So I go straight and turn left?","I'd like to check in.","Can I try this on?"],"tip":"go straight = 直走；turn left = 左转；turn right = 右转。"},{"waiter":"That's right. You can't miss it.","waiterZh":"没错。你不会错过的。","task":"表示感谢。","hint":"Thanks for your help. 很自然。","answer":"Thanks for your help.","options":["Thanks for your help.","I'd like a single room.","Can I have a bag?"],"tip":"You can't miss it. 意思是“很容易找到，不会错过”。"},{"waiter":"You can also take the subway. It's faster.","waiterZh":"你也可以坐地铁，更快一些。","task":"询问：地铁站在哪里？","hint":"Where is the nearest subway station? 是实用问法。","answer":"Where is the nearest subway station?","options":["Where is the nearest subway station?","How much is this shirt?","What time is breakfast?"],"tip":"nearest 是 near 的最高级，表示最近的。"},{"waiter":"The entrance is across the street.","waiterZh":"入口就在马路对面。","task":"确认：我需要过马路吗？","hint":"Do I need to cross the street? 用来询问是否需要过马路。","answer":"Do I need to cross the street?","options":["Do I need to cross the street?","Can I pay by card?","I'd like to order now."],"tip":"cross the street = 过马路；across the street = 在马路对面。"},{"waiter":"Yes. Be careful when you cross.","waiterZh":"是的。过马路时请小心。","task":"礼貌地结束问路对话。","hint":"Thank you. Have a good day! 是自然的告别。","answer":"Thank you. Have a good day!","options":["Thank you. Have a good day!","I need another towel.","I'd like a receipt."],"tip":"Have a good day! 是常见的礼貌告别语。"}]},{"id":"hotel","title":"酒店入住","subtitle":"预订确认、登记入住、询问设施与退房。","emoji":"🏨","turns":[{"waiter":"Good afternoon! Welcome to the hotel. Do you have a reservation?","waiterZh":"下午好！欢迎入住。请问您有预订吗？","task":"回答：是的，我有预订。","hint":"Yes, I have a reservation. 是入住时的常见回答。","answer":"Yes, I have a reservation.","options":["Yes, I have a reservation.","I'd like to buy some apples.","Where is the train station?"],"tip":"reservation 指预订；make a reservation = 预订。"},{"waiter":"What name is the reservation under?","waiterZh":"预订登记的姓名是什么？","task":"回答：预订在我的名字下面。","hint":"It's under my name. 是常见表达。","answer":"It's under my name.","options":["It's under my name.","It's next to the milk.","I want a return ticket."],"tip":"A reservation is under a name. 表示预订登记在某个姓名下。"},{"waiter":"May I see your ID, please?","waiterZh":"可以看一下您的身份证件吗？","task":"回答：当然，给您。","hint":"Sure. Here you are. 是递交物品时的自然表达。","answer":"Sure. Here you are.","options":["Sure. Here you are.","No, I don't like coffee.","Turn right at the bank."],"tip":"Here you are. 可以在递给别人东西时使用。"},{"waiter":"Your room is on the third floor.","waiterZh":"您的房间在三楼。","task":"询问：早餐几点开始？","hint":"What time does breakfast start? 注意一般现在时疑问句。","answer":"What time does breakfast start?","options":["What time does breakfast start?","Where can I buy a ticket?","Can I have another bag?"],"tip":"What time does...? 用来询问具体时间；does 后接动词原形。"},{"waiter":"Breakfast is from seven to ten.","waiterZh":"早餐时间是七点到十点。","task":"询问：有 Wi-Fi 吗？","hint":"Is there Wi-Fi in the room? 用来询问房间是否提供 Wi-Fi。","answer":"Is there Wi-Fi in the room?","options":["Is there Wi-Fi in the room?","Is the supermarket near here?","Do you have a menu?"],"tip":"Is there...? 用于询问某处是否有某物或某项服务。"},{"waiter":"Yes. The password is on your key card.","waiterZh":"有的。密码在您的房卡上。","task":"表示感谢。","hint":"Great, thank you. 简短自然。","answer":"Great, thank you.","options":["Great, thank you.","I need a shopping basket.","The bus is across the street."],"tip":"key card 指房卡；password 指密码。"},{"waiter":"Check-out is at eleven a.m. Enjoy your stay!","waiterZh":"退房时间是上午十一点。祝您入住愉快！","task":"礼貌地回应。","hint":"Thank you. I'm looking forward to it. 表示感谢和期待。","answer":"Thank you. I'm looking forward to it.","options":["Thank you. I'm looking forward to it.","I'd like to pay for these groceries.","Can you show me the station?"],"tip":"look forward to + 名词或动名词，表示期待。"}]},{"id":"introduction","title":"初次见面","subtitle":"打招呼、介绍自己、谈兴趣并礼貌告别。","emoji":"🤝","turns":[{"waiter":"Hi! I'm Alex. What's your name?","waiterZh":"你好！我叫 Alex。你叫什么名字？","task":"回答：我叫 Michael。","hint":"My name is... 或 I'm... 都可以。","answer":"My name is Michael.","alternatives":["I'm Michael."],"options":["My name is Michael.","I need a hotel room.","The train is late."],"tip":"My name is... 和 I'm... 都是自我介绍的常见表达。"},{"waiter":"Nice to meet you, Michael.","waiterZh":"很高兴认识你，Michael。","task":"回答：我也很高兴认识你。","hint":"Nice to meet you, too. 是固定回应。","answer":"Nice to meet you, too.","options":["Nice to meet you, too.","I'd like a bag, please.","Turn left at the station."],"tip":"too 放在句末表示“也”；注意 meet you, too 的连读。"},{"waiter":"Where are you from?","waiterZh":"你来自哪里？","task":"回答：我来自中国。","hint":"I'm from... 用来介绍来自哪里。","answer":"I'm from China.","options":["I'm from China.","I'm in the supermarket.","I'm checking out."],"tip":"be from + 地点，表示来自某地。"},{"waiter":"What do you do?","waiterZh":"你是做什么工作的？","task":"回答：我现在正在学习英语。","hint":"I'm studying English right now. 描述当前正在做的事。","answer":"I'm studying English right now.","options":["I'm studying English right now.","I have a reservation.","I need a train ticket."],"tip":"现在进行时：am/is/are + 动词-ing，描述正在发生的动作。"},{"waiter":"What do you like to do in your free time?","waiterZh":"你空闲时间喜欢做什么？","task":"回答：我喜欢学习语言和看电影。","hint":"I like + 动名词，可以表达兴趣爱好。","answer":"I like learning languages and watching movies.","options":["I like learning languages and watching movies.","I need to find the milk.","The hotel is on the left."],"tip":"like 后接动名词 learning、watching，是表达爱好的常见结构。"},{"waiter":"That sounds interesting. What languages are you learning?","waiterZh":"听起来很有意思。你正在学什么语言？","task":"回答：我正在学英语和日语。","hint":"I'm learning English and Japanese. 简单清楚。","answer":"I'm learning English and Japanese.","options":["I'm learning English and Japanese.","I'd like to check in.","Can I pay in cash?"],"tip":"language 是语言；English 和 Japanese 作语言名称时首字母大写。"},{"waiter":"It was nice talking with you. See you around!","waiterZh":"和你聊天很愉快。回头见！","task":"礼貌地告别。","hint":"It was nice talking with you, too. See you! 是自然回应。","answer":"It was nice talking with you, too. See you!","options":["It was nice talking with you, too. See you!","Where is the nearest subway station?","I'd like another towel."],"tip":"It was nice talking with you. 是结束一段友好交谈的自然表达。"}]}];
+roleplayScenarios[0].turns=restaurantRoleplayTurns;
+let roleplayTurns=restaurantRoleplayTurns;
+let currentRoleplayScenario=roleplayScenarios[0];
 let roleIndex=0,roleFirstTry=0,roleCorrect=0,roleAnswered=false,roleAttempts=0,roleRecognition=null;
 function speakEnglishLine(line){
  if(!('speechSynthesis'in window)){toast('当前浏览器不支持语音播放');return}
@@ -374,6 +378,7 @@ function speakEnglishLine(line){
 }
 function renderRoleTurn(){
  const t=roleplayTurns[roleIndex];roleAnswered=false;roleAttempts=0;
+ $("roleScenarioTitle").textContent=currentRoleplayScenario.title+" · 情景对话";
  $('roleCount').textContent=(roleIndex+1)+' / '+roleplayTurns.length;
  $('roleProgress').style.width=(roleIndex/roleplayTurns.length*100)+'%';
  $('roleXp').textContent=progress.xp;
@@ -384,7 +389,10 @@ function renderRoleTurn(){
  $('roleFeedback').className='role-feedback';$('roleFeedback').innerHTML='';
  $('roleNextBtn').disabled=true;$('roleNextBtn').textContent=roleIndex===roleplayTurns.length-1?'完成对话':'下一句 →';
 }
-function startRoleplay(){roleIndex=0;roleFirstTry=0;roleCorrect=0;showScreen('roleplayScreen');renderRoleTurn()}
+function startRoleplay(scenarioId){
+ currentRoleplayScenario=roleplayScenarios.find(s=>s.id===scenarioId)||roleplayScenarios[0];
+ roleplayTurns=currentRoleplayScenario.turns;roleIndex=0;roleFirstTry=0;roleCorrect=0;showScreen("roleplayScreen");renderRoleTurn();
+}
 function normalizeSpoken(s){return normalize(s).replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim()}
 function answerRoleplay(text,source){
  if(roleAnswered)return;
@@ -408,8 +416,8 @@ function answerRoleplay(text,source){
 }
 function finishRoleplay(){
  progress.roleplayRuns++;save();
- $('completeTitle').textContent='餐厅对话完成！';
- $('completeText').textContent='你完成了 '+roleplayTurns.length+' 个真实交流回合，成功回答 '+roleCorrect+' 个。下一次试着不看中文提示，直接用英语回答。';
+ $('completeTitle').textContent=currentRoleplayScenario.title+'对话完成！';
+ $('completeText').textContent='你完成了 '+currentRoleplayScenario.title+'的 '+roleplayTurns.length+' 个真实交流回合，成功回答 '+roleCorrect+' 个。下一次试着不看中文提示，直接用英语回答。';
  const stars=roleFirstTry>=roleplayTurns.length?3:roleFirstTry>=Math.ceil(roleplayTurns.length*.6)?2:1;
  $('starDisplay').textContent='★'.repeat(stars)+'☆'.repeat(3-stars);
  $('earnedXp').textContent=roleCorrect*5;$('correctCount').textContent=roleFirstTry+' / '+roleplayTurns.length;
@@ -594,6 +602,8 @@ $('exitBtn').addEventListener('click',function(){if(confirm('确定退出本关�
 $('homeBtn').addEventListener('click',function(){renderUnits();showScreen('homeScreen')});
 $('nextUnitBtn').addEventListener('click',function(){let next=currentLesson.id+1;if(next<=lessons.length)startLesson(next);else{renderUnits();showScreen('homeScreen')}});
 $('unitGrid').addEventListener('click',function(e){
+ let roleCard=e.target.closest('[data-roleplay]');
+ if(roleCard){startRoleplay(roleCard.dataset.roleplay);return}
  let mode=e.target.closest('[data-mode]');
  if(mode){if(mode.dataset.mode==='listen')startListening();else if(mode.dataset.mode==='review')startReview();else if(mode.dataset.mode==='roleplay')startRoleplay();else if(mode.dataset.mode==='freetalk')startFreeTalk();return}
  let b=e.target.closest('[data-unit]');if(b&&!b.disabled)startLesson(Number(b.dataset.unit));
