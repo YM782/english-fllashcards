@@ -84,7 +84,7 @@ a{color:inherit}
 .example{margin-top:18px;padding:13px 15px;background:#f7f9fc;border-radius:12px}
 .example-en{font-size:15px;font-weight:650}
 .example-zh{font-size:12px;color:var(--muted);margin-top:5px}
-.audio-btn{border:1px solid #d9e4f7;background:#eef4ff;color:#2457bd;border-radius:11px;padding:9px 13px;font-size:13px;font-weight:750}
+.audio-btn{border:1px solid #d9e4f7;background:#eef4ff;color:#2457bd;border-radius:11px;padding:9px 13px;font-size:13px;font-weight:750}.cambridge-link{display:inline-flex;align-items:center;border:1px solid #f0d3aa;background:#fff8ee;color:#7c4a13;border-radius:11px;padding:9px 12px;font-size:12px;font-weight:750;text-decoration:none;margin-left:7px}.cambridge-link:hover{background:#fff0d8}
 .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
 .option{border:1px solid #dce4ef;background:#fff;border-radius:12px;padding:13px;text-align:left;font-size:14px;font-weight:700;min-height:48px}
 .option:hover{border-color:#a9bee5;background:#f8faff}
@@ -310,6 +310,7 @@ function renderHome(){
 function notify(message){
  const el=$("toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400);
 }
+function cambridgeUrl(word){const value=String(word||"").trim().toLowerCase();return /^[a-z]+(?:[ -][a-z]+)*$/.test(value)?"https://dictionary.cambridge.org/dictionary/english/"+encodeURIComponent(value.replace(/\\s+/g,"-")):"https://dictionary.cambridge.org/search/english/direct/?q="+encodeURIComponent(value);}
 function playWord(w){
  if(audioPlayer){audioPlayer.pause();audioPlayer=null;}
  const id=w.audioId||String(w.w||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -363,20 +364,20 @@ function renderQuestion(){
  $("sessionProgress").style.width=(session.index/session.words.length*100)+"%";
  const area=$("questionArea");
  if(session.mode==="learn"){
-  area.innerHTML='<div class="q-kicker">WORD CARD · '+escapeHTML(w.level)+'</div><div class="word-display">'+escapeHTML(w.w)+'</div><div class="ipa">'+escapeHTML(w.ipa||"")+'</div><div class="meaning">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 播放美式发音</button><div class="example"><div class="example-en">'+escapeHTML(w.ex||"")+'</div><div class="example-zh">'+escapeHTML(w.tr||"")+'</div></div><div class="q-sub" style="margin-top:16px">你是否已经认识并能使用这个词？</div><div class="answer-row"><button class="btn good" data-answer="yes">✓ 认识，记住了</button><button class="btn warn" data-answer="no">↻ 还不熟，再练习</button></div>';
+  area.innerHTML='<div class="q-kicker">WORD CARD · '+escapeHTML(w.level)+'</div><div class="word-display">'+escapeHTML(w.w)+'</div><div class="ipa">'+escapeHTML(w.ipa||"")+'</div><div class="meaning">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 播放美式发音</button><a class="cambridge-link" href="'+cambridgeUrl(w.w)+'" target="_blank" rel="noopener noreferrer">剑桥词典 US ↗</a><button class="audio-btn" data-example-audio="yes" style="margin-left:7px">♫ 朗读例句</button><div class="example"><div class="example-en">'+escapeHTML(w.ex||"")+'</div><div class="example-zh">'+escapeHTML(w.tr||"")+'</div></div><div class="q-sub" style="margin-top:16px">你是否已经认识并能使用这个词？</div><div class="answer-row"><button class="btn good" data-answer="yes">✓ 认识，记住了</button><button class="btn warn" data-answer="no">↻ 还不熟，再练习</button></div>';
  }else if(session.mode==="listen"){
   const distractors=shuffle(words.filter(x=>x.level===selectedLevel&&wordKey(x)!==wordKey(w))).slice(0,3);
   const options=shuffle([w].concat(distractors));
   session.options=options;
-  area.innerHTML='<div class="q-kicker">LISTENING</div><div class="q-title">听发音，选择你听到的单词</div><p class="q-sub">先听声音，再判断单词。可以重复播放。</p><button class="audio-btn" data-audio="yes">▶ 播放美式发音</button><div class="options">'+options.map(x=>'<button class="option" data-option="'+escapeHTML(wordKey(x))+'">'+escapeHTML(x.w)+'</button>').join("")+'</div>';
+  area.innerHTML='<div class="q-kicker">LISTENING</div><div class="q-title">听发音，选择你听到的单词</div><p class="q-sub">先听声音，再判断单词。可以重复播放。</p><button class="audio-btn" data-audio="yes">▶ 播放美式发音</button><a class="cambridge-link" href="'+cambridgeUrl(w.w)+'" target="_blank" rel="noopener noreferrer">剑桥词典 US ↗</a><div class="options">'+options.map(x=>'<button class="option" data-option="'+escapeHTML(wordKey(x))+'">'+escapeHTML(x.w)+'</button>').join("")+'</div>';
  }else if(session.mode==="spell"){
-  area.innerHTML='<div class="q-kicker">SPELLING</div><div class="q-title">根据中文意思拼写英文</div><p class="q-sub">注意字母顺序、单词结尾和空格。</p><div class="meaning" style="font-size:21px;margin:18px 0">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 听单词发音</button><div class="answer-row"><input id="spellInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="在这里输入英文单词"><button class="btn primary" id="checkSpell">检查答案</button></div>';
+  area.innerHTML='<div class="q-kicker">SPELLING</div><div class="q-title">根据中文意思拼写英文</div><p class="q-sub">注意字母顺序、单词结尾和空格。</p><div class="meaning" style="font-size:21px;margin:18px 0">'+escapeHTML(w.zh)+'</div><button class="audio-btn" data-audio="yes">🔊 听单词发音</button><a class="cambridge-link" href="'+cambridgeUrl(w.w)+'" target="_blank" rel="noopener noreferrer">剑桥词典 US ↗</a><div class="answer-row"><input id="spellInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="在这里输入英文单词"><button class="btn primary" id="checkSpell">检查答案</button></div>';
   setTimeout(()=>{const input=$("spellInput");if(input)input.focus();},60);
  }else if(session.mode==="sentence"){
   const sentence=w.ex||"";
   session.tokens=sentence.trim().split(/\s+/).map((text,index)=>({id:index,text:text}));
   session.scrambled=shuffle(session.tokens);
-  area.innerHTML='<div class="q-kicker">SENTENCE BUILDER</div><div class="q-title">把单词排列成正确的英文句子</div><p class="q-sub">根据中文意思组织句子。点击下方单词，按正确顺序排列。</p><div class="meaning" style="font-size:16px;margin:14px 0">'+escapeHTML(w.tr||w.zh)+'</div><div class="section-sub">你的句子</div><div class="token-zone" id="answerTokens"></div><div class="section-sub" style="margin-top:13px">可选单词</div><div class="token-zone" id="availableTokens"></div><div class="answer-row"><button class="btn soft" id="clearTokens">清空重排</button><button class="btn primary" id="checkSentence">检查句子</button><button class="audio-btn" data-audio="yes">🔊 听正确发音</button></div>';
+  area.innerHTML='<div class="q-kicker">SENTENCE BUILDER</div><div class="q-title">把单词排列成正确的英文句子</div><p class="q-sub">根据中文意思组织句子。点击下方单词，按正确顺序排列。</p><div class="meaning" style="font-size:16px;margin:14px 0">'+escapeHTML(w.tr||w.zh)+'</div><div class="section-sub">你的句子</div><div class="token-zone" id="answerTokens"></div><div class="section-sub" style="margin-top:13px">可选单词</div><div class="token-zone" id="availableTokens"></div><div class="answer-row"><button class="btn soft" id="clearTokens">清空重排</button><button class="btn primary" id="checkSentence">检查句子</button><button class="audio-btn" data-audio="yes">🔊 听正确发音</button><a class="cambridge-link" href="'+cambridgeUrl(w.w)+'" target="_blank" rel="noopener noreferrer">剑桥词典 US ↗</a></div>';
   renderSentenceTokens();
  }
 }
@@ -441,6 +442,7 @@ function nextQuestion(){
 function handleQuestionClick(e){
  const target=e.target.closest("button");if(!target||!session)return;
  if(target.dataset.audio){playWord(session.words[session.index]);return;}
+ if(target.dataset.exampleAudio){speakUS(session.words[session.index].ex);return;}
  if(target.dataset.answer){submitAnswer(target.dataset.answer==="yes",target.dataset.answer==="yes"?"你标记为已认识。":"这个词已加入错题复习。");return;}
  if(target.dataset.option){
   if(session.answered)return;
