@@ -317,7 +317,15 @@ async function loadDeckWords(){
   const source=html.slice(start,end);
   const re=/\{w:'((?:\\.|[^'])*)',ipa:'((?:\\.|[^'])*)',zh:'((?:\\.|[^'])*)',cat:'((?:\\.|[^'])*)',ex:'((?:\\.|[^'])*)',tr:'((?:\\.|[^'])*)'\}/g;
   const found=[...source.matchAll(re)].map(m=>({w:m[1],ipa:m[2],zh:m[3],cat:m[4],ex:m[5],tr:m[6]}));
-  if(found.length)deckWords=found;
+  let expanded=[];
+  try{
+   const vocabResponse=await fetch('./cefr-vocabulary.json');if(vocabResponse.ok){
+    const data=await vocabResponse.json();const seen=new Set(found.map(x=>x.w.toLowerCase()));
+    expanded=(data.words||[]).filter(x=>!seen.has(String(x.w).toLowerCase())).map(x=>({w:x.w,ipa:x.ipa,zh:x.zh,cat:x.cat,ex:x.ex,tr:x.tr,level:x.level}));
+   }
+  }catch(_){}
+  deckWords=found.concat(expanded);
+  if(!deckWords.length)throw new Error('没有找到词汇');
  }catch(e){
   deckWords=[];const seen=new Set();
   lessons.forEach(l=>l.questions.forEach(q=>(q.focus||[]).forEach(v=>{const k=v[0].toLowerCase();if(!seen.has(k)){seen.add(k);deckWords.push({w:v[0],ipa:v[1],zh:v[2],cat:'复习词汇',ex:'',tr:''})}})));
