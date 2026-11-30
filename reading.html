@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17365f">
+<title>B1 英语阅读训练 · English Reading Lab</title>
+<style>
+:root{--navy:#17365f;--blue:#315fc7;--ink:#1d293b;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--bg:#f4f7fb;--green:#18794e;--green-bg:#eaf7ef;--red:#b42318;--red-bg:#fff0ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(980px,calc(100% - 28px));margin:28px auto 56px}
+header{background:linear-gradient(135deg,#17365f,#2f5da9);color:#fff;border-radius:22px;padding:26px 28px;box-shadow:0 12px 32px #17365f1c}
+.eyebrow{font-size:12px;letter-spacing:.14em;opacity:.8;font-weight:700}h1{font-size:clamp(25px,4vw,36px);line-height:1.2;margin:8px 0}header p{margin:10px 0 0;color:#e5edff}
+.toplinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.toplinks a{color:#fff;text-decoration:none;border:1px solid #ffffff66;border-radius:999px;padding:6px 12px;font-size:13px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:110px}.stat b{display:block;font-size:22px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:18px;align-items:start}
+.sidebar,.article{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 18px #1d293b08}
+.sidebar{padding:14px;position:sticky;top:14px}.sidebar h2{font-size:15px;margin:2px 6px 12px}.reading-list{display:grid;gap:8px}.reading-item{width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer;color:var(--ink)}.reading-item.active{border-color:var(--blue);background:#eef4ff}.reading-item strong{display:block;font-size:14px}.reading-item small{color:var(--muted)}
+.article{padding:clamp(18px,3vw,30px)}.article-head{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.tag{font-size:12px;color:#345ca9;background:#edf3ff;border-radius:999px;padding:4px 9px;display:inline-block}.article h2{font-size:25px;line-height:1.25;margin:10px 0 4px}.meta{font-size:13px;color:var(--muted)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 13px;border-radius:10px;cursor:pointer;font-weight:650}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn:disabled{opacity:.5;cursor:not-allowed}
+.passage{font-size:17px;line-height:1.9;background:#f8faff;border:1px solid #e7edf7;border-radius:14px;padding:18px;margin:16px 0;white-space:normal}
+.translation{background:#fffaf0;border:1px solid #f4e7c9;border-radius:12px;padding:15px;margin:12px 0;color:#594a2d}
+h3{font-size:17px;margin:22px 0 10px}.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.vocab-item{border:1px solid var(--line);border-radius:11px;padding:10px 12px}.vocab-item b{display:block}.vocab-item small{color:var(--muted)}
+.question{border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}.question p{margin:0 0 10px;font-weight:650}.choice{display:flex;gap:9px;align-items:flex-start;padding:7px 8px;border-radius:9px;cursor:pointer}.choice:hover{background:#f6f8fc}.choice input{margin-top:5px;accent-color:var(--blue)}.feedback{font-size:13px;margin-top:8px;padding:9px 10px;border-radius:9px}.feedback.correct{background:var(--green-bg);color:var(--green)}.feedback.wrong{background:var(--red-bg);color:var(--red)}
+.result{display:none;border:1px solid var(--line);border-radius:13px;padding:14px;margin:16px 0}.result.show{display:block}.bottom-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px}
+.progress{height:7px;background:#e9eef6;border-radius:99px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;width:0;background:#2b9b6a;transition:width .2s}
+footer{color:var(--muted);font-size:12px;margin:18px 4px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{position:static}.reading-list{grid-template-columns:repeat(2,minmax(0,1fr))}.article-head{display:block}.vocab{grid-template-columns:1fr}header{padding:22px}.wrap{width:min(100% - 18px,980px);margin-top:10px}}
+@media(max-width:420px){.reading-list{grid-template-columns:1fr}.stat{flex:1;min-width:0}.passage{font-size:16px;padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="eyebrow">AMERICAN ENGLISH · B1 READING LAB</div>
+ <h1>B1 英语阅读训练</h1>
+ <p>原创生活与职场短文 · 阅读理解 · 美式朗读 · 核心词汇。先读英文，再做题，最后查看中文参考。</p>
+ <div class="toplinks">
+  <a href="./index.html">← 发音卡片</a>
+  <a href="./game.html">闯关游戏</a>
+  <a href="./academy.html">分级学习学院</a>
+ </div>
+</header>
+<div class="stats">
+ <div class="stat"><b id="readDone">0 / 4</b><span>已完成文章</span></div>
+ <div class="stat"><b id="readBest">0%</b><span>最高正确率</span></div>
+ <div class="stat"><b id="readStreak">0</b><span>连续答对题数</span></div>
+</div>
+<div class="layout">
+ <aside class="sidebar">
+  <h2>选择阅读主题</h2>
+  <div class="reading-list" id="readingList"></div>
+  <div class="progress"><span id="overallProgress"></span></div>
+  <p class="meta" id="overallText">完成文章练习后会记录在当前浏览器。</p>
+ </aside>
+ <main class="article" id="article"></main>
+</div>
+<footer>所有短文均为原创学习材料，不是新闻报道。CEFR 等级为学习难度参考；专业词汇可作为职业英语拓展。发音使用设备提供的 en-US 语音，不代表所有设备的声音完全相同。</footer>
+</div>
+<script>
+'use strict';
+const STORE='ym782-b1-reading-v1';
+const articles=[
+{id:'security',title:'Small Habits That Protect Your Digital Life',topic:'科技与网络安全',minutes:3,
+passage:"Many people think online safety is only a job for computer experts. In fact, everyone can protect personal information by building a few simple habits. First, use a different password for each important account. If one service has a security problem, other accounts will be safer. Second, install software updates when they become available. Updates often fix problems that attackers could use. It is also important to make a backup of important files. A backup can help you recover information if a device is lost or damaged. Finally, be careful when you receive an unexpected message. Do not open an attachment unless you trust the source. These steps cannot prevent every possible attack, but they can reduce risk. Good security is not one special tool. It is a set of small decisions that people make every day.",
+translation:"许多人认为，网络安全只是电脑专家的工作。事实上，每个人都可以通过养成几个简单习惯来保护个人信息。首先，为每个重要账户使用不同的密码。如果某项服务出现安全问题，其他账户就会更安全。其次，软件更新可用时要及时安装。更新通常会修复攻击者可能利用的问题。备份重要文件也很重要。如果设备丢失或损坏，备份可以帮助你恢复信息。最后，收到意料之外的消息时要小心。除非你信任信息来源，否则不要打开附件。这些步骤不能预防所有攻击，但可以降低风险。良好的安全并不是某一种特殊工具，而是人们每天做出的一系列小决定。",
+vocab:[['personal information','/ˈpɝːsənəl ˌɪnfɚˈmeɪʃən/','个人信息'],['account','/əˈkaʊnt/','账户'],['update','/ˈʌpˌdeɪt/','更新'],['backup','/ˈbækˌʌp/','备份'],['recover','/rɪˈkʌvɚ/','恢复'],['source','/sɔːrs/','来源']],
+questions:[
+{q:'What is the main idea of the passage?',c:['Only experts can protect online information.','Small daily habits can improve online safety.','Software updates are not important.','Every online attack can be prevented.'],a:1,why:'文章主旨是：日常的小习惯能够提升网络安全。'},
+{q:'Why should people use different passwords?',c:['To make passwords shorter.','To avoid installing updates.','To reduce the effect of one account being exposed.','To share accounts more easily.'],a:2,why:'如果一个服务出现问题，其他账户不会因为使用相同密码而同时受到影响。'},
+{q:'What can a backup help you do?',c:['Recover files after a device is lost or damaged.','Stop every possible attack.','Find the source of every message.','Create a new online account.'],a:0,why:'文中明确说明，备份可以在设备丢失或损坏时帮助恢复信息。'}
+]},
+{id:'career',title:'Preparing for a Job Interview',topic:'职场与职业发展',minutes:3,
+passage:"A job interview can feel stressful, especially when an applicant has little work experience. Good preparation can make the process easier. Before the interview, read about the company and the position. Think about the skills you can offer and prepare two or three examples from school, personal projects, or volunteer work. During the interview, listen carefully and answer the question directly. If you do not understand a question, it is acceptable to ask the interviewer to explain it. You do not need to pretend that you know everything. Employers often want to understand how you learn, solve problems, and work with other people. After the interview, write down the questions you found difficult. This gives you useful feedback for the next opportunity. An interview is not only a test. It is also a chance to learn whether the job is right for you.",
+translation:"求职面试可能让人感到紧张，尤其是工作经验较少的申请人。充分准备可以让整个过程更容易。面试前，先了解公司和职位。想一想自己能提供哪些技能，并从学校、个人项目或志愿工作中准备两三个例子。面试时要认真倾听，并直接回答问题。如果你没有理解某个问题，可以请面试官解释。你不必假装自己什么都知道。雇主通常希望了解你如何学习、解决问题以及与他人合作。面试结束后，把自己觉得困难的问题记下来。这能为下一次机会提供有用的反馈。面试不仅仅是一场考试，也是一个了解这份工作是否适合自己的机会。",
+vocab:[['applicant','/ˈæplɪkənt/','申请人'],['position','/pəˈzɪʃən/','职位'],['volunteer','/ˌvɑːlənˈtɪr/','志愿者'],['acceptable','/əkˈseptəbəl/','可以接受的'],['employer','/ɪmˈplɔɪɚ/','雇主'],['feedback','/ˈfiːdˌbæk/','反馈']],
+questions:[
+{q:'What should an applicant do before an interview?',c:['Memorize every possible answer.','Read about the company and the position.','Avoid talking about personal projects.','Ask the employer to choose their skills.'],a:1,why:'文章建议面试前了解公司和职位，并准备能说明自身能力的例子。'},
+{q:'What can you do if you do not understand a question?',c:['Stay silent.','Change the topic.','Ask the interviewer to explain it.','Pretend you understand.'],a:2,why:'文中指出，可以礼貌地请面试官解释没有听懂的问题。'},
+{q:'According to the passage, an interview is also a chance to...',c:['decide whether the job is suitable for you.','avoid learning new skills.','guarantee a high salary.','test the employer's English.'],a:0,why:'面试也是求职者判断职位是否适合自己的机会。'}
+]},
+{id:'travel',title:'When a Flight Is Delayed',topic:'旅行与独立生活',minutes:3,
+passage:"Flight delays can change a travel plan, but staying calm helps you make better decisions. If your flight is delayed, first check the airline's website or information screen for the latest announcement. Keep your boarding pass and baggage information nearby. If the delay is long, ask the airline whether food, a hotel, or another flight is available. The rules are different between airlines and countries, so read the information carefully. It is also useful to contact anyone who is waiting for you at your destination. Tell them about the new arrival time. Keep receipts if you pay for necessary travel expenses. When you finally arrive, check that all your baggage is with you. A delay is frustrating, but clear information and a simple plan can reduce stress and help you continue your journey.",
+translation:"航班延误可能改变旅行计划，但保持冷静有助于你做出更好的决定。如果航班延误，首先查看航空公司的网站或信息屏幕，了解最新通知。把登机牌和行李信息放在手边。如果延误时间较长，可以询问航空公司是否提供餐食、酒店或其他航班。不同航空公司和国家的规定有所不同，因此要仔细阅读相关信息。联系目的地正在等你的人也很有用，并告诉他们新的抵达时间。如果你支付了必要的旅行费用，请保留收据。最终抵达后，确认所有行李都在身边。延误令人烦恼，但清晰的信息和简单的计划可以减轻压力，帮助你继续旅程。",
+vocab:[['delay','/dɪˈleɪ/','延误；推迟'],['announcement','/əˈnaʊnsmənt/','通知；公告'],['boarding pass','/ˈbɔːrdɪŋ pæs/','登机牌'],['destination','/ˌdestəˈneɪʃən/','目的地'],['expense','/ɪkˈspens/','费用；开支'],['receipt','/rɪˈsiːt/','收据']],
+questions:[
+{q:'What should you check first when your flight is delayed?',c:['A shopping website.','The airline website or information screen.','A hotel review.','Your old travel photos.'],a:1,why:'文章建议先查看航空公司网站或机场信息屏幕上的最新通知。'},
+{q:'Why should you keep receipts?',c:['To prove your English level.','To change your destination.','To record necessary travel expenses.','To get a new boarding pass.'],a:2,why:'保留收据可以记录必要的旅行开支，之后可能需要用于报销或查询。'},
+{q:'What is the writer's main advice?',c:['Stay calm, get clear information, and make a plan.','Never travel by plane.','Always book two hotel rooms.','Ignore airline announcements.'],a:0,why:'文章强调保持冷静、获取清晰信息并制定简单计划。'}
+]},
+{id:'community',title:'A Better Neighborhood Starts with Listening',topic:'社会与公共生活',minutes:3,
+passage:"A neighborhood becomes a better place when residents take part in local decisions. In one town, the local council wanted to improve a small public park. Some people asked for more trees and quiet places to sit. Others wanted a safe area for children to play. Instead of making a quick decision, the council organized a survey and invited residents to a public meeting. People explained their points of view and listened to different opinions. They did not agree on everything, but they found several ideas they could support together. The final plan included more trees, better lights, and a small play area. The project took longer than expected, but more residents felt that their needs had been considered. This example shows that public services can improve when people share accurate information, discuss problems respectfully, and take part in the process.",
+translation:"当居民参与当地决策时，社区会变得更好。在一个小镇，当地议会希望改善一座小型公共公园。一些人希望增加树木和安静的休息场所，另一些人则希望为孩子们设置安全的游乐区。议会没有仓促决定，而是组织了一次调查，并邀请居民参加公开会议。人们解释自己的观点，也倾听不同意见。虽然大家并非在所有事情上都达成一致，但他们找到了几项可以共同支持的方案。最终计划包括增加树木、改善照明和设置一个小型游乐区。项目花费的时间比预期更长，但更多居民觉得自己的需求得到了考虑。这个例子说明，当人们分享准确信息、尊重地讨论问题并参与整个过程时，公共服务就能够得到改善。",
+vocab:[['resident','/ˈrezɪdənt/','居民'],['local council','/ˈloʊkəl ˈkaʊnsəl/','地方议会'],['survey','/ˈsɝːveɪ/','调查；问卷'],['point of view','/ˌpɔɪnt əv ˈvjuː/','观点；看法'],['respectfully','/rɪˈspektfəli/','尊重地'],['public service','/ˈpʌblɪk ˈsɝːvɪs/','公共服务']],
+questions:[
+{q:'Why did the council organize a survey and a public meeting?',c:['To stop residents from sharing ideas.','To understand what local people wanted.','To close the park quickly.','To choose a new town name.'],a:1,why:'调查和公开会议让议会了解居民的不同需求。'},
+{q:'What happened when residents shared their opinions?',c:['Everyone agreed immediately.','The project was cancelled.','They found several ideas they could support together.','The council ignored the discussion.'],a:2,why:'居民虽然并非事事意见一致，但找到了一些共同支持的方案。'},
+{q:'What is the main lesson of the passage?',c:['Public decisions should never change.','Only experts should discuss local services.','Listening and participation can improve public services.','Surveys always produce perfect results.'],a:2,why:'文章主旨是：倾听、尊重讨论和公众参与有助于改善公共服务。'}
+]}
+];
+let current=0,answers={},checked={},showTranslation=false,voiceList=[];
+let progress={done:[],best:0,streak:0};try{progress=Object.assign(progress,JSON.parse(localStorage.getItem(STORE)||'{}'))}catch(_){}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){try{localStorage.setItem(STORE,JSON.stringify(progress))}catch(_){}}
+function renderList(){
+ $('readingList').innerHTML=articles.map((a,i)=>'<button class="reading-item '+(i===current?'active':'')+'" data-index="'+i+'"><strong>'+(progress.done.includes(a.id)?'✓ ':'')+(i+1)+'. '+esc(a.title)+'</strong><small>'+esc(a.topic)+' · '+a.minutes+' 分钟</small></button>').join('');
+ $('readDone').textContent=progress.done.length+' / '+articles.length;$('readBest').textContent=(progress.best||0)+'%';$('readStreak').textContent=progress.streak||0;
+ $('overallProgress').style.width=(progress.done.length/articles.length*100)+'%';$('overallText').textContent='已完成 '+progress.done.length+' 篇；记录只保存在当前浏览器。';
+}
+function renderArticle(){
+ const a=articles[current];showTranslation=false;
+ $('article').innerHTML='<div class="article-head"><div><span class="tag">'+esc(a.topic)+' · B1</span><h2>'+esc(a.title)+'</h2><div class="meta">阅读约 '+a.minutes+' 分钟 · '+a.questions.length+' 道理解题</div></div><div class="meta">文章 '+(current+1)+' / '+articles.length+'</div></div>'+
+ '<div class="actions"><button class="btn primary" id="readAloud">🔊 美式朗读</button><button class="btn" id="toggleTranslation">显示中文参考</button></div>'+
+ '<div class="passage" id="passage">'+esc(a.passage)+'</div><div class="translation" id="translation" hidden>'+esc(a.translation)+'</div>'+
+ '<h3>核心词汇</h3><div class="vocab">'+a.vocab.map(v=>'<div class="vocab-item"><b>'+esc(v[0])+'</b><small>'+esc(v[1])+' · '+esc(v[2])+'</small></div>').join('')+'</div>'+
+ '<h3>阅读理解</h3>'+a.questions.map((q,i)=>'<section class="question" data-question="'+i+'"><p>'+(i+1)+'. '+esc(q.q)+'</p>'+q.c.map((choice,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'" '+(answers[i]===j?'checked':'')+' '+(checked[current]?'disabled':'')+'><span>'+String.fromCharCode(65+j)+'. '+esc(choice)+'</span></label>').join('')+(checked[current]?'<div class="feedback '+(answers[i]===q.a?'correct':'wrong')+'">'+(answers[i]===q.a?'✓ 正确。':'✗ 正确答案：'+String.fromCharCode(65+q.a)+'。')+esc(q.why)+'</div>':'')+'</section>').join('')+
+ '<div class="actions"><button class="btn primary" id="checkAnswers" '+(checked[current]?'disabled':'')+'>检查答案</button><button class="btn" id="resetAnswers">重新作答</button></div>'+
+ '<div class="result '+(checked[current]?'show':'')+'" id="result"></div>'+
+ '<div class="bottom-actions"><button class="btn" id="previousArticle" '+(current===0?'disabled':'')+'>← 上一篇</button><button class="btn primary" id="nextArticle">'+(current===articles.length-1?'回到第一篇':'下一篇 →')+'</button></div>';
+ if(checked[current])showResult();
+}
+function showResult(){
+ const a=articles[current],given=answers[current]||{},count=a.questions.filter((q,i)=>given[i]===q.a).length;
+ $('result').classList.add('show');$('result').innerHTML='<b>本篇得分：'+count+' / '+a.questions.length+'（'+Math.round(count/a.questions.length*100)+'%）</b><p>'+(count===a.questions.length?'全部答对！可以进入下一篇。':'建议先阅读每题解析，再重新作答巩固。')+'</p>';
+}
+function checkAnswers(){
+ const a=articles[current],given=answers[current]||{};
+ if(Object.keys(given).length<a.questions.length){$('result').classList.add('show');$('result').textContent='请先回答全部 '+a.questions.length+' 道题，再检查答案。';return}
+ checked[current]=true;
+ const count=a.questions.filter((q,i)=>given[i]===q.a).length;
+ if(count===a.questions.length&&!progress.done.includes(a.id))progress.done.push(a.id);
+ progress.best=Math.max(progress.best,Math.round(count/a.questions.length*100));
+ progress.streak=count===a.questions.length?progress.streak+a.questions.length:0;
+ save();renderArticle();renderList();
+}
+function readAloud(){
+ const synth=window.speechSynthesis;if(!synth||typeof SpeechSynthesisUtterance==='undefined'){alert('当前浏览器不支持语音合成。');return}
+ synth.cancel();const u=new SpeechSynthesisUtterance(articles[current].passage);u.lang='en-US';u.rate=.9;
+ const voices=synth.getVoices().filter(v=>/^en[-_]us$/i.test(v.lang));if(voices.length)u.voice=voices[0];synth.speak(u);
+}
+$('readingList').addEventListener('click',e=>{const b=e.target.closest('[data-index]');if(!b)return;current=Number(b.dataset.index);renderList();renderArticle()});
+$('article').addEventListener('change',e=>{const el=e.target;if(!el.matches('input[type=radio]')||checked[current])return;const n=Number(el.name.slice(1));answers[current]=answers[current]||{};answers[current][n]=Number(el.value)});
+$('article').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='readAloud')readAloud();
+ if(b.id==='toggleTranslation'){showTranslation=!showTranslation;$('translation').hidden=!showTranslation;b.textContent=showTranslation?'隐藏中文参考':'显示中文参考'}
+ if(b.id==='checkAnswers')checkAnswers();
+ if(b.id==='resetAnswers'){delete answers[current];delete checked[current];renderArticle()}
+ if(b.id==='previousArticle'&&current>0){current--;renderList();renderArticle()}
+ if(b.id==='nextArticle'){current=(current+1)%articles.length;renderList();renderArticle()}
+});
+renderList();renderArticle();
+</script>
+</body>
+</html>
