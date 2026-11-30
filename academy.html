@@ -271,7 +271,7 @@ function levelWords(){return words.filter(w=>w.level===selectedLevel);}
 function masteredCount(list){return list.filter(w=>getProgress(w).mastered).length;}
 function dueWords(){const now=Date.now();return words.filter(w=>{const p=getProgress(w);return p.inWrongBook||(p.due>0&&p.due<=now);});}
 function renderStats(){
- const due=dueWords().length;
+ const due=dueWords().filter(w=>w.level===selectedLevel).length;
  $("todayXp").textContent=store.today===todayString()?store.todayXp:0;
  $("streak").textContent=store.streak;
  $("knownCount").textContent=words.length?masteredCount(words):0;
@@ -498,7 +498,6 @@ $("questionArea").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id
 $("exitSession").addEventListener("click",exitSession);
 $("skipQuestion").addEventListener("click",()=>{
  if(!session)return;
- if(!session.answered){const w=session.words[session.index];recordAnswer(w,false);session.wrong++;session.xp+=2;awardXP(2);session.answered=true;showFeedback(false,"已加入复习", "正确答案："+w.w);}
  nextQuestion();
 });
 $("againBtn").addEventListener("click",()=>{const x=lastSession;startSession(x.mode,x.topic);});
