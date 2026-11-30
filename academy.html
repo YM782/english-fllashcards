@@ -337,7 +337,7 @@ function sessionPool(mode,topic){
  if(mode==="review"){
   const due=dueWords().filter(w=>w.level===selectedLevel);pool=due.length?due:words.filter(w=>w.level===selectedLevel&&getProgress(w).inWrongBook);
  }else if(mode==="learn"){
-  pool=pool.filter(w=>!getProgress(w).mastered);
+  const now=Date.now();pool=pool.filter(w=>{const p=getProgress(w);return !p.mastered&&(!p.due||p.due<=now);});
   pool.sort((a,b)=>(getProgress(a).due||0)-(getProgress(b).due||0));
  }else{
   pool=shuffle(pool);
