@@ -77,7 +77,7 @@ vocab:[['applicant','/ˈæplɪkənt/','申请人'],['position','/pəˈzɪʃən/'
 questions:[
 {q:'What should an applicant do before an interview?',c:['Memorize every possible answer.','Read about the company and the position.','Avoid talking about personal projects.','Ask the employer to choose their skills.'],a:1,why:'文章建议面试前了解公司和职位，并准备能说明自身能力的例子。'},
 {q:'What can you do if you do not understand a question?',c:['Stay silent.','Change the topic.','Ask the interviewer to explain it.','Pretend you understand.'],a:2,why:'文中指出，可以礼貌地请面试官解释没有听懂的问题。'},
-{q:'According to the passage, an interview is also a chance to...',c:['decide whether the job is suitable for you.','avoid learning new skills.','guarantee a high salary.','test the employer's English.'],a:0,why:'面试也是求职者判断职位是否适合自己的机会。'}
+{q:'According to the passage, an interview is also a chance to...',c:['decide whether the job is suitable for you.','avoid learning new skills.','guarantee a high salary.','test your English.'],a:0,why:'面试也是求职者判断职位是否适合自己的机会。'}
 ]},
 {id:'travel',title:'When a Flight Is Delayed',topic:'旅行与独立生活',minutes:3,
 passage:"Flight delays can change a travel plan, but staying calm helps you make better decisions. If your flight is delayed, first check the airline's website or information screen for the latest announcement. Keep your boarding pass and baggage information nearby. If the delay is long, ask the airline whether food, a hotel, or another flight is available. The rules are different between airlines and countries, so read the information carefully. It is also useful to contact anyone who is waiting for you at your destination. Tell them about the new arrival time. Keep receipts if you pay for necessary travel expenses. When you finally arrive, check that all your baggage is with you. A delay is frustrating, but clear information and a simple plan can reduce stress and help you continue your journey.",
@@ -86,7 +86,7 @@ vocab:[['delay','/dɪˈleɪ/','延误；推迟'],['announcement','/əˈnaʊnsmə
 questions:[
 {q:'What should you check first when your flight is delayed?',c:['A shopping website.','The airline website or information screen.','A hotel review.','Your old travel photos.'],a:1,why:'文章建议先查看航空公司网站或机场信息屏幕上的最新通知。'},
 {q:'Why should you keep receipts?',c:['To prove your English level.','To change your destination.','To record necessary travel expenses.','To get a new boarding pass.'],a:2,why:'保留收据可以记录必要的旅行开支，之后可能需要用于报销或查询。'},
-{q:'What is the writer's main advice?',c:['Stay calm, get clear information, and make a plan.','Never travel by plane.','Always book two hotel rooms.','Ignore airline announcements.'],a:0,why:'文章强调保持冷静、获取清晰信息并制定简单计划。'}
+{q:'What advice does the writer give?',c:['Stay calm, get clear information, and make a plan.','Never travel by plane.','Always book two hotel rooms.','Ignore airline announcements.'],a:0,why:'文章强调保持冷静、获取清晰信息并制定简单计划。'}
 ]},
 {id:'community',title:'A Better Neighborhood Starts with Listening',topic:'社会与公共生活',minutes:3,
 passage:"A neighborhood becomes a better place when residents take part in local decisions. In one town, the local council wanted to improve a small public park. Some people asked for more trees and quiet places to sit. Others wanted a safe area for children to play. Instead of making a quick decision, the council organized a survey and invited residents to a public meeting. People explained their points of view and listened to different opinions. They did not agree on everything, but they found several ideas they could support together. The final plan included more trees, better lights, and a small play area. The project took longer than expected, but more residents felt that their needs had been considered. This example shows that public services can improve when people share accurate information, discuss problems respectfully, and take part in the process.",
@@ -99,7 +99,7 @@ questions:[
 ]}
 ];
 let current=0,answers={},checked={},showTranslation=false,voiceList=[];
-let progress={done:[],best:0,streak:0};try{progress=Object.assign(progress,JSON.parse(localStorage.getItem(STORE)||'{}'))}catch(_){}
+let progress={done:[],best:0,streak:0};try{progress=Object.assign(progress,JSON.parse(localStorage.getItem(STORE)||'{}'))}catch(_){}if(!Array.isArray(progress.done))progress.done=[];progress.best=Number(progress.best)||0;progress.streak=Number(progress.streak)||0;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){try{localStorage.setItem(STORE,JSON.stringify(progress))}catch(_){}}
@@ -114,7 +114,7 @@ function renderArticle(){
  '<div class="actions"><button class="btn primary" id="readAloud">🔊 美式朗读</button><button class="btn" id="toggleTranslation">显示中文参考</button></div>'+
  '<div class="passage" id="passage">'+esc(a.passage)+'</div><div class="translation" id="translation" hidden>'+esc(a.translation)+'</div>'+
  '<h3>核心词汇</h3><div class="vocab">'+a.vocab.map(v=>'<div class="vocab-item"><b>'+esc(v[0])+'</b><small>'+esc(v[1])+' · '+esc(v[2])+'</small></div>').join('')+'</div>'+
- '<h3>阅读理解</h3>'+a.questions.map((q,i)=>'<section class="question" data-question="'+i+'"><p>'+(i+1)+'. '+esc(q.q)+'</p>'+q.c.map((choice,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'" '+(answers[i]===j?'checked':'')+' '+(checked[current]?'disabled':'')+'><span>'+String.fromCharCode(65+j)+'. '+esc(choice)+'</span></label>').join('')+(checked[current]?'<div class="feedback '+(answers[i]===q.a?'correct':'wrong')+'">'+(answers[i]===q.a?'✓ 正确。':'✗ 正确答案：'+String.fromCharCode(65+q.a)+'。')+esc(q.why)+'</div>':'')+'</section>').join('')+
+ '<h3>阅读理解</h3>'+a.questions.map((q,i)=>'<section class="question" data-question="'+i+'"><p>'+(i+1)+'. '+esc(q.q)+'</p>'+q.c.map((choice,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'" '+((answers[current]||{})[i]===j?'checked':'')+' '+(checked[current]?'disabled':'')+'><span>'+String.fromCharCode(65+j)+'. '+esc(choice)+'</span></label>').join('')+(checked[current]?'<div class="feedback '+((answers[current]||{})[i]===q.a?'correct':'wrong')+'">'+((answers[current]||{})[i]===q.a?'✓ 正确。':'✗ 正确答案：'+String.fromCharCode(65+q.a)+'。')+esc(q.why)+'</div>':'')+'</section>').join('')+
  '<div class="actions"><button class="btn primary" id="checkAnswers" '+(checked[current]?'disabled':'')+'>检查答案</button><button class="btn" id="resetAnswers">重新作答</button></div>'+
  '<div class="result '+(checked[current]?'show':'')+'" id="result"></div>'+
  '<div class="bottom-actions"><button class="btn" id="previousArticle" '+(current===0?'disabled':'')+'>← 上一篇</button><button class="btn primary" id="nextArticle">'+(current===articles.length-1?'回到第一篇':'下一篇 →')+'</button></div>';
@@ -129,9 +129,11 @@ function checkAnswers(){
  if(Object.keys(given).length<a.questions.length){$('result').classList.add('show');$('result').textContent='请先回答全部 '+a.questions.length+' 道题，再检查答案。';return}
  checked[current]=true;
  const count=a.questions.filter((q,i)=>given[i]===q.a).length;
- if(count===a.questions.length&&!progress.done.includes(a.id))progress.done.push(a.id);
+ if(!progress.done.includes(a.id))progress.done.push(a.id);
  progress.best=Math.max(progress.best,Math.round(count/a.questions.length*100));
- progress.streak=count===a.questions.length?progress.streak+a.questions.length:0;
+ let streak=Number(progress.streak)||0;
+ a.questions.forEach((q,i)=>{if(given[i]===q.a)streak++;else streak=0});
+ progress.streak=streak;
  save();renderArticle();renderList();
 }
 function readAloud(){
