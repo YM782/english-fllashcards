@@ -1,0 +1,1055 @@
+{
+  "meta": {
+    "title": "Pre-A1 Foundational English Vocabulary",
+    "level": "Pre-A1",
+    "count": 116,
+    "description": "Curated beginner words and everyday expressions with American IPA, Chinese meanings, simple examples and translations.",
+    "license": "Original educational content curated for YM782/english-fllashcards."
+  },
+  "words": [
+    {
+      "w": "I",
+      "ipa": "/aɪ/",
+      "zh": "我",
+      "cat": "日常生活",
+      "ex": "I am ready.",
+      "tr": "我准备好了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "you",
+      "ipa": "/juː/",
+      "zh": "你；你们",
+      "cat": "日常生活",
+      "ex": "You are my friend.",
+      "tr": "你是我的朋友。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "he",
+      "ipa": "/hiː/",
+      "zh": "他",
+      "cat": "日常生活",
+      "ex": "He is at home.",
+      "tr": "他在家。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "she",
+      "ipa": "/ʃiː/",
+      "zh": "她",
+      "cat": "日常生活",
+      "ex": "She is happy.",
+      "tr": "她很开心。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "we",
+      "ipa": "/wiː/",
+      "zh": "我们",
+      "cat": "日常生活",
+      "ex": "We are here.",
+      "tr": "我们在这里。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "they",
+      "ipa": "/ðeɪ/",
+      "zh": "他们；她们；它们",
+      "cat": "日常生活",
+      "ex": "They are at school.",
+      "tr": "他们在学校。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "me",
+      "ipa": "/miː/",
+      "zh": "我（宾格）",
+      "cat": "日常生活",
+      "ex": "Please help me.",
+      "tr": "请帮帮我。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "my",
+      "ipa": "/maɪ/",
+      "zh": "我的",
+      "cat": "日常生活",
+      "ex": "This is my book.",
+      "tr": "这是我的书。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "your",
+      "ipa": "/jʊr/",
+      "zh": "你的；你们的",
+      "cat": "日常生活",
+      "ex": "What is your name?",
+      "tr": "你叫什么名字？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "this",
+      "ipa": "/ðɪs/",
+      "zh": "这个；这",
+      "cat": "日常生活",
+      "ex": "This is my phone.",
+      "tr": "这是我的手机。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "that",
+      "ipa": "/ðæt/",
+      "zh": "那个；那",
+      "cat": "日常生活",
+      "ex": "That is my bag.",
+      "tr": "那是我的包。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "what",
+      "ipa": "/wʌt/",
+      "zh": "什么",
+      "cat": "日常生活",
+      "ex": "What is this?",
+      "tr": "这是什么？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "where",
+      "ipa": "/wɛr/",
+      "zh": "哪里；在哪里",
+      "cat": "日常生活",
+      "ex": "Where are you?",
+      "tr": "你在哪里？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "how",
+      "ipa": "/haʊ/",
+      "zh": "怎样；如何",
+      "cat": "日常生活",
+      "ex": "How are you?",
+      "tr": "你好吗？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "yes",
+      "ipa": "/jɛs/",
+      "zh": "是；是的",
+      "cat": "日常生活",
+      "ex": "Yes, I am ready.",
+      "tr": "是的，我准备好了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "no",
+      "ipa": "/noʊ/",
+      "zh": "不；不是",
+      "cat": "日常生活",
+      "ex": "No, thank you.",
+      "tr": "不用了，谢谢。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "hello",
+      "ipa": "/həˈloʊ/",
+      "zh": "你好；喂",
+      "cat": "日常生活",
+      "ex": "Hello, my name is Alex.",
+      "tr": "你好，我叫 Alex。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "goodbye",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "zh": "再见",
+      "cat": "日常生活",
+      "ex": "Goodbye! See you tomorrow.",
+      "tr": "再见！明天见。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "please",
+      "ipa": "/pliːz/",
+      "zh": "请",
+      "cat": "日常生活",
+      "ex": "Please sit here.",
+      "tr": "请坐这里。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "thanks",
+      "ipa": "/θæŋks/",
+      "zh": "谢谢",
+      "cat": "日常生活",
+      "ex": "Thanks for your help.",
+      "tr": "谢谢你的帮助。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "sorry",
+      "ipa": "/ˈsɑːri/",
+      "zh": "抱歉；对不起",
+      "cat": "日常生活",
+      "ex": "Sorry, I'm late.",
+      "tr": "抱歉，我迟到了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "okay",
+      "ipa": "/ˌoʊˈkeɪ/",
+      "zh": "好的；可以",
+      "cat": "日常生活",
+      "ex": "Okay, let's go.",
+      "tr": "好的，我们走吧。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "be",
+      "ipa": "/biː/",
+      "zh": "是；成为",
+      "cat": "日常生活",
+      "ex": "I want to be a teacher.",
+      "tr": "我想成为一名老师。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "have",
+      "ipa": "/hæv/",
+      "zh": "有；拥有",
+      "cat": "日常生活",
+      "ex": "I have a small dog.",
+      "tr": "我有一只小狗。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "do",
+      "ipa": "/duː/",
+      "zh": "做；干",
+      "cat": "日常生活",
+      "ex": "What do you do?",
+      "tr": "你是做什么工作的？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "go",
+      "ipa": "/ɡoʊ/",
+      "zh": "去；走",
+      "cat": "日常生活",
+      "ex": "I go to work by bus.",
+      "tr": "我坐公交车去上班。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "come",
+      "ipa": "/kʌm/",
+      "zh": "来；过来",
+      "cat": "日常生活",
+      "ex": "Come here, please.",
+      "tr": "请到这里来。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "get",
+      "ipa": "/ɡɛt/",
+      "zh": "得到；到达；变得",
+      "cat": "日常生活",
+      "ex": "I get up at seven.",
+      "tr": "我七点起床。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "want",
+      "ipa": "/wɑːnt/",
+      "zh": "想要",
+      "cat": "日常生活",
+      "ex": "I want some water.",
+      "tr": "我想要一些水。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "need",
+      "ipa": "/niːd/",
+      "zh": "需要",
+      "cat": "日常生活",
+      "ex": "I need your help.",
+      "tr": "我需要你的帮助。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "like",
+      "ipa": "/laɪk/",
+      "zh": "喜欢",
+      "cat": "日常生活",
+      "ex": "I like this song.",
+      "tr": "我喜欢这首歌。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "eat",
+      "ipa": "/iːt/",
+      "zh": "吃",
+      "cat": "餐饮",
+      "ex": "I eat breakfast at home.",
+      "tr": "我在家吃早餐。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "drink",
+      "ipa": "/drɪŋk/",
+      "zh": "喝；饮用",
+      "cat": "餐饮",
+      "ex": "I drink water every day.",
+      "tr": "我每天喝水。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "see",
+      "ipa": "/siː/",
+      "zh": "看见；看到",
+      "cat": "日常生活",
+      "ex": "I can see the bus.",
+      "tr": "我能看见公交车。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "know",
+      "ipa": "/noʊ/",
+      "zh": "知道；认识",
+      "cat": "日常生活",
+      "ex": "I know her name.",
+      "tr": "我知道她的名字。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "say",
+      "ipa": "/seɪ/",
+      "zh": "说；讲",
+      "cat": "日常生活",
+      "ex": "Please say it again.",
+      "tr": "请再说一遍。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "ask",
+      "ipa": "/æsk/",
+      "zh": "问；询问",
+      "cat": "日常生活",
+      "ex": "Can I ask a question?",
+      "tr": "我可以问一个问题吗？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "help",
+      "ipa": "/hɛlp/",
+      "zh": "帮助",
+      "cat": "日常生活",
+      "ex": "Can you help me?",
+      "tr": "你能帮我吗？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "work",
+      "ipa": "/wɝːk/",
+      "zh": "工作",
+      "cat": "职场",
+      "ex": "I work in a small office.",
+      "tr": "我在一家小办公室工作。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "play",
+      "ipa": "/pleɪ/",
+      "zh": "玩；参加比赛",
+      "cat": "日常生活",
+      "ex": "The children play outside.",
+      "tr": "孩子们在外面玩。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "read",
+      "ipa": "/riːd/",
+      "zh": "阅读；读",
+      "cat": "教育",
+      "ex": "I read a book every night.",
+      "tr": "我每天晚上读一本书。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "write",
+      "ipa": "/raɪt/",
+      "zh": "写；书写",
+      "cat": "教育",
+      "ex": "Please write your name.",
+      "tr": "请写下你的名字。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "sleep",
+      "ipa": "/sliːp/",
+      "zh": "睡觉",
+      "cat": "日常生活",
+      "ex": "I sleep eight hours a night.",
+      "tr": "我每晚睡八个小时。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "live",
+      "ipa": "/lɪv/",
+      "zh": "居住；生活",
+      "cat": "日常生活",
+      "ex": "I live in Japan.",
+      "tr": "我住在日本。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "walk",
+      "ipa": "/wɔːk/",
+      "zh": "走路；步行",
+      "cat": "日常生活",
+      "ex": "I walk to the store.",
+      "tr": "我步行去商店。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "buy",
+      "ipa": "/baɪ/",
+      "zh": "买；购买",
+      "cat": "购物",
+      "ex": "I need to buy some milk.",
+      "tr": "我需要买一些牛奶。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "family",
+      "ipa": "/ˈfæməli/",
+      "zh": "家庭；家人",
+      "cat": "日常生活",
+      "ex": "My family is very kind.",
+      "tr": "我的家人都很友善。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "mother",
+      "ipa": "/ˈmʌðɚ/",
+      "zh": "母亲；妈妈",
+      "cat": "日常生活",
+      "ex": "My mother is at home.",
+      "tr": "我妈妈在家。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "father",
+      "ipa": "/ˈfɑːðɚ/",
+      "zh": "父亲；爸爸",
+      "cat": "日常生活",
+      "ex": "My father likes coffee.",
+      "tr": "我爸爸喜欢咖啡。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "sister",
+      "ipa": "/ˈsɪstɚ/",
+      "zh": "姐妹；姐姐；妹妹",
+      "cat": "日常生活",
+      "ex": "My sister is a student.",
+      "tr": "我姐姐／妹妹是学生。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "brother",
+      "ipa": "/ˈbrʌðɚ/",
+      "zh": "兄弟；哥哥；弟弟",
+      "cat": "日常生活",
+      "ex": "My brother plays soccer.",
+      "tr": "我哥哥／弟弟踢足球。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "friend",
+      "ipa": "/frɛnd/",
+      "zh": "朋友",
+      "cat": "日常生活",
+      "ex": "She is my best friend.",
+      "tr": "她是我最好的朋友。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "child",
+      "ipa": "/tʃaɪld/",
+      "zh": "孩子",
+      "cat": "日常生活",
+      "ex": "The child is happy.",
+      "tr": "这个孩子很开心。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "man",
+      "ipa": "/mæn/",
+      "zh": "男人；成年男性",
+      "cat": "日常生活",
+      "ex": "The man is waiting.",
+      "tr": "那个男人正在等候。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "woman",
+      "ipa": "/ˈwʊmən/",
+      "zh": "女人；成年女性",
+      "cat": "日常生活",
+      "ex": "The woman is a doctor.",
+      "tr": "那位女士是一名医生。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "people",
+      "ipa": "/ˈpiːpəl/",
+      "zh": "人；人们",
+      "cat": "日常生活",
+      "ex": "Many people are here.",
+      "tr": "这里有很多人。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "home",
+      "ipa": "/hoʊm/",
+      "zh": "家；在家",
+      "cat": "日常生活",
+      "ex": "I am going home.",
+      "tr": "我要回家了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "house",
+      "ipa": "/haʊs/",
+      "zh": "房子；住宅",
+      "cat": "城市",
+      "ex": "Their house is big.",
+      "tr": "他们的房子很大。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "room",
+      "ipa": "/ruːm/",
+      "zh": "房间",
+      "cat": "日常生活",
+      "ex": "My room is clean.",
+      "tr": "我的房间很干净。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "kitchen",
+      "ipa": "/ˈkɪtʃən/",
+      "zh": "厨房",
+      "cat": "日常生活",
+      "ex": "Mom is in the kitchen.",
+      "tr": "妈妈在厨房里。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bathroom",
+      "ipa": "/ˈbæθˌruːm/",
+      "zh": "浴室；卫生间",
+      "cat": "日常生活",
+      "ex": "The bathroom is upstairs.",
+      "tr": "浴室在楼上。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "door",
+      "ipa": "/dɔːr/",
+      "zh": "门",
+      "cat": "日常生活",
+      "ex": "Please close the door.",
+      "tr": "请关上门。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "table",
+      "ipa": "/ˈteɪbəl/",
+      "zh": "桌子",
+      "cat": "日常生活",
+      "ex": "The book is on the table.",
+      "tr": "书在桌子上。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "chair",
+      "ipa": "/tʃɛr/",
+      "zh": "椅子",
+      "cat": "日常生活",
+      "ex": "Sit on this chair.",
+      "tr": "坐这把椅子上。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bed",
+      "ipa": "/bɛd/",
+      "zh": "床",
+      "cat": "日常生活",
+      "ex": "The cat is on the bed.",
+      "tr": "猫在床上。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "book",
+      "ipa": "/bʊk/",
+      "zh": "书；书籍",
+      "cat": "教育",
+      "ex": "This book is easy.",
+      "tr": "这本书很简单。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "phone",
+      "ipa": "/foʊn/",
+      "zh": "电话；手机",
+      "cat": "科技",
+      "ex": "My phone is new.",
+      "tr": "我的手机是新的。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bag",
+      "ipa": "/bæɡ/",
+      "zh": "包；袋子",
+      "cat": "日常生活",
+      "ex": "Your bag is here.",
+      "tr": "你的包在这里。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "key",
+      "ipa": "/kiː/",
+      "zh": "钥匙",
+      "cat": "日常生活",
+      "ex": "I can't find my key.",
+      "tr": "我找不到我的钥匙。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "car",
+      "ipa": "/kɑːr/",
+      "zh": "汽车",
+      "cat": "城市",
+      "ex": "We have a blue car.",
+      "tr": "我们有一辆蓝色汽车。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bus",
+      "ipa": "/bʌs/",
+      "zh": "公共汽车；公交车",
+      "cat": "城市",
+      "ex": "The bus is late.",
+      "tr": "公交车晚点了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "water",
+      "ipa": "/ˈwɔːtɚ/",
+      "zh": "水",
+      "cat": "餐饮",
+      "ex": "Can I have some water?",
+      "tr": "我可以喝点水吗？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "milk",
+      "ipa": "/mɪlk/",
+      "zh": "牛奶",
+      "cat": "餐饮",
+      "ex": "I drink milk in the morning.",
+      "tr": "我早上喝牛奶。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bread",
+      "ipa": "/brɛd/",
+      "zh": "面包",
+      "cat": "餐饮",
+      "ex": "I eat bread for breakfast.",
+      "tr": "我早餐吃面包。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "rice",
+      "ipa": "/raɪs/",
+      "zh": "米；米饭",
+      "cat": "餐饮",
+      "ex": "We eat rice every day.",
+      "tr": "我们每天吃米饭。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "apple",
+      "ipa": "/ˈæpəl/",
+      "zh": "苹果",
+      "cat": "餐饮",
+      "ex": "I would like an apple.",
+      "tr": "我想要一个苹果。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "egg",
+      "ipa": "/ɛɡ/",
+      "zh": "鸡蛋",
+      "cat": "餐饮",
+      "ex": "I have an egg for breakfast.",
+      "tr": "我早餐吃一个鸡蛋。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "food",
+      "ipa": "/fuːd/",
+      "zh": "食物；食品",
+      "cat": "餐饮",
+      "ex": "The food is delicious.",
+      "tr": "食物很好吃。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "breakfast",
+      "ipa": "/ˈbrɛkfəst/",
+      "zh": "早餐",
+      "cat": "餐饮",
+      "ex": "Breakfast is ready.",
+      "tr": "早餐准备好了。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "lunch",
+      "ipa": "/lʌntʃ/",
+      "zh": "午餐；午饭",
+      "cat": "餐饮",
+      "ex": "Let's have lunch together.",
+      "tr": "我们一起吃午餐吧。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "dinner",
+      "ipa": "/ˈdɪnɚ/",
+      "zh": "晚餐；晚饭",
+      "cat": "餐饮",
+      "ex": "Dinner is at six.",
+      "tr": "晚餐六点开始。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "one",
+      "ipa": "/wʌn/",
+      "zh": "一；一个",
+      "cat": "日常生活",
+      "ex": "I have one sister.",
+      "tr": "我有一个姐妹。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "two",
+      "ipa": "/tuː/",
+      "zh": "二；两个",
+      "cat": "日常生活",
+      "ex": "I need two tickets.",
+      "tr": "我需要两张票。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "three",
+      "ipa": "/θriː/",
+      "zh": "三；三个",
+      "cat": "日常生活",
+      "ex": "We have three books.",
+      "tr": "我们有三本书。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "four",
+      "ipa": "/fɔːr/",
+      "zh": "四；四个",
+      "cat": "日常生活",
+      "ex": "The class starts at four.",
+      "tr": "课程四点开始。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "five",
+      "ipa": "/faɪv/",
+      "zh": "五；五个",
+      "cat": "日常生活",
+      "ex": "Please wait five minutes.",
+      "tr": "请等五分钟。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "six",
+      "ipa": "/sɪks/",
+      "zh": "六；六个",
+      "cat": "日常生活",
+      "ex": "The store closes at six.",
+      "tr": "商店六点关门。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "seven",
+      "ipa": "/ˈsɛvən/",
+      "zh": "七；七个",
+      "cat": "日常生活",
+      "ex": "I get up at seven.",
+      "tr": "我七点起床。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "eight",
+      "ipa": "/eɪt/",
+      "zh": "八；八个",
+      "cat": "日常生活",
+      "ex": "The bus comes at eight.",
+      "tr": "公交车八点到。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "nine",
+      "ipa": "/naɪn/",
+      "zh": "九；九个",
+      "cat": "日常生活",
+      "ex": "I start work at nine.",
+      "tr": "我九点开始工作。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "ten",
+      "ipa": "/tɛn/",
+      "zh": "十；十个",
+      "cat": "日常生活",
+      "ex": "The room has ten chairs.",
+      "tr": "房间里有十把椅子。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "day",
+      "ipa": "/deɪ/",
+      "zh": "一天；白天",
+      "cat": "日常生活",
+      "ex": "Have a nice day!",
+      "tr": "祝你今天愉快！",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "today",
+      "ipa": "/təˈdeɪ/",
+      "zh": "今天",
+      "cat": "日常生活",
+      "ex": "I am busy today.",
+      "tr": "我今天很忙。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "tomorrow",
+      "ipa": "/təˈmɑːroʊ/",
+      "zh": "明天",
+      "cat": "日常生活",
+      "ex": "See you tomorrow.",
+      "tr": "明天见。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "morning",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "zh": "早晨；上午",
+      "cat": "日常生活",
+      "ex": "Good morning!",
+      "tr": "早上好！",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "night",
+      "ipa": "/naɪt/",
+      "zh": "夜晚；晚上",
+      "cat": "日常生活",
+      "ex": "Good night, everyone.",
+      "tr": "大家晚安。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "red",
+      "ipa": "/rɛd/",
+      "zh": "红色的；红色",
+      "cat": "日常生活",
+      "ex": "The apple is red.",
+      "tr": "苹果是红色的。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "blue",
+      "ipa": "/bluː/",
+      "zh": "蓝色的；蓝色",
+      "cat": "日常生活",
+      "ex": "My bag is blue.",
+      "tr": "我的包是蓝色的。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "green",
+      "ipa": "/ɡriːn/",
+      "zh": "绿色的；绿色",
+      "cat": "日常生活",
+      "ex": "The grass is green.",
+      "tr": "草是绿色的。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "black",
+      "ipa": "/blæk/",
+      "zh": "黑色的；黑色",
+      "cat": "日常生活",
+      "ex": "I have a black phone.",
+      "tr": "我有一部黑色手机。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "white",
+      "ipa": "/waɪt/",
+      "zh": "白色的；白色",
+      "cat": "日常生活",
+      "ex": "The cat is white.",
+      "tr": "这只猫是白色的。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "big",
+      "ipa": "/bɪɡ/",
+      "zh": "大的",
+      "cat": "日常生活",
+      "ex": "They live in a big house.",
+      "tr": "他们住在一栋大房子里。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "small",
+      "ipa": "/smɔːl/",
+      "zh": "小的",
+      "cat": "日常生活",
+      "ex": "I have a small room.",
+      "tr": "我有一个小房间。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "good",
+      "ipa": "/ɡʊd/",
+      "zh": "好的；不错的",
+      "cat": "日常生活",
+      "ex": "This is a good idea.",
+      "tr": "这是个好主意。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "bad",
+      "ipa": "/bæd/",
+      "zh": "坏的；不好的",
+      "cat": "日常生活",
+      "ex": "The weather is bad today.",
+      "tr": "今天天气不好。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "happy",
+      "ipa": "/ˈhæpi/",
+      "zh": "开心的；快乐的",
+      "cat": "日常生活",
+      "ex": "I am happy to see you.",
+      "tr": "见到你我很高兴。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "tired",
+      "ipa": "/ˈtaɪɚd/",
+      "zh": "累的；疲倦的",
+      "cat": "日常生活",
+      "ex": "I am tired after work.",
+      "tr": "下班后我很累。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "zh": "谢谢你",
+      "cat": "日常生活",
+      "ex": "Thank you for coming.",
+      "tr": "谢谢你来。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "excuse me",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "zh": "不好意思；劳驾",
+      "cat": "日常生活",
+      "ex": "Excuse me, where is the station?",
+      "tr": "不好意思，请问车站在哪里？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "good morning",
+      "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+      "zh": "早上好",
+      "cat": "日常生活",
+      "ex": "Good morning, everyone.",
+      "tr": "大家早上好。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "good night",
+      "ipa": "/ɡʊd ˈnaɪt/",
+      "zh": "晚安",
+      "cat": "日常生活",
+      "ex": "Good night. See you tomorrow.",
+      "tr": "晚安，明天见。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "see you",
+      "ipa": "/ˈsiː juː/",
+      "zh": "再见；回头见",
+      "cat": "日常生活",
+      "ex": "See you later!",
+      "tr": "回头见！",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "I don't know",
+      "ipa": "/aɪ doʊnt noʊ/",
+      "zh": "我不知道",
+      "cat": "日常生活",
+      "ex": "I don't know the answer.",
+      "tr": "我不知道答案。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "how much",
+      "ipa": "/haʊ mʌtʃ/",
+      "zh": "多少钱；多少",
+      "cat": "购物",
+      "ex": "How much is this?",
+      "tr": "这个多少钱？",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "here you are",
+      "ipa": "/hɪr juː ɑːr/",
+      "zh": "给你；您拿好",
+      "cat": "日常生活",
+      "ex": "Here you are. Your coffee.",
+      "tr": "给你，你的咖啡。",
+      "level": "Pre-A1"
+    },
+    {
+      "w": "nice to meet you",
+      "ipa": "/naɪs tə ˈmiːt juː/",
+      "zh": "很高兴认识你",
+      "cat": "日常生活",
+      "ex": "Nice to meet you, Anna.",
+      "tr": "很高兴认识你，安娜。",
+      "level": "Pre-A1"
+    }
+  ]
+}
