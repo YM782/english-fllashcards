@@ -1,14 +1,16 @@
 {
   "meta": {
     "title": "Curated CEFR English Vocabulary",
-    "description": "Original curated American English vocabulary for Pre-A1 through B1 learners, with IPA, Chinese meanings, examples and translations. B1 vocabulary is expanded in topic-based batches.",
+    "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 225,
+    "count": 370,
     "levels": {
       "A1": 30,
       "A2": 40,
-      "B1": 155
-    }
+      "B1": 300
+    },
+    "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
+    "leveling_note": "This is a practical B1 learning track aligned with Cambridge B1 Preliminary topics, not an exhaustive official CEFR inventory. Cambridge describes its list as a preparation guide; the CEFR level of an individual word can depend on its meaning and context. Domain-specific items are included as practical extensions."
   },
   "words": [
     {
@@ -2034,6 +2036,1311 @@
       "cat": "职场",
       "ex": "Can you recommend a good English course?",
       "tr": "你能推荐一门好的英语课程吗？",
+      "level": "B1"
+    },
+    {
+      "w": "ability",
+      "ipa": "/əˈbɪləti/",
+      "zh": "能力；本领",
+      "cat": "教育",
+      "ex": "Good communication is an important ability.",
+      "tr": "良好的沟通是一项重要能力。",
+      "level": "B1"
+    },
+    {
+      "w": "able",
+      "ipa": "/ˈeɪbəl/",
+      "zh": "能够；有能力的",
+      "cat": "教育",
+      "ex": "She is able to explain the problem clearly.",
+      "tr": "她能够清楚地解释这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "absent",
+      "ipa": "/ˈæbsənt/",
+      "zh": "缺席的；不在场的",
+      "cat": "职场",
+      "ex": "He was absent from work yesterday.",
+      "tr": "他昨天没有上班。",
+      "level": "B1"
+    },
+    {
+      "w": "accent",
+      "ipa": "/ˈækˌsent/",
+      "zh": "口音；重音",
+      "cat": "教育",
+      "ex": "She speaks English with an American accent.",
+      "tr": "她说英语带有美式口音。",
+      "level": "B1"
+    },
+    {
+      "w": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "zh": "事故；意外",
+      "cat": "日常生活",
+      "ex": "The accident happened near the station.",
+      "tr": "事故发生在车站附近。",
+      "level": "B1"
+    },
+    {
+      "w": "accompany",
+      "ipa": "/əˈkʌmpəni/",
+      "zh": "陪同；伴随",
+      "cat": "日常生活",
+      "ex": "Can you accompany me to the doctor?",
+      "tr": "你能陪我去看医生吗？",
+      "level": "B1"
+    },
+    {
+      "w": "across",
+      "ipa": "/əˈkrɔːs/",
+      "zh": "穿过；在对面",
+      "cat": "城市",
+      "ex": "The library is across the street.",
+      "tr": "图书馆在街道对面。",
+      "level": "B1"
+    },
+    {
+      "w": "action",
+      "ipa": "/ˈækʃən/",
+      "zh": "行动；措施",
+      "cat": "思维表达",
+      "ex": "We need to take action before the problem gets worse.",
+      "tr": "问题恶化之前，我们需要采取行动。",
+      "level": "B1"
+    },
+    {
+      "w": "active",
+      "ipa": "/ˈæktɪv/",
+      "zh": "积极的；活跃的",
+      "cat": "健康",
+      "ex": "She stays active by walking every day.",
+      "tr": "她每天散步来保持活跃。",
+      "level": "B1"
+    },
+    {
+      "w": "activity",
+      "ipa": "/ækˈtɪvəti/",
+      "zh": "活动；行动",
+      "cat": "教育",
+      "ex": "The school organized an outdoor activity.",
+      "tr": "学校组织了一项户外活动。",
+      "level": "B1"
+    },
+    {
+      "w": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "zh": "实际上；事实上",
+      "cat": "思维表达",
+      "ex": "I thought it was today, but it is actually tomorrow.",
+      "tr": "我以为是今天，但实际上是明天。",
+      "level": "B1"
+    },
+    {
+      "w": "add",
+      "ipa": "/æd/",
+      "zh": "添加；补充",
+      "cat": "日常生活",
+      "ex": "Please add your name to the list.",
+      "tr": "请把你的名字加到名单上。",
+      "level": "B1"
+    },
+    {
+      "w": "addition",
+      "ipa": "/əˈdɪʃən/",
+      "zh": "增加；补充；加法",
+      "cat": "思维表达",
+      "ex": "In addition, we need to check the cost.",
+      "tr": "此外，我们还需要检查费用。",
+      "level": "B1"
+    },
+    {
+      "w": "address",
+      "ipa": "/əˈdres/",
+      "zh": "处理；应对（问题）",
+      "cat": "职场",
+      "ex": "The manager will address the issue tomorrow.",
+      "tr": "经理明天将处理这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "admire",
+      "ipa": "/ədˈmaɪr/",
+      "zh": "钦佩；欣赏",
+      "cat": "思维表达",
+      "ex": "I admire people who keep learning.",
+      "tr": "我钦佩那些不断学习的人。",
+      "level": "B1"
+    },
+    {
+      "w": "admission",
+      "ipa": "/ədˈmɪʃən/",
+      "zh": "入场；入学；承认",
+      "cat": "教育",
+      "ex": "Admission to the museum is free on Sundays.",
+      "tr": "博物馆周日免费入场。",
+      "level": "B1"
+    },
+    {
+      "w": "admit",
+      "ipa": "/ədˈmɪt/",
+      "zh": "承认；允许进入",
+      "cat": "思维表达",
+      "ex": "He admitted that he had made a mistake.",
+      "tr": "他承认自己犯了一个错误。",
+      "level": "B1"
+    },
+    {
+      "w": "adult",
+      "ipa": "/əˈdʌlt/",
+      "zh": "成年人；成年的",
+      "cat": "社会",
+      "ex": "The course is designed for adult learners.",
+      "tr": "这门课程是为成年学习者设计的。",
+      "level": "B1"
+    },
+    {
+      "w": "advance",
+      "ipa": "/ədˈvæns/",
+      "zh": "提前；推进；进展",
+      "cat": "职场",
+      "ex": "Please book your ticket in advance.",
+      "tr": "请提前订票。",
+      "level": "B1"
+    },
+    {
+      "w": "advanced",
+      "ipa": "/ədˈvænst/",
+      "zh": "高级的；先进的",
+      "cat": "教育",
+      "ex": "This class is for advanced English learners.",
+      "tr": "这门课面向高级英语学习者。",
+      "level": "B1"
+    },
+    {
+      "w": "advantage",
+      "ipa": "/ədˈvæntɪdʒ/",
+      "zh": "优势；有利条件",
+      "cat": "思维表达",
+      "ex": "Speaking two languages can be a big advantage.",
+      "tr": "会说两种语言可能是一项很大的优势。",
+      "level": "B1"
+    },
+    {
+      "w": "adventure",
+      "ipa": "/ədˈventʃɚ/",
+      "zh": "冒险；奇遇",
+      "cat": "旅行",
+      "ex": "Traveling alone can be an exciting adventure.",
+      "tr": "独自旅行可能是一场令人兴奋的冒险。",
+      "level": "B1"
+    },
+    {
+      "w": "advertise",
+      "ipa": "/ˈædvɚˌtaɪz/",
+      "zh": "做广告；宣传",
+      "cat": "经济",
+      "ex": "The company plans to advertise its service online.",
+      "tr": "公司计划在网上宣传它的服务。",
+      "level": "B1"
+    },
+    {
+      "w": "advertisement",
+      "ipa": "/ˌædvɚˈtaɪzmənt/",
+      "zh": "广告",
+      "cat": "媒体",
+      "ex": "I saw an advertisement for a language course.",
+      "tr": "我看到了一则语言课程广告。",
+      "level": "B1"
+    },
+    {
+      "w": "advise",
+      "ipa": "/ədˈvaɪz/",
+      "zh": "建议；劝告",
+      "cat": "思维表达",
+      "ex": "The doctor advised him to get more rest.",
+      "tr": "医生建议他多休息。",
+      "level": "B1"
+    },
+    {
+      "w": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "zh": "害怕的；担心的",
+      "cat": "情绪与情感",
+      "ex": "She is not afraid to ask questions.",
+      "tr": "她不害怕提问。",
+      "level": "B1"
+    },
+    {
+      "w": "afterwards",
+      "ipa": "/ˈæftɚwɚdz/",
+      "zh": "后来；之后",
+      "cat": "日常生活",
+      "ex": "We had dinner and went for a walk afterwards.",
+      "tr": "我们吃了晚饭，之后去散步。",
+      "level": "B1"
+    },
+    {
+      "w": "agency",
+      "ipa": "/ˈeɪdʒənsi/",
+      "zh": "机构；代理处",
+      "cat": "职场",
+      "ex": "She works for a travel agency.",
+      "tr": "她在一家旅行社工作。",
+      "level": "B1"
+    },
+    {
+      "w": "aim",
+      "ipa": "/eɪm/",
+      "zh": "目标；旨在",
+      "cat": "教育",
+      "ex": "My aim is to speak English confidently.",
+      "tr": "我的目标是自信地说英语。",
+      "level": "B1"
+    },
+    {
+      "w": "airline",
+      "ipa": "/ˈerˌlaɪn/",
+      "zh": "航空公司",
+      "cat": "旅行",
+      "ex": "The airline changed our departure time.",
+      "tr": "航空公司更改了我们的出发时间。",
+      "level": "B1"
+    },
+    {
+      "w": "airport",
+      "ipa": "/ˈerˌpɔːrt/",
+      "zh": "机场",
+      "cat": "旅行",
+      "ex": "We arrived at the airport two hours early.",
+      "tr": "我们提前两小时到达机场。",
+      "level": "B1"
+    },
+    {
+      "w": "alarm",
+      "ipa": "/əˈlɑːrm/",
+      "zh": "警报；闹钟",
+      "cat": "日常生活",
+      "ex": "I set an alarm for six thirty.",
+      "tr": "我把闹钟设在六点半。",
+      "level": "B1"
+    },
+    {
+      "w": "album",
+      "ipa": "/ˈælbəm/",
+      "zh": "相册；专辑",
+      "cat": "艺术",
+      "ex": "This is my favorite album by the band.",
+      "tr": "这是我最喜欢的那支乐队的专辑。",
+      "level": "B1"
+    },
+    {
+      "w": "alike",
+      "ipa": "/əˈlaɪk/",
+      "zh": "相似的；相像地",
+      "cat": "思维表达",
+      "ex": "The two computers look alike.",
+      "tr": "这两台电脑看起来很相似。",
+      "level": "B1"
+    },
+    {
+      "w": "alive",
+      "ipa": "/əˈlaɪv/",
+      "zh": "活着的；有活力的",
+      "cat": "日常生活",
+      "ex": "The plant is still alive after the winter.",
+      "tr": "这株植物经过冬天仍然活着。",
+      "level": "B1"
+    },
+    {
+      "w": "alone",
+      "ipa": "/əˈloʊn/",
+      "zh": "独自；单独的",
+      "cat": "日常生活",
+      "ex": "I prefer to study alone when I need to focus.",
+      "tr": "需要集中注意力时，我更喜欢独自学习。",
+      "level": "B1"
+    },
+    {
+      "w": "aloud",
+      "ipa": "/əˈlaʊd/",
+      "zh": "大声地；出声地",
+      "cat": "教育",
+      "ex": "Read the sentence aloud three times.",
+      "tr": "把这个句子大声读三遍。",
+      "level": "B1"
+    },
+    {
+      "w": "alphabet",
+      "ipa": "/ˈælfəˌbet/",
+      "zh": "字母表",
+      "cat": "教育",
+      "ex": "Children learn the alphabet at school.",
+      "tr": "孩子们在学校学习字母表。",
+      "level": "B1"
+    },
+    {
+      "w": "altogether",
+      "ipa": "/ˌɔːltəˈɡeðɚ/",
+      "zh": "总共；完全",
+      "cat": "经济",
+      "ex": "The repairs cost two hundred dollars altogether.",
+      "tr": "维修总共花了两百美元。",
+      "level": "B1"
+    },
+    {
+      "w": "amazed",
+      "ipa": "/əˈmeɪzd/",
+      "zh": "惊讶的；惊奇的",
+      "cat": "情绪与情感",
+      "ex": "I was amazed by how quickly she learned.",
+      "tr": "她学得如此快，让我很惊讶。",
+      "level": "B1"
+    },
+    {
+      "w": "ambition",
+      "ipa": "/æmˈbɪʃən/",
+      "zh": "抱负；志向",
+      "cat": "教育",
+      "ex": "His ambition is to become a software engineer.",
+      "tr": "他的志向是成为一名软件工程师。",
+      "level": "B1"
+    },
+    {
+      "w": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "zh": "数量；金额",
+      "cat": "经济",
+      "ex": "We spent a small amount of money on books.",
+      "tr": "我们买书花了一小笔钱。",
+      "level": "B1"
+    },
+    {
+      "w": "amusing",
+      "ipa": "/əˈmjuːzɪŋ/",
+      "zh": "有趣的；好笑的",
+      "cat": "艺术",
+      "ex": "He told us an amusing story.",
+      "tr": "他给我们讲了一个有趣的故事。",
+      "level": "B1"
+    },
+    {
+      "w": "ancient",
+      "ipa": "/ˈeɪnʃənt/",
+      "zh": "古代的；古老的",
+      "cat": "历史",
+      "ex": "We visited an ancient temple in Kyoto.",
+      "tr": "我们参观了京都的一座古老寺庙。",
+      "level": "B1"
+    },
+    {
+      "w": "ankle",
+      "ipa": "/ˈæŋkəl/",
+      "zh": "脚踝",
+      "cat": "健康",
+      "ex": "He hurt his ankle while playing soccer.",
+      "tr": "他踢足球时伤到了脚踝。",
+      "level": "B1"
+    },
+    {
+      "w": "anniversary",
+      "ipa": "/ˌænəˈvɝːsəri/",
+      "zh": "周年纪念日",
+      "cat": "日常生活",
+      "ex": "Today is the tenth anniversary of the company.",
+      "tr": "今天是这家公司成立十周年纪念日。",
+      "level": "B1"
+    },
+    {
+      "w": "announcement",
+      "ipa": "/əˈnaʊnsmənt/",
+      "zh": "公告；通知",
+      "cat": "媒体",
+      "ex": "The school made an announcement about the new schedule.",
+      "tr": "学校发布了关于新日程的通知。",
+      "level": "B1"
+    },
+    {
+      "w": "annoy",
+      "ipa": "/əˈnɔɪ/",
+      "zh": "使烦恼；使生气",
+      "cat": "情绪与情感",
+      "ex": "Loud music can annoy the neighbors.",
+      "tr": "吵闹的音乐会惹恼邻居。",
+      "level": "B1"
+    },
+    {
+      "w": "annoyed",
+      "ipa": "/əˈnɔɪd/",
+      "zh": "恼火的；生气的",
+      "cat": "情绪与情感",
+      "ex": "She was annoyed because the train was late.",
+      "tr": "她因为火车晚点而感到恼火。",
+      "level": "B1"
+    },
+    {
+      "w": "annual",
+      "ipa": "/ˈænjuəl/",
+      "zh": "每年的；年度的",
+      "cat": "职场",
+      "ex": "The company publishes an annual report.",
+      "tr": "公司每年发布一份年度报告。",
+      "level": "B1"
+    },
+    {
+      "w": "anxious",
+      "ipa": "/ˈæŋkʃəs/",
+      "zh": "焦虑的；担心的",
+      "cat": "情绪与情感",
+      "ex": "He felt anxious before the interview.",
+      "tr": "面试前他感到焦虑。",
+      "level": "B1"
+    },
+    {
+      "w": "anyway",
+      "ipa": "/ˈeniˌweɪ/",
+      "zh": "无论如何；反正",
+      "cat": "思维表达",
+      "ex": "It was raining, but we went anyway.",
+      "tr": "当时正在下雨，但我们还是去了。",
+      "level": "B1"
+    },
+    {
+      "w": "anywhere",
+      "ipa": "/ˈeniˌwer/",
+      "zh": "任何地方",
+      "cat": "日常生活",
+      "ex": "You can study anywhere with this app.",
+      "tr": "使用这个应用，你可以在任何地方学习。",
+      "level": "B1"
+    },
+    {
+      "w": "apart",
+      "ipa": "/əˈpɑːrt/",
+      "zh": "分开；相隔",
+      "cat": "思维表达",
+      "ex": "The two towns are only five miles apart.",
+      "tr": "这两个城镇相距只有五英里。",
+      "level": "B1"
+    },
+    {
+      "w": "apology",
+      "ipa": "/əˈpɑːlədʒi/",
+      "zh": "道歉",
+      "cat": "思维表达",
+      "ex": "He sent an apology for being late.",
+      "tr": "他为迟到发了一封道歉信。",
+      "level": "B1"
+    },
+    {
+      "w": "appear",
+      "ipa": "/əˈpɪr/",
+      "zh": "出现；似乎",
+      "cat": "思维表达",
+      "ex": "A new message appeared on the screen.",
+      "tr": "屏幕上出现了一条新消息。",
+      "level": "B1"
+    },
+    {
+      "w": "appearance",
+      "ipa": "/əˈpɪrəns/",
+      "zh": "外表；出现",
+      "cat": "日常生活",
+      "ex": "First impressions are not always based on appearance.",
+      "tr": "第一印象并不总是取决于外表。",
+      "level": "B1"
+    },
+    {
+      "w": "approve",
+      "ipa": "/əˈpruːv/",
+      "zh": "批准；赞成",
+      "cat": "职场",
+      "ex": "The manager approved my vacation request.",
+      "tr": "经理批准了我的休假申请。",
+      "level": "B1"
+    },
+    {
+      "w": "approximately",
+      "ipa": "/əˈprɑːksəmətli/",
+      "zh": "大约；近似地",
+      "cat": "思维表达",
+      "ex": "The journey takes approximately forty minutes.",
+      "tr": "这段行程大约需要四十分钟。",
+      "level": "B1"
+    },
+    {
+      "w": "area",
+      "ipa": "/ˈeriə/",
+      "zh": "地区；领域",
+      "cat": "城市",
+      "ex": "This area is popular with international students.",
+      "tr": "这个地区很受国际学生欢迎。",
+      "level": "B1"
+    },
+    {
+      "w": "argue",
+      "ipa": "/ˈɑːrɡjuː/",
+      "zh": "争论；争辩",
+      "cat": "思维表达",
+      "ex": "They often argue about small things.",
+      "tr": "他们经常为小事争论。",
+      "level": "B1"
+    },
+    {
+      "w": "ashamed",
+      "ipa": "/əˈʃeɪmd/",
+      "zh": "羞愧的；惭愧的",
+      "cat": "情绪与情感",
+      "ex": "You should not feel ashamed of asking for help.",
+      "tr": "你不应该因为寻求帮助而感到羞愧。",
+      "level": "B1"
+    },
+    {
+      "w": "asleep",
+      "ipa": "/əˈsliːp/",
+      "zh": "睡着的",
+      "cat": "日常生活",
+      "ex": "The baby was already asleep.",
+      "tr": "宝宝已经睡着了。",
+      "level": "B1"
+    },
+    {
+      "w": "assist",
+      "ipa": "/əˈsɪst/",
+      "zh": "协助；帮助",
+      "cat": "职场",
+      "ex": "A staff member will assist you with the form.",
+      "tr": "工作人员会协助你填写表格。",
+      "level": "B1"
+    },
+    {
+      "w": "assistant",
+      "ipa": "/əˈsɪstənt/",
+      "zh": "助理；助手",
+      "cat": "职场",
+      "ex": "The manager asked her assistant to arrange the meeting.",
+      "tr": "经理让她的助理安排会议。",
+      "level": "B1"
+    },
+    {
+      "w": "astronaut",
+      "ipa": "/ˈæstrəˌnɔːt/",
+      "zh": "宇航员",
+      "cat": "科学",
+      "ex": "The astronaut spoke about life in space.",
+      "tr": "宇航员谈到了太空生活。",
+      "level": "B1"
+    },
+    {
+      "w": "athlete",
+      "ipa": "/ˈæθˌliːt/",
+      "zh": "运动员",
+      "cat": "运动",
+      "ex": "The athlete trains six days a week.",
+      "tr": "这名运动员每周训练六天。",
+      "level": "B1"
+    },
+    {
+      "w": "atmosphere",
+      "ipa": "/ˈætməsˌfɪr/",
+      "zh": "气氛；大气层",
+      "cat": "科学",
+      "ex": "The restaurant has a friendly atmosphere.",
+      "tr": "这家餐厅的气氛很友好。",
+      "level": "B1"
+    },
+    {
+      "w": "attach",
+      "ipa": "/əˈtætʃ/",
+      "zh": "附上；连接",
+      "cat": "职场",
+      "ex": "Please attach your resume to the email.",
+      "tr": "请在邮件中附上你的简历。",
+      "level": "B1"
+    },
+    {
+      "w": "attempt",
+      "ipa": "/əˈtempt/",
+      "zh": "尝试；试图",
+      "cat": "思维表达",
+      "ex": "She made another attempt to solve the problem.",
+      "tr": "她再次尝试解决这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "attention",
+      "ipa": "/əˈtenʃən/",
+      "zh": "注意力；关注",
+      "cat": "教育",
+      "ex": "Please pay attention to the instructions.",
+      "tr": "请注意这些说明。",
+      "level": "B1"
+    },
+    {
+      "w": "attract",
+      "ipa": "/əˈtrækt/",
+      "zh": "吸引",
+      "cat": "城市",
+      "ex": "The city attracts visitors from around the world.",
+      "tr": "这座城市吸引着来自世界各地的游客。",
+      "level": "B1"
+    },
+    {
+      "w": "attraction",
+      "ipa": "/əˈtrækʃən/",
+      "zh": "景点；吸引力",
+      "cat": "旅行",
+      "ex": "The museum is a popular tourist attraction.",
+      "tr": "这座博物馆是一个受欢迎的旅游景点。",
+      "level": "B1"
+    },
+    {
+      "w": "attractive",
+      "ipa": "/əˈtræktɪv/",
+      "zh": "有吸引力的；漂亮的",
+      "cat": "日常生活",
+      "ex": "The town is attractive because of its parks.",
+      "tr": "这座小镇因公园而很有吸引力。",
+      "level": "B1"
+    },
+    {
+      "w": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "zh": "观众；听众",
+      "cat": "艺术",
+      "ex": "The audience enjoyed the performance.",
+      "tr": "观众很喜欢这场演出。",
+      "level": "B1"
+    },
+    {
+      "w": "author",
+      "ipa": "/ˈɔːθɚ/",
+      "zh": "作者",
+      "cat": "教育",
+      "ex": "The author explains the topic in simple language.",
+      "tr": "作者用简单的语言解释这个主题。",
+      "level": "B1"
+    },
+    {
+      "w": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "zh": "平均；平均的",
+      "cat": "经济",
+      "ex": "The average price has increased this year.",
+      "tr": "今年平均价格上涨了。",
+      "level": "B1"
+    },
+    {
+      "w": "awake",
+      "ipa": "/əˈweɪk/",
+      "zh": "醒着的；唤醒",
+      "cat": "日常生活",
+      "ex": "I was still awake at midnight.",
+      "tr": "午夜时我仍然醒着。",
+      "level": "B1"
+    },
+    {
+      "w": "background",
+      "ipa": "/ˈbækˌɡraʊnd/",
+      "zh": "背景；经历",
+      "cat": "职场",
+      "ex": "She has a background in computer science.",
+      "tr": "她有计算机科学背景。",
+      "level": "B1"
+    },
+    {
+      "w": "backpacker",
+      "ipa": "/ˈbækˌpækɚ/",
+      "zh": "背包旅行者",
+      "cat": "旅行",
+      "ex": "The hostel is popular with young backpackers.",
+      "tr": "这家旅馆很受年轻背包客欢迎。",
+      "level": "B1"
+    },
+    {
+      "w": "baggage",
+      "ipa": "/ˈbæɡɪdʒ/",
+      "zh": "行李",
+      "cat": "旅行",
+      "ex": "Please collect your baggage after landing.",
+      "tr": "着陆后请领取行李。",
+      "level": "B1"
+    },
+    {
+      "w": "bake",
+      "ipa": "/beɪk/",
+      "zh": "烘烤",
+      "cat": "餐饮",
+      "ex": "I like to bake bread on weekends.",
+      "tr": "我喜欢在周末烤面包。",
+      "level": "B1"
+    },
+    {
+      "w": "baker",
+      "ipa": "/ˈbeɪkɚ/",
+      "zh": "面包师；烘焙师",
+      "cat": "餐饮",
+      "ex": "The baker makes fresh bread every morning.",
+      "tr": "面包师每天早上制作新鲜面包。",
+      "level": "B1"
+    },
+    {
+      "w": "balcony",
+      "ipa": "/ˈbælkəni/",
+      "zh": "阳台",
+      "cat": "城市",
+      "ex": "Our apartment has a small balcony.",
+      "tr": "我们的公寓有一个小阳台。",
+      "level": "B1"
+    },
+    {
+      "w": "bargain",
+      "ipa": "/ˈbɑːrɡən/",
+      "zh": "便宜货；划算的交易",
+      "cat": "经济",
+      "ex": "This jacket was a real bargain.",
+      "tr": "这件夹克真是买得划算。",
+      "level": "B1"
+    },
+    {
+      "w": "basic",
+      "ipa": "/ˈbeɪsɪk/",
+      "zh": "基本的；基础的",
+      "cat": "教育",
+      "ex": "You need basic computer skills for this job.",
+      "tr": "这份工作需要基本的计算机技能。",
+      "level": "B1"
+    },
+    {
+      "w": "battle",
+      "ipa": "/ˈbætəl/",
+      "zh": "战斗；斗争",
+      "cat": "历史",
+      "ex": "The museum tells the story of an important battle.",
+      "tr": "这座博物馆讲述了一场重要战役的故事。",
+      "level": "B1"
+    },
+    {
+      "w": "beat",
+      "ipa": "/biːt/",
+      "zh": "打败；敲打；节拍",
+      "cat": "运动",
+      "ex": "Our team beat the champions last weekend.",
+      "tr": "上周末我们队打败了冠军队。",
+      "level": "B1"
+    },
+    {
+      "w": "behave",
+      "ipa": "/bɪˈheɪv/",
+      "zh": "表现；举止",
+      "cat": "社会",
+      "ex": "Children learn how to behave in public.",
+      "tr": "孩子们学习如何在公共场合举止得体。",
+      "level": "B1"
+    },
+    {
+      "w": "belong",
+      "ipa": "/bɪˈlɔːŋ/",
+      "zh": "属于；应在",
+      "cat": "日常生活",
+      "ex": "These books belong to the school library.",
+      "tr": "这些书属于学校图书馆。",
+      "level": "B1"
+    },
+    {
+      "w": "beneath",
+      "ipa": "/bɪˈniːθ/",
+      "zh": "在……下面",
+      "cat": "城市",
+      "ex": "The parking area is beneath the building.",
+      "tr": "停车区在大楼下面。",
+      "level": "B1"
+    },
+    {
+      "w": "besides",
+      "ipa": "/bɪˈsaɪdz/",
+      "zh": "此外；除……之外",
+      "cat": "思维表达",
+      "ex": "Besides English, she is learning Japanese.",
+      "tr": "除了英语，她还在学习日语。",
+      "level": "B1"
+    },
+    {
+      "w": "bestseller",
+      "ipa": "/ˌbestˈselɚ/",
+      "zh": "畅销书；畅销作品",
+      "cat": "教育",
+      "ex": "Her first novel became a bestseller.",
+      "tr": "她的第一部小说成了畅销书。",
+      "level": "B1"
+    },
+    {
+      "w": "beyond",
+      "ipa": "/bɪˈjɑːnd/",
+      "zh": "超出；在……之外",
+      "cat": "思维表达",
+      "ex": "The cost is beyond our budget.",
+      "tr": "这笔费用超出了我们的预算。",
+      "level": "B1"
+    },
+    {
+      "w": "biography",
+      "ipa": "/baɪˈɑːɡrəfi/",
+      "zh": "传记",
+      "cat": "教育",
+      "ex": "I am reading a biography of a scientist.",
+      "tr": "我正在读一本科学家的传记。",
+      "level": "B1"
+    },
+    {
+      "w": "biology",
+      "ipa": "/baɪˈɑːlədʒi/",
+      "zh": "生物学",
+      "cat": "教育",
+      "ex": "Biology was my favorite subject at school.",
+      "tr": "生物学是我在学校最喜欢的科目。",
+      "level": "B1"
+    },
+    {
+      "w": "birth",
+      "ipa": "/bɝːθ/",
+      "zh": "出生；诞生",
+      "cat": "日常生活",
+      "ex": "The hospital records the time of birth.",
+      "tr": "医院会记录出生时间。",
+      "level": "B1"
+    },
+    {
+      "w": "bite",
+      "ipa": "/baɪt/",
+      "zh": "咬；一口",
+      "cat": "餐饮",
+      "ex": "Be careful; the dog may bite.",
+      "tr": "小心，这只狗可能会咬人。",
+      "level": "B1"
+    },
+    {
+      "w": "bitter",
+      "ipa": "/ˈbɪtɚ/",
+      "zh": "苦的；痛苦的",
+      "cat": "餐饮",
+      "ex": "The coffee tastes a little bitter.",
+      "tr": "这杯咖啡尝起来有点苦。",
+      "level": "B1"
+    },
+    {
+      "w": "blame",
+      "ipa": "/bleɪm/",
+      "zh": "责备；归咎于",
+      "cat": "思维表达",
+      "ex": "We should not blame one person for the whole problem.",
+      "tr": "我们不应该把整个问题都归咎于一个人。",
+      "level": "B1"
+    },
+    {
+      "w": "blank",
+      "ipa": "/blæŋk/",
+      "zh": "空白的；空格",
+      "cat": "教育",
+      "ex": "Write your answer in the blank space.",
+      "tr": "请把答案写在空白处。",
+      "level": "B1"
+    },
+    {
+      "w": "blanket",
+      "ipa": "/ˈblæŋkɪt/",
+      "zh": "毯子",
+      "cat": "日常生活",
+      "ex": "I took a warm blanket on the trip.",
+      "tr": "旅行时我带了一条暖和的毯子。",
+      "level": "B1"
+    },
+    {
+      "w": "bleed",
+      "ipa": "/bliːd/",
+      "zh": "流血",
+      "cat": "健康",
+      "ex": "If the cut continues to bleed, seek medical help.",
+      "tr": "如果伤口持续流血，请寻求医疗帮助。",
+      "level": "B1"
+    },
+    {
+      "w": "blind",
+      "ipa": "/blaɪnd/",
+      "zh": "失明的；盲目的",
+      "cat": "社会",
+      "ex": "The building has signs for blind visitors.",
+      "tr": "这栋建筑为视障访客设置了标识。",
+      "level": "B1"
+    },
+    {
+      "w": "block",
+      "ipa": "/blɑːk/",
+      "zh": "街区；阻挡；区块",
+      "cat": "城市",
+      "ex": "The pharmacy is one block from the station.",
+      "tr": "药店离车站只有一个街区。",
+      "level": "B1"
+    },
+    {
+      "w": "blog",
+      "ipa": "/blɑːɡ/",
+      "zh": "博客；写博客",
+      "cat": "媒体",
+      "ex": "He writes a blog about learning English.",
+      "tr": "他写博客分享英语学习经验。",
+      "level": "B1"
+    },
+    {
+      "w": "blogger",
+      "ipa": "/ˈblɑːɡɚ/",
+      "zh": "博主",
+      "cat": "媒体",
+      "ex": "The blogger reviews useful learning websites.",
+      "tr": "这位博主评测实用的学习网站。",
+      "level": "B1"
+    },
+    {
+      "w": "blood",
+      "ipa": "/blʌd/",
+      "zh": "血液",
+      "cat": "健康",
+      "ex": "The test measures sugar in your blood.",
+      "tr": "这项检查测量你血液中的糖含量。",
+      "level": "B1"
+    },
+    {
+      "w": "boil",
+      "ipa": "/bɔɪl/",
+      "zh": "煮沸；沸腾",
+      "cat": "餐饮",
+      "ex": "Boil the water before making tea.",
+      "tr": "泡茶前先把水烧开。",
+      "level": "B1"
+    },
+    {
+      "w": "border",
+      "ipa": "/ˈbɔːrdɚ/",
+      "zh": "边界；边境",
+      "cat": "旅行",
+      "ex": "They crossed the border by train.",
+      "tr": "他们乘火车过了边境。",
+      "level": "B1"
+    },
+    {
+      "w": "bored",
+      "ipa": "/bɔːrd/",
+      "zh": "感到无聊的",
+      "cat": "情绪与情感",
+      "ex": "I get bored when I do the same thing every day.",
+      "tr": "每天做同样的事情让我感到无聊。",
+      "level": "B1"
+    },
+    {
+      "w": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "zh": "令人无聊的",
+      "cat": "情绪与情感",
+      "ex": "The lecture was long but not boring.",
+      "tr": "讲座很长，但并不无聊。",
+      "level": "B1"
+    },
+    {
+      "w": "borrow",
+      "ipa": "/ˈbɑːroʊ/",
+      "zh": "借入；借用",
+      "cat": "日常生活",
+      "ex": "Can I borrow your charger for a moment?",
+      "tr": "我能借用一下你的充电器吗？",
+      "level": "B1"
+    },
+    {
+      "w": "boss",
+      "ipa": "/bɔːs/",
+      "zh": "老板；上司",
+      "cat": "职场",
+      "ex": "My boss asked me to prepare a short report.",
+      "tr": "我的老板让我准备一份简短报告。",
+      "level": "B1"
+    },
+    {
+      "w": "bother",
+      "ipa": "/ˈbɑːðɚ/",
+      "zh": "打扰；使烦恼",
+      "cat": "日常生活",
+      "ex": "Sorry to bother you, but could you help me?",
+      "tr": "不好意思打扰你，你能帮我一下吗？",
+      "level": "B1"
+    },
+    {
+      "w": "bottom",
+      "ipa": "/ˈbɑːtəm/",
+      "zh": "底部；底端",
+      "cat": "日常生活",
+      "ex": "Your name is at the bottom of the page.",
+      "tr": "你的名字在页面底部。",
+      "level": "B1"
+    },
+    {
+      "w": "brake",
+      "ipa": "/breɪk/",
+      "zh": "刹车；制动器",
+      "cat": "旅行",
+      "ex": "The driver pressed the brake suddenly.",
+      "tr": "司机突然踩下了刹车。",
+      "level": "B1"
+    },
+    {
+      "w": "branch",
+      "ipa": "/bræntʃ/",
+      "zh": "分支；分店；树枝",
+      "cat": "经济",
+      "ex": "The bank has a branch near my office.",
+      "tr": "这家银行在我办公室附近有一家分行。",
+      "level": "B1"
+    },
+    {
+      "w": "brand new",
+      "ipa": "/ˌbrænd ˈnuː/",
+      "zh": "崭新的；全新的",
+      "cat": "日常生活",
+      "ex": "She bought a brand-new laptop.",
+      "tr": "她买了一台全新的笔记本电脑。",
+      "level": "B1"
+    },
+    {
+      "w": "brave",
+      "ipa": "/breɪv/",
+      "zh": "勇敢的",
+      "cat": "情绪与情感",
+      "ex": "It was brave of him to speak in front of everyone.",
+      "tr": "他敢在所有人面前发言，真是很勇敢。",
+      "level": "B1"
+    },
+    {
+      "w": "breath",
+      "ipa": "/breθ/",
+      "zh": "呼吸；一口气",
+      "cat": "健康",
+      "ex": "Take a deep breath and relax.",
+      "tr": "深吸一口气，放松下来。",
+      "level": "B1"
+    },
+    {
+      "w": "breathe",
+      "ipa": "/briːð/",
+      "zh": "呼吸",
+      "cat": "健康",
+      "ex": "It was difficult to breathe in the smoke.",
+      "tr": "在烟雾中呼吸很困难。",
+      "level": "B1"
+    },
+    {
+      "w": "breeze",
+      "ipa": "/briːz/",
+      "zh": "微风",
+      "cat": "自然",
+      "ex": "A cool breeze came through the open window.",
+      "tr": "一阵凉爽的微风从敞开的窗户吹进来。",
+      "level": "B1"
+    },
+    {
+      "w": "brief",
+      "ipa": "/briːf/",
+      "zh": "简短的；短暂的",
+      "cat": "职场",
+      "ex": "Let's have a brief meeting before lunch.",
+      "tr": "午饭前我们开个简短的会议吧。",
+      "level": "B1"
+    },
+    {
+      "w": "bright",
+      "ipa": "/braɪt/",
+      "zh": "明亮的；聪明的",
+      "cat": "日常生活",
+      "ex": "The room is bright in the morning.",
+      "tr": "这个房间早上很明亮。",
+      "level": "B1"
+    },
+    {
+      "w": "brilliant",
+      "ipa": "/ˈbrɪljənt/",
+      "zh": "出色的；聪明的",
+      "cat": "思维表达",
+      "ex": "That is a brilliant idea.",
+      "tr": "那真是个绝妙的主意。",
+      "level": "B1"
+    },
+    {
+      "w": "broad",
+      "ipa": "/brɔːd/",
+      "zh": "广泛的；宽阔的",
+      "cat": "思维表达",
+      "ex": "The course gives a broad introduction to technology.",
+      "tr": "这门课程对技术进行了广泛的介绍。",
+      "level": "B1"
+    },
+    {
+      "w": "brochure",
+      "ipa": "/broʊˈʃʊr/",
+      "zh": "宣传册；手册",
+      "cat": "旅行",
+      "ex": "The hotel brochure includes a map of the area.",
+      "tr": "酒店宣传册里有一张当地地图。",
+      "level": "B1"
+    },
+    {
+      "w": "broken",
+      "ipa": "/ˈbroʊkən/",
+      "zh": "坏了的；破损的",
+      "cat": "日常生活",
+      "ex": "My phone screen is broken.",
+      "tr": "我的手机屏幕坏了。",
+      "level": "B1"
+    },
+    {
+      "w": "brush",
+      "ipa": "/brʌʃ/",
+      "zh": "刷；刷子",
+      "cat": "日常生活",
+      "ex": "Remember to brush your teeth before bed.",
+      "tr": "记得睡前刷牙。",
+      "level": "B1"
+    },
+    {
+      "w": "bucket",
+      "ipa": "/ˈbʌkɪt/",
+      "zh": "桶",
+      "cat": "日常生活",
+      "ex": "He filled a bucket with water.",
+      "tr": "他把一个桶装满了水。",
+      "level": "B1"
+    },
+    {
+      "w": "bug",
+      "ipa": "/bʌɡ/",
+      "zh": "小虫；程序错误",
+      "cat": "科技",
+      "ex": "The latest update fixed a bug in the app.",
+      "tr": "最新更新修复了应用中的一个程序错误。",
+      "level": "B1"
+    },
+    {
+      "w": "as long as",
+      "ipa": "/æz ˈlɔːŋ æz/",
+      "zh": "只要；在……期间",
+      "cat": "思维表达",
+      "ex": "You can use the room as long as you keep it clean.",
+      "tr": "只要保持房间整洁，你就可以使用它。",
+      "level": "B1"
+    },
+    {
+      "w": "apart from",
+      "ipa": "/əˈpɑːrt frəm/",
+      "zh": "除了……之外",
+      "cat": "思维表达",
+      "ex": "Apart from English, he speaks Japanese.",
+      "tr": "除了英语，他还会说日语。",
+      "level": "B1"
+    },
+    {
+      "w": "in fact",
+      "ipa": "/ɪn ˈfækt/",
+      "zh": "事实上；实际上",
+      "cat": "思维表达",
+      "ex": "I thought it was expensive, but in fact it was cheap.",
+      "tr": "我原以为它很贵，但实际上很便宜。",
+      "level": "B1"
+    },
+    {
+      "w": "take part",
+      "ipa": "/teɪk ˈpɑːrt/",
+      "zh": "参加；参与",
+      "cat": "教育",
+      "ex": "More than fifty students took part in the event.",
+      "tr": "五十多名学生参加了这项活动。",
+      "level": "B1"
+    },
+    {
+      "w": "find out",
+      "ipa": "/faɪnd ˈaʊt/",
+      "zh": "查明；弄清楚",
+      "cat": "思维表达",
+      "ex": "We need to find out why the computer stopped working.",
+      "tr": "我们需要查明电脑为什么停止工作。",
+      "level": "B1"
+    },
+    {
+      "w": "get along with",
+      "ipa": "/ɡet əˈlɔːŋ wɪð/",
+      "zh": "与……相处融洽",
+      "cat": "社会",
+      "ex": "I get along well with my coworkers.",
+      "tr": "我和同事相处得很好。",
+      "level": "B1"
+    },
+    {
+      "w": "give up",
+      "ipa": "/ɡɪv ˈʌp/",
+      "zh": "放弃",
+      "cat": "思维表达",
+      "ex": "Don't give up when learning something difficult.",
+      "tr": "学习困难的内容时不要放弃。",
+      "level": "B1"
+    },
+    {
+      "w": "look after",
+      "ipa": "/lʊk ˈæftɚ/",
+      "zh": "照顾；照看",
+      "cat": "日常生活",
+      "ex": "She looks after her younger brother after school.",
+      "tr": "放学后她照顾弟弟。",
+      "level": "B1"
+    },
+    {
+      "w": "look forward to",
+      "ipa": "/lʊk ˈfɔːrwɚd tuː/",
+      "zh": "期待",
+      "cat": "思维表达",
+      "ex": "I look forward to meeting your team.",
+      "tr": "我期待与你的团队见面。",
+      "level": "B1"
+    },
+    {
+      "w": "run out of",
+      "ipa": "/rʌn ˈaʊt əv/",
+      "zh": "用完；耗尽",
+      "cat": "日常生活",
+      "ex": "We have run out of coffee.",
+      "tr": "我们的咖啡用完了。",
+      "level": "B1"
+    },
+    {
+      "w": "take place",
+      "ipa": "/teɪk ˈpleɪs/",
+      "zh": "举行；发生",
+      "cat": "社会",
+      "ex": "The meeting will take place on Friday.",
+      "tr": "会议将在周五举行。",
+      "level": "B1"
+    },
+    {
+      "w": "turn up",
+      "ipa": "/tɝːn ˈʌp/",
+      "zh": "出现；到场；调高",
+      "cat": "日常生活",
+      "ex": "He didn't turn up for the appointment.",
+      "tr": "他没有来赴约。",
+      "level": "B1"
+    },
+    {
+      "w": "put off",
+      "ipa": "/pʊt ˈɔːf/",
+      "zh": "推迟；延期",
+      "cat": "职场",
+      "ex": "We had to put off the meeting until Monday.",
+      "tr": "我们不得不把会议推迟到周一。",
       "level": "B1"
     }
   ]
