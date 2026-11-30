@@ -310,7 +310,7 @@ function renderHome(){
 function notify(message){
  const el=$("toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400);
 }
-function cambridgeUrl(word){const value=String(word||"").trim().toLowerCase();return /^[a-z]+(?:[ -][a-z]+)*$/.test(value)?"https://dictionary.cambridge.org/dictionary/english/"+encodeURIComponent(value.replace(/\\s+/g,"-")):"https://dictionary.cambridge.org/search/english/direct/?q="+encodeURIComponent(value);}
+function cambridgeUrl(word){const value=String(word||"").trim().toLowerCase();return /^[a-z]+(?:[ -][a-z]+)*$/.test(value)?"https://dictionary.cambridge.org/dictionary/english/"+encodeURIComponent(value.replace(/\s+/g,"-")):"https://dictionary.cambridge.org/search/english/direct/?q="+encodeURIComponent(value);}
 function playWord(w){
  if(audioPlayer){audioPlayer.pause();audioPlayer=null;}
  const id=w.audioId||String(w.w||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
