@@ -3,14 +3,14 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 370,
+    "count": 450,
     "levels": {
-      "A1": 30,
-      "A2": 40,
+      "A1": 70,
+      "A2": 80,
       "B1": 300
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
-    "leveling_note": "This is a practical B1 learning track aligned with Cambridge B1 Preliminary topics, not an exhaustive official CEFR inventory. Cambridge describes its list as a preparation guide; the CEFR level of an individual word can depend on its meaning and context. Domain-specific items are included as practical extensions."
+    "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
   },
   "words": [
     {
@@ -3342,6 +3342,726 @@
       "ex": "We had to put off the meeting until Monday.",
       "tr": "我们不得不把会议推迟到周一。",
       "level": "B1"
+    },
+    {
+      "w": "afternoon",
+      "ipa": "/ˌæftɚˈnun/",
+      "zh": "下午",
+      "cat": "日常生活",
+      "ex": "I have a lesson this afternoon.",
+      "tr": "我今天下午有一节课。",
+      "level": "A1"
+    },
+    {
+      "w": "weekend",
+      "ipa": "/ˈwikɛnd/",
+      "zh": "周末",
+      "cat": "日常生活",
+      "ex": "We visit our parents on the weekend.",
+      "tr": "我们周末去看望父母。",
+      "level": "A1"
+    },
+    {
+      "w": "minute",
+      "ipa": "/ˈmɪnɪt/",
+      "zh": "分钟",
+      "cat": "日常生活",
+      "ex": "Please wait one minute.",
+      "tr": "请等一分钟。",
+      "level": "A1"
+    },
+    {
+      "w": "hour",
+      "ipa": "/ˈaʊɚ/",
+      "zh": "小时",
+      "cat": "日常生活",
+      "ex": "The lesson lasts one hour.",
+      "tr": "这节课持续一个小时。",
+      "level": "A1"
+    },
+    {
+      "w": "year",
+      "ipa": "/jɪr/",
+      "zh": "年",
+      "cat": "日常生活",
+      "ex": "We moved here last year.",
+      "tr": "我们去年搬到了这里。",
+      "level": "A1"
+    },
+    {
+      "w": "birthday",
+      "ipa": "/ˈbɝθdeɪ/",
+      "zh": "生日",
+      "cat": "日常生活",
+      "ex": "Her birthday is in May.",
+      "tr": "她的生日在五月。",
+      "level": "A1"
+    },
+    {
+      "w": "parent",
+      "ipa": "/ˈpɛrənt/",
+      "zh": "父亲或母亲；家长",
+      "cat": "日常生活",
+      "ex": "Each child comes with a parent.",
+      "tr": "每个孩子都由一位家长陪同。",
+      "level": "A1"
+    },
+    {
+      "w": "husband",
+      "ipa": "/ˈhʌzbənd/",
+      "zh": "丈夫",
+      "cat": "日常生活",
+      "ex": "My husband works at a school.",
+      "tr": "我丈夫在一所学校工作。",
+      "level": "A1"
+    },
+    {
+      "w": "wife",
+      "ipa": "/waɪf/",
+      "zh": "妻子",
+      "cat": "日常生活",
+      "ex": "His wife is a teacher.",
+      "tr": "他的妻子是一名教师。",
+      "level": "A1"
+    },
+    {
+      "w": "son",
+      "ipa": "/sʌn/",
+      "zh": "儿子",
+      "cat": "日常生活",
+      "ex": "Their son likes to read.",
+      "tr": "他们的儿子喜欢阅读。",
+      "level": "A1"
+    },
+    {
+      "w": "daughter",
+      "ipa": "/ˈdɔtɚ/",
+      "zh": "女儿",
+      "cat": "日常生活",
+      "ex": "My daughter is six years old.",
+      "tr": "我女儿六岁了。",
+      "level": "A1"
+    },
+    {
+      "w": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "zh": "婴儿",
+      "cat": "日常生活",
+      "ex": "The baby is sleeping.",
+      "tr": "婴儿正在睡觉。",
+      "level": "A1"
+    },
+    {
+      "w": "student",
+      "ipa": "/ˈstudənt/",
+      "zh": "学生",
+      "cat": "教育",
+      "ex": "She is a student at this school.",
+      "tr": "她是这所学校的学生。",
+      "level": "A1"
+    },
+    {
+      "w": "teacher",
+      "ipa": "/ˈtitʃɚ/",
+      "zh": "教师",
+      "cat": "教育",
+      "ex": "Our teacher explains the new words.",
+      "tr": "我们的老师讲解新单词。",
+      "level": "A1"
+    },
+    {
+      "w": "school",
+      "ipa": "/skul/",
+      "zh": "学校",
+      "cat": "教育",
+      "ex": "The school is near my home.",
+      "tr": "学校在我家附近。",
+      "level": "A1"
+    },
+    {
+      "w": "classroom",
+      "ipa": "/ˈklæsrum/",
+      "zh": "教室",
+      "cat": "教育",
+      "ex": "There are twenty chairs in the classroom.",
+      "tr": "教室里有二十把椅子。",
+      "level": "A1"
+    },
+    {
+      "w": "lesson",
+      "ipa": "/ˈlɛsən/",
+      "zh": "课；一节课",
+      "cat": "教育",
+      "ex": "Our English lesson starts at nine.",
+      "tr": "我们的英语课九点开始。",
+      "level": "A1"
+    },
+    {
+      "w": "homework",
+      "ipa": "/ˈhoʊmwɝk/",
+      "zh": "家庭作业（不可数）",
+      "cat": "教育",
+      "ex": "I do my homework after dinner.",
+      "tr": "我晚饭后做作业。",
+      "level": "A1"
+    },
+    {
+      "w": "pencil",
+      "ipa": "/ˈpɛnsəl/",
+      "zh": "铅笔",
+      "cat": "教育",
+      "ex": "Please write your name with a pencil.",
+      "tr": "请用铅笔写下你的名字。",
+      "level": "A1"
+    },
+    {
+      "w": "paper",
+      "ipa": "/ˈpeɪpɚ/",
+      "zh": "纸（通常不可数）",
+      "cat": "教育",
+      "ex": "I need a piece of paper.",
+      "tr": "我需要一张纸。",
+      "level": "A1"
+    },
+    {
+      "w": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "zh": "窗户",
+      "cat": "日常生活",
+      "ex": "Please open the window.",
+      "tr": "请打开窗户。",
+      "level": "A1"
+    },
+    {
+      "w": "floor",
+      "ipa": "/flɔr/",
+      "zh": "地板；楼层",
+      "cat": "日常生活",
+      "ex": "Your bag is on the floor.",
+      "tr": "你的包在地板上。",
+      "level": "A1"
+    },
+    {
+      "w": "garden",
+      "ipa": "/ˈɡɑrdən/",
+      "zh": "花园",
+      "cat": "日常生活",
+      "ex": "We grow vegetables in the garden.",
+      "tr": "我们在花园里种蔬菜。",
+      "level": "A1"
+    },
+    {
+      "w": "shop",
+      "ipa": "/ʃɑp/",
+      "zh": "商店；购物",
+      "cat": "城市",
+      "ex": "There is a small shop on this street.",
+      "tr": "这条街上有一家小商店。",
+      "level": "A1"
+    },
+    {
+      "w": "supermarket",
+      "ipa": "/ˈsupɚˌmɑrkɪt/",
+      "zh": "超市",
+      "cat": "城市",
+      "ex": "We buy fruit at the supermarket.",
+      "tr": "我们在超市买水果。",
+      "level": "A1"
+    },
+    {
+      "w": "hospital",
+      "ipa": "/ˈhɑspɪtəl/",
+      "zh": "医院",
+      "cat": "健康",
+      "ex": "The hospital is next to the park.",
+      "tr": "医院在公园旁边。",
+      "level": "A1"
+    },
+    {
+      "w": "bank",
+      "ipa": "/bæŋk/",
+      "zh": "银行",
+      "cat": "城市",
+      "ex": "The bank opens at nine.",
+      "tr": "银行九点营业。",
+      "level": "A1"
+    },
+    {
+      "w": "library",
+      "ipa": "/ˈlaɪˌbrɛri/",
+      "zh": "图书馆",
+      "cat": "城市",
+      "ex": "I read at the library after school.",
+      "tr": "放学后我在图书馆看书。",
+      "level": "A1"
+    },
+    {
+      "w": "park",
+      "ipa": "/pɑrk/",
+      "zh": "公园",
+      "cat": "城市",
+      "ex": "Let's walk in the park.",
+      "tr": "我们去公园散步吧。",
+      "level": "A1"
+    },
+    {
+      "w": "hotel",
+      "ipa": "/hoʊˈtɛl/",
+      "zh": "旅馆；酒店",
+      "cat": "旅行",
+      "ex": "Our hotel is near the station.",
+      "tr": "我们的酒店在车站附近。",
+      "level": "A1"
+    },
+    {
+      "w": "restaurant",
+      "ipa": "/ˈrɛstərɑnt/",
+      "zh": "餐馆",
+      "cat": "餐饮",
+      "ex": "This restaurant serves breakfast.",
+      "tr": "这家餐馆供应早餐。",
+      "level": "A1"
+    },
+    {
+      "w": "sandwich",
+      "ipa": "/ˈsænwɪtʃ/",
+      "zh": "三明治",
+      "cat": "餐饮",
+      "ex": "I made a sandwich for lunch.",
+      "tr": "我做了一个三明治当午饭。",
+      "level": "A1"
+    },
+    {
+      "w": "vegetable",
+      "ipa": "/ˈvɛdʒtəbəl/",
+      "zh": "蔬菜",
+      "cat": "餐饮",
+      "ex": "A carrot is a vegetable.",
+      "tr": "胡萝卜是一种蔬菜。",
+      "level": "A1"
+    },
+    {
+      "w": "fruit",
+      "ipa": "/frut/",
+      "zh": "水果",
+      "cat": "餐饮",
+      "ex": "I eat fresh fruit every day.",
+      "tr": "我每天吃新鲜水果。",
+      "level": "A1"
+    },
+    {
+      "w": "chicken",
+      "ipa": "/ˈtʃɪkən/",
+      "zh": "鸡；鸡肉",
+      "cat": "餐饮",
+      "ex": "We are having chicken and rice.",
+      "tr": "我们正在吃鸡肉和米饭。",
+      "level": "A1"
+    },
+    {
+      "w": "fish",
+      "ipa": "/fɪʃ/",
+      "zh": "鱼；鱼肉",
+      "cat": "餐饮",
+      "ex": "Do you like fish?",
+      "tr": "你喜欢吃鱼吗？",
+      "level": "A1"
+    },
+    {
+      "w": "juice",
+      "ipa": "/dʒus/",
+      "zh": "果汁",
+      "cat": "餐饮",
+      "ex": "Would you like some orange juice?",
+      "tr": "你想喝点橙汁吗？",
+      "level": "A1"
+    },
+    {
+      "w": "coffee",
+      "ipa": "/ˈkɔfi/",
+      "zh": "咖啡",
+      "cat": "餐饮",
+      "ex": "I drink coffee in the morning.",
+      "tr": "我早晨喝咖啡。",
+      "level": "A1"
+    },
+    {
+      "w": "tea",
+      "ipa": "/ti/",
+      "zh": "茶",
+      "cat": "餐饮",
+      "ex": "This tea is very hot.",
+      "tr": "这杯茶很烫。",
+      "level": "A1"
+    },
+    {
+      "w": "soup",
+      "ipa": "/sup/",
+      "zh": "汤",
+      "cat": "餐饮",
+      "ex": "The soup comes with bread.",
+      "tr": "这份汤配有面包。",
+      "level": "A1"
+    },
+    {
+      "w": "upstairs",
+      "ipa": "/ˌʌpˈstɛrz/",
+      "zh": "在楼上；往楼上",
+      "cat": "日常生活",
+      "ex": "The bedrooms are upstairs.",
+      "tr": "卧室在楼上。",
+      "level": "A2"
+    },
+    {
+      "w": "downstairs",
+      "ipa": "/ˌdaʊnˈstɛrz/",
+      "zh": "在楼下；往楼下",
+      "cat": "日常生活",
+      "ex": "I'll wait for you downstairs.",
+      "tr": "我会在楼下等你。",
+      "level": "A2"
+    },
+    {
+      "w": "elevator",
+      "ipa": "/ˈɛləˌveɪtɚ/",
+      "zh": "电梯（美式）",
+      "cat": "城市",
+      "ex": "Take the elevator to the fourth floor.",
+      "tr": "乘电梯到四楼。",
+      "level": "A2"
+    },
+    {
+      "w": "passenger",
+      "ipa": "/ˈpæsəndʒɚ/",
+      "zh": "乘客",
+      "cat": "旅行",
+      "ex": "Each passenger needs a ticket.",
+      "tr": "每位乘客都需要一张票。",
+      "level": "A2"
+    },
+    {
+      "w": "platform",
+      "ipa": "/ˈplætˌfɔrm/",
+      "zh": "站台",
+      "cat": "旅行",
+      "ex": "Our train leaves from platform three.",
+      "tr": "我们的火车从三号站台发车。",
+      "level": "A2"
+    },
+    {
+      "w": "suitcase",
+      "ipa": "/ˈsutˌkeɪs/",
+      "zh": "手提箱；行李箱",
+      "cat": "旅行",
+      "ex": "My clothes are in this suitcase.",
+      "tr": "我的衣服在这个行李箱里。",
+      "level": "A2"
+    },
+    {
+      "w": "round trip",
+      "ipa": "/ˌraʊnd ˈtrɪp/",
+      "zh": "往返行程",
+      "cat": "旅行",
+      "ex": "The round trip takes three hours.",
+      "tr": "往返行程需要三个小时。",
+      "level": "A2"
+    },
+    {
+      "w": "single room",
+      "ipa": "/ˌsɪŋɡəl ˈrum/",
+      "zh": "单人间",
+      "cat": "旅行",
+      "ex": "I'd like a single room for two nights.",
+      "tr": "我想订一间单人房，住两晚。",
+      "level": "A2"
+    },
+    {
+      "w": "double room",
+      "ipa": "/ˌdʌbəl ˈrum/",
+      "zh": "双人间",
+      "cat": "旅行",
+      "ex": "We booked a double room at the hotel.",
+      "tr": "我们在酒店订了一间双人房。",
+      "level": "A2"
+    },
+    {
+      "w": "check in",
+      "ipa": "/ˌtʃɛk ˈɪn/",
+      "zh": "办理入住；办理登机手续",
+      "cat": "旅行",
+      "ex": "We can check in after three.",
+      "tr": "我们三点后可以办理入住。",
+      "level": "A2"
+    },
+    {
+      "w": "check out",
+      "ipa": "/ˌtʃɛk ˈaʊt/",
+      "zh": "办理退房",
+      "cat": "旅行",
+      "ex": "We need to check out before eleven.",
+      "tr": "我们需要在十一点前退房。",
+      "level": "A2"
+    },
+    {
+      "w": "rent",
+      "ipa": "/rɛnt/",
+      "zh": "租金；租用",
+      "cat": "日常生活",
+      "ex": "How much is the rent each month?",
+      "tr": "每个月的租金是多少？",
+      "level": "A2"
+    },
+    {
+      "w": "landlord",
+      "ipa": "/ˈlændˌlɔrd/",
+      "zh": "房东",
+      "cat": "日常生活",
+      "ex": "I called the landlord about the broken window.",
+      "tr": "我打电话向房东反映窗户坏了。",
+      "level": "A2"
+    },
+    {
+      "w": "tenant",
+      "ipa": "/ˈtɛnənt/",
+      "zh": "租户；房客",
+      "cat": "日常生活",
+      "ex": "The new tenant moves in on Friday.",
+      "tr": "新租户周五搬进来。",
+      "level": "A2"
+    },
+    {
+      "w": "deposit",
+      "ipa": "/dɪˈpɑzɪt/",
+      "zh": "押金；订金；存款",
+      "cat": "日常生活",
+      "ex": "We paid a deposit before moving in.",
+      "tr": "我们搬入前交了押金。",
+      "level": "A2"
+    },
+    {
+      "w": "electricity",
+      "ipa": "/ɪˌlɛkˈtrɪsəti/",
+      "zh": "电；电力",
+      "cat": "日常生活",
+      "ex": "Does the rent include electricity?",
+      "tr": "房租包含电费吗？",
+      "level": "A2"
+    },
+    {
+      "w": "heating",
+      "ipa": "/ˈhitɪŋ/",
+      "zh": "供暖；暖气",
+      "cat": "日常生活",
+      "ex": "The heating is not working.",
+      "tr": "暖气坏了。",
+      "level": "A2"
+    },
+    {
+      "w": "laundry",
+      "ipa": "/ˈlɔndri/",
+      "zh": "待洗衣物；洗衣",
+      "cat": "日常生活",
+      "ex": "I do the laundry on Sundays.",
+      "tr": "我每周日洗衣服。",
+      "level": "A2"
+    },
+    {
+      "w": "repair",
+      "ipa": "/rɪˈpɛr/",
+      "zh": "修理；修补",
+      "cat": "日常生活",
+      "ex": "Can you repair this chair?",
+      "tr": "你能修理这把椅子吗？",
+      "level": "A2"
+    },
+    {
+      "w": "deliver",
+      "ipa": "/dɪˈlɪvɚ/",
+      "zh": "递送；投递",
+      "cat": "职场",
+      "ex": "They deliver food to our office.",
+      "tr": "他们把食物送到我们办公室。",
+      "level": "A2"
+    },
+    {
+      "w": "parcel",
+      "ipa": "/ˈpɑrsəl/",
+      "zh": "包裹",
+      "cat": "旅行",
+      "ex": "A parcel arrived this morning.",
+      "tr": "今天早晨到了一个包裹。",
+      "level": "A2"
+    },
+    {
+      "w": "envelope",
+      "ipa": "/ˈɛnvəˌloʊp/",
+      "zh": "信封",
+      "cat": "日常生活",
+      "ex": "Put the letter in an envelope.",
+      "tr": "把信放进信封里。",
+      "level": "A2"
+    },
+    {
+      "w": "stamp",
+      "ipa": "/stæmp/",
+      "zh": "邮票；印章",
+      "cat": "日常生活",
+      "ex": "You need a stamp for this letter.",
+      "tr": "寄这封信需要一张邮票。",
+      "level": "A2"
+    },
+    {
+      "w": "cash",
+      "ipa": "/kæʃ/",
+      "zh": "现金",
+      "cat": "购物",
+      "ex": "Can I pay in cash?",
+      "tr": "我可以付现金吗？",
+      "level": "A2"
+    },
+    {
+      "w": "wallet",
+      "ipa": "/ˈwɑlɪt/",
+      "zh": "钱包",
+      "cat": "购物",
+      "ex": "I keep my cards in my wallet.",
+      "tr": "我把卡放在钱包里。",
+      "level": "A2"
+    },
+    {
+      "w": "price",
+      "ipa": "/praɪs/",
+      "zh": "价格",
+      "cat": "购物",
+      "ex": "The price includes breakfast.",
+      "tr": "这个价格包含早餐。",
+      "level": "A2"
+    },
+    {
+      "w": "discount",
+      "ipa": "/ˈdɪsˌkaʊnt/",
+      "zh": "折扣",
+      "cat": "购物",
+      "ex": "Students get a discount here.",
+      "tr": "学生在这里可以享受折扣。",
+      "level": "A2"
+    },
+    {
+      "w": "size",
+      "ipa": "/saɪz/",
+      "zh": "尺寸；大小",
+      "cat": "购物",
+      "ex": "Do you have this shirt in a smaller size?",
+      "tr": "这件衬衫有小一点的尺码吗？",
+      "level": "A2"
+    },
+    {
+      "w": "fit",
+      "ipa": "/fɪt/",
+      "zh": "合身；适合",
+      "cat": "购物",
+      "ex": "These shoes fit me well.",
+      "tr": "这双鞋很合我的脚。",
+      "level": "A2"
+    },
+    {
+      "w": "try on",
+      "ipa": "/ˌtraɪ ˈɑn/",
+      "zh": "试穿",
+      "cat": "购物",
+      "ex": "Can I try on this coat?",
+      "tr": "我可以试穿这件外套吗？",
+      "level": "A2"
+    },
+    {
+      "w": "pay for",
+      "ipa": "/ˈpeɪ fɔr/",
+      "zh": "为……付款",
+      "cat": "购物",
+      "ex": "I'll pay for the tickets.",
+      "tr": "我来付票钱。",
+      "level": "A2"
+    },
+    {
+      "w": "save",
+      "ipa": "/seɪv/",
+      "zh": "节省；储蓄；保存",
+      "cat": "经济",
+      "ex": "I save a little money each week.",
+      "tr": "我每周存一点钱。",
+      "level": "A2"
+    },
+    {
+      "w": "spend",
+      "ipa": "/spɛnd/",
+      "zh": "花费（金钱或时间）",
+      "cat": "经济",
+      "ex": "We spend an hour studying every day.",
+      "tr": "我们每天花一小时学习。",
+      "level": "A2"
+    },
+    {
+      "w": "lend",
+      "ipa": "/lɛnd/",
+      "zh": "借给；借出",
+      "cat": "日常生活",
+      "ex": "Could you lend me a pen?",
+      "tr": "你能借给我一支笔吗？",
+      "level": "A2"
+    },
+    {
+      "w": "promise",
+      "ipa": "/ˈprɑmɪs/",
+      "zh": "承诺；答应",
+      "cat": "思维表达",
+      "ex": "I promise to call you tonight.",
+      "tr": "我答应今晚给你打电话。",
+      "level": "A2"
+    },
+    {
+      "w": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "zh": "邀请",
+      "cat": "日常生活",
+      "ex": "We want to invite you to dinner.",
+      "tr": "我们想邀请你吃晚饭。",
+      "level": "A2"
+    },
+    {
+      "w": "invitation",
+      "ipa": "/ˌɪnvəˈteɪʃən/",
+      "zh": "邀请；请柬",
+      "cat": "日常生活",
+      "ex": "Thank you for the invitation.",
+      "tr": "谢谢你的邀请。",
+      "level": "A2"
+    },
+    {
+      "w": "celebrate",
+      "ipa": "/ˈsɛləˌbreɪt/",
+      "zh": "庆祝",
+      "cat": "日常生活",
+      "ex": "How do you celebrate your birthday?",
+      "tr": "你怎么庆祝生日？",
+      "level": "A2"
+    },
+    {
+      "w": "forget",
+      "ipa": "/fɚˈɡɛt/",
+      "zh": "忘记",
+      "cat": "思维表达",
+      "ex": "Don't forget your keys.",
+      "tr": "别忘了带钥匙。",
+      "level": "A2"
+    },
+    {
+      "w": "remember",
+      "ipa": "/rɪˈmɛmbɚ/",
+      "zh": "记得；想起",
+      "cat": "思维表达",
+      "ex": "I remember your name.",
+      "tr": "我记得你的名字。",
+      "level": "A2"
     }
   ]
 }

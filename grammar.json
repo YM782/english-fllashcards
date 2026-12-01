@@ -1,0 +1,798 @@
+{
+  "language": "en-US",
+  "title": "英语语法练习",
+  "lessons": [
+    {
+      "id": "en-grammar-01",
+      "level": "A1",
+      "title": "be 动词：am / is / are",
+      "formation": "I am；he/she/it is；you/we/they are",
+      "explanation": "be 用于说明身份、状态或位置，形式与主语一致。",
+      "mistake": "I 后不能用 is；you 无论单复数都用 are。",
+      "example": "She is a teacher, and we are students.",
+      "reading": "",
+      "translation": "她是老师，我们是学生。",
+      "questions": [
+        {
+          "prompt": "She ___ a teacher.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 0,
+          "explanation": "She 是第三人称单数，搭配 is。"
+        },
+        {
+          "prompt": "They ___ at home.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "explanation": "They 是复数主语，搭配 are。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-02",
+      "level": "A1",
+      "title": "不定冠词 a / an",
+      "formation": "a + 辅音音素开头的词；an + 元音音素开头的词",
+      "explanation": "单数可数名词首次出现、泛指一个时，常用 a 或 an。判断依据是读音，不是字母名称。",
+      "mistake": "an hour 中 h 不发音；a university 以 /j/ 开头。",
+      "example": "He is an engineer at a university.",
+      "reading": "",
+      "translation": "他是一所大学的工程师。",
+      "questions": [
+        {
+          "prompt": "He is ___ engineer.",
+          "options": [
+            "an",
+            "a",
+            "不填"
+          ],
+          "answer": 0,
+          "explanation": "Engineer 的首音是元音，单数职业名称前用 an。"
+        },
+        {
+          "prompt": "I bought ___ umbrella.（首次提到一把雨伞）",
+          "options": [
+            "a",
+            "an",
+            "不填"
+          ],
+          "answer": 1,
+          "explanation": "Umbrella 以元音音素开头，用 an。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-03",
+      "level": "A1",
+      "title": "可数名词的复数",
+      "formation": "通常 +s；部分词 +es；不规则复数单独记忆",
+      "explanation": "数量多于一时，可数名词通常用复数。book/books 是规则变化；child/children 是不规则变化。",
+      "mistake": "不要把 children 写成 childs，也不要在 children 后再加 s。",
+      "example": "There are two children and three books in the room.",
+      "reading": "",
+      "translation": "房间里有两个孩子和三本书。",
+      "questions": [
+        {
+          "prompt": "There are two ___ on the table.",
+          "options": [
+            "book",
+            "books",
+            "bookes"
+          ],
+          "answer": 1,
+          "explanation": "Two 表示两个，book 的复数直接加 s。"
+        },
+        {
+          "prompt": "One child, two ___.",
+          "options": [
+            "childs",
+            "children",
+            "childes"
+          ],
+          "answer": 1,
+          "explanation": "Child 的不规则复数是 children。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-04",
+      "level": "A1",
+      "title": "there is / there are",
+      "formation": "There is + 单数或不可数名词；There are + 复数名词",
+      "explanation": "用于介绍某处存在某人或某物。这里的 there 不需要译为“那里”。",
+      "mistake": "不能用 There have 表示“有”。",
+      "example": "There is a bank near the station.",
+      "reading": "",
+      "translation": "车站附近有一家银行。",
+      "questions": [
+        {
+          "prompt": "___ a bank near here.",
+          "options": [
+            "There is",
+            "There are",
+            "There be"
+          ],
+          "answer": 0,
+          "explanation": "A bank 是单数，用 There is。"
+        },
+        {
+          "prompt": "___ three windows in this room.",
+          "options": [
+            "There is",
+            "There am",
+            "There are"
+          ],
+          "answer": 2,
+          "explanation": "Three windows 是复数，用 There are。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-05",
+      "level": "A1",
+      "title": "一般现在时：习惯与事实",
+      "formation": "I/you/we/they + 原形；he/she/it + 第三人称单数形式",
+      "explanation": "描述习惯或一般事实。第三人称单数常加 s，go 变 goes，have 变 has。",
+      "mistake": "She likes 中 likes 必须带 s；主语为 they 时不用 likes。",
+      "example": "My sister drinks coffee every morning.",
+      "reading": "",
+      "translation": "我姐姐每天早晨喝咖啡。",
+      "questions": [
+        {
+          "prompt": "My sister ___ coffee every morning.",
+          "options": [
+            "drink",
+            "drinks",
+            "drinking"
+          ],
+          "answer": 1,
+          "explanation": "My sister 是第三人称单数，习惯动作使用 drinks。"
+        },
+        {
+          "prompt": "We ___ to school every day.",
+          "options": [
+            "goes",
+            "going",
+            "go"
+          ],
+          "answer": 2,
+          "explanation": "We 后用动词原形 go。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-06",
+      "level": "A1",
+      "title": "一般现在时的否定",
+      "formation": "主语 + do not / does not + 动词原形",
+      "explanation": "实义动词的现在时否定借助 do 或 does；he/she/it 用 does not，其他人称用 do not。",
+      "mistake": "Does not 后面的动词恢复原形，不说 does not likes。",
+      "example": "He does not work on Sundays.",
+      "reading": "",
+      "translation": "他周日不上班。",
+      "questions": [
+        {
+          "prompt": "He ___ like tea.",
+          "options": [
+            "do not",
+            "does not",
+            "is not"
+          ],
+          "answer": 1,
+          "explanation": "He 搭配 does not，后面用原形 like。"
+        },
+        {
+          "prompt": "They ___ work on Sundays.",
+          "options": [
+            "does not",
+            "are not",
+            "do not"
+          ],
+          "answer": 2,
+          "explanation": "They 搭配 do not，不能直接在实义动词前用 are not。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-07",
+      "level": "A1",
+      "title": "一般现在时的提问",
+      "formation": "Do/Does + 主语 + 动词原形？",
+      "explanation": "Do 和 does 放在主语前构成一般疑问句；疑问词可以放在句首。",
+      "mistake": "Does she work 中 work 不加 s；be 动词提问不再加 do。",
+      "example": "Where do you live?",
+      "reading": "",
+      "translation": "你住在哪里？",
+      "questions": [
+        {
+          "prompt": "___ she work here?",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "answer": 0,
+          "explanation": "She 是第三人称单数，work 是实义动词，选 Does。"
+        },
+        {
+          "prompt": "Where ___ you live?",
+          "options": [
+            "does",
+            "do",
+            "are"
+          ],
+          "answer": 1,
+          "explanation": "主语 you 搭配 do，后面使用 live。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-08",
+      "level": "A1",
+      "title": "my 和 mine：物主词",
+      "formation": "my/your/his/her/our/their + 名词；mine/yours/his/hers/ours/theirs 单独使用",
+      "explanation": "形容词性物主代词修饰名词；名词性物主代词可以替代“物主词 + 名词”。",
+      "mistake": "不要说 mine bag；也不要在 mine 后加名词。",
+      "example": "This is my bag. That bag is yours.",
+      "reading": "",
+      "translation": "这是我的包。那个包是你的。",
+      "questions": [
+        {
+          "prompt": "This is ___ bag.",
+          "options": [
+            "mine",
+            "me",
+            "my"
+          ],
+          "answer": 2,
+          "explanation": "Bag 前需要修饰名词的 my。"
+        },
+        {
+          "prompt": "This bag is ___.",
+          "options": [
+            "mine",
+            "my",
+            "me"
+          ],
+          "answer": 0,
+          "explanation": "句末不再出现 bag，用 mine 代替 my bag。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-09",
+      "level": "A2",
+      "title": "现在进行时",
+      "formation": "am/is/are + 动词-ing",
+      "explanation": "描述说话时正在发生的动作。be 与主语一致，主要动词用 -ing 形式。",
+      "mistake": "不要漏掉 be；I working 不是完整的现在进行时。",
+      "example": "They are cooking dinner now.",
+      "reading": "",
+      "translation": "他们此刻正在做晚饭。",
+      "questions": [
+        {
+          "prompt": "Look! The baby ___.（此刻正在睡觉）",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "sleep"
+          ],
+          "answer": 1,
+          "explanation": "描述眼前正在发生的动作，使用 is sleeping。"
+        },
+        {
+          "prompt": "They ___ dinner now.（此刻正在做饭）",
+          "options": [
+            "are cooking",
+            "cooks",
+            "cooking"
+          ],
+          "answer": 0,
+          "explanation": "They 搭配 are，再接 cooking。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-10",
+      "level": "A2",
+      "title": "一般过去时与 did",
+      "formation": "肯定：过去式；提问/否定：did/did not + 原形",
+      "explanation": "描述已结束的过去事件。规则动词通常加 -ed，不规则动词需要单独记忆。",
+      "mistake": "Did 已表示过去，后面不能再使用 went、called 等过去式。",
+      "example": "I went to the bank yesterday.",
+      "reading": "",
+      "translation": "我昨天去了银行。",
+      "questions": [
+        {
+          "prompt": "Yesterday I ___ to the bank.",
+          "options": [
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": 1,
+          "explanation": "Yesterday 表示已结束的过去，go 的过去式是 went。"
+        },
+        {
+          "prompt": "Did she ___ you yesterday?",
+          "options": [
+            "called",
+            "calls",
+            "call"
+          ],
+          "answer": 2,
+          "explanation": "Did 后用动词原形 call。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-11",
+      "level": "A2",
+      "title": "be going to：计划",
+      "formation": "am/is/are going to + 动词原形",
+      "explanation": "用于已经有的计划，也可根据当前迹象预测将发生的事。这里重点练习计划表达。",
+      "mistake": "Going to 前的 be 不能省略；to 后用动词原形。",
+      "example": "We are going to visit our parents tomorrow.",
+      "reading": "",
+      "translation": "我们打算明天去看望父母。",
+      "questions": [
+        {
+          "prompt": "We ___ visit our parents tomorrow.（用 be going to 表达计划）",
+          "options": [
+            "going to",
+            "are going to",
+            "is going to"
+          ],
+          "answer": 1,
+          "explanation": "We 搭配 are，完整结构是 are going to。"
+        },
+        {
+          "prompt": "She is going to ___ a new course.",
+          "options": [
+            "starts",
+            "started",
+            "start"
+          ],
+          "answer": 2,
+          "explanation": "Going to 后接动词原形 start。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-12",
+      "level": "A2",
+      "title": "比较级与 than",
+      "formation": "形容词比较级 + than",
+      "explanation": "比较两个人或事物。短词常加 -er；较长的词常用 more；good 的比较级是 better。",
+      "mistake": "不要把 more 和 -er 重复使用，例如 more cheaper。",
+      "example": "This room is larger than that one.",
+      "reading": "",
+      "translation": "这个房间比那个大。",
+      "questions": [
+        {
+          "prompt": "This room is ___ than that one.",
+          "options": [
+            "large",
+            "larger",
+            "largest"
+          ],
+          "answer": 1,
+          "explanation": "Than 提示比较两者，large 的比较级是 larger。"
+        },
+        {
+          "prompt": "This chair is ___ than the wooden one.",
+          "options": [
+            "comfortabler",
+            "most comfortable",
+            "more comfortable"
+          ],
+          "answer": 2,
+          "explanation": "Comfortable 的比较级用 more comfortable。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-13",
+      "level": "A2",
+      "title": "much / many 与不可数名词",
+      "formation": "many + 可数名词复数；much + 不可数名词",
+      "explanation": "询问数量时，How many 后接可数名词复数，How much 后接不可数名词。",
+      "mistake": "Information、advice、homework 通常不可数；不要加复数 s。",
+      "example": "How much information do you need?",
+      "reading": "",
+      "translation": "你需要多少信息？",
+      "questions": [
+        {
+          "prompt": "How ___ chairs do we need?",
+          "options": [
+            "much",
+            "many",
+            "a lot"
+          ],
+          "answer": 1,
+          "explanation": "Chairs 是可数复数，选 many。"
+        },
+        {
+          "prompt": "How ___ water is in the bottle?",
+          "options": [
+            "many",
+            "a few",
+            "much"
+          ],
+          "answer": 2,
+          "explanation": "Water 在这里是不可数名词，选 much。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-14",
+      "level": "A2",
+      "title": "can / could：能力与请求",
+      "formation": "can/could + 动词原形",
+      "explanation": "Can 可以表达现在的能力，could 可以表达过去一般具备的能力；两者也能用于请求，could 通常更委婉。",
+      "mistake": "情态动词后不用 to，也不加第三人称单数 s。",
+      "example": "Could you help me with this form?",
+      "reading": "",
+      "translation": "你能帮我填这张表吗？",
+      "questions": [
+        {
+          "prompt": "She can ___ very well.",
+          "options": [
+            "swim",
+            "swims",
+            "to swim"
+          ],
+          "answer": 0,
+          "explanation": "Can 后接动词原形 swim。"
+        },
+        {
+          "prompt": "When I was five, I ___ read simple books.（过去已经具备的能力）",
+          "options": [
+            "can",
+            "could",
+            "am able"
+          ],
+          "answer": 1,
+          "explanation": "过去一般具备的能力用 could。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-15",
+      "level": "A2",
+      "title": "禁止与不必：must not / do not have to",
+      "formation": "must not + 原形＝禁止；do not have to + 原形＝没有必要",
+      "explanation": "两者意思不同。Must not 强调不能做；do not have to 表示可以不做，并不禁止。",
+      "mistake": "不要把 must not 理解成“不必”。",
+      "example": "You do not have to bring lunch; we provide it.",
+      "reading": "",
+      "translation": "你不必带午饭；我们会提供。",
+      "questions": [
+        {
+          "prompt": "You ___ smoke here.（此处明确禁止吸烟）",
+          "options": [
+            "must not",
+            "do not have to",
+            "are not have to"
+          ],
+          "answer": 0,
+          "explanation": "禁止吸烟用 must not；do not have to 只表示不必。"
+        },
+        {
+          "prompt": "You ___ pay today.（今天不必付款，但也可以付款）",
+          "options": [
+            "must not",
+            "do not have to",
+            "cannot"
+          ],
+          "answer": 1,
+          "explanation": "没有付款义务用 do not have to。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-16",
+      "level": "A2",
+      "title": "动词后接 to do 或 doing",
+      "formation": "want/plan/decide + to do；enjoy/avoid + doing",
+      "explanation": "部分动词后接不定式，另一些后接 -ing。先按常用搭配记忆，不要给所有动词套同一规则。",
+      "mistake": "Enjoy 后通常不用 to do；want 后不能直接接 doing。",
+      "example": "I want to learn English, and I enjoy reading.",
+      "reading": "",
+      "translation": "我想学英语，而且我喜欢阅读。",
+      "questions": [
+        {
+          "prompt": "She enjoys ___ in the park.",
+          "options": [
+            "walk",
+            "to walk",
+            "walking"
+          ],
+          "answer": 2,
+          "explanation": "Enjoy 后接动名词 walking。"
+        },
+        {
+          "prompt": "We decided ___ early.",
+          "options": [
+            "to leave",
+            "leaving",
+            "leave"
+          ],
+          "answer": 0,
+          "explanation": "Decide 后通常接 to 不定式。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-17",
+      "level": "B1",
+      "title": "现在完成时：have/has + 过去分词",
+      "formation": "have/has + 过去分词",
+      "explanation": "表示过去发生但与现在有关的经历、结果，或持续到现在的状态。具体含义由语境决定。",
+      "mistake": "Has 后接过去分词，例如 has written，不是 has wrote。",
+      "example": "She has written three emails today.",
+      "reading": "",
+      "translation": "她今天已经写了三封邮件。",
+      "questions": [
+        {
+          "prompt": "She has ___ three emails today.",
+          "options": [
+            "wrote",
+            "written",
+            "writing"
+          ],
+          "answer": 1,
+          "explanation": "现在完成时需要过去分词 written。"
+        },
+        {
+          "prompt": "They ___ never visited Canada.",
+          "options": [
+            "has",
+            "are",
+            "have"
+          ],
+          "answer": 2,
+          "explanation": "They 搭配 have，构成 have never visited。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-18",
+      "level": "B1",
+      "title": "现在完成时与一般过去时",
+      "formation": "明确结束的过去时间常用一般过去时；延续至今可用现在完成时",
+      "explanation": "Yesterday、last year 等明确过去时间常与一般过去时连用；since 可标记延续至今状态的起点。",
+      "mistake": "不要在本课的“昨天完成”语境中用 have finished yesterday。",
+      "example": "I have lived here since 2020, and I moved into this apartment last year.",
+      "reading": "",
+      "translation": "我从2020年起一直住在这里，去年搬进了这套公寓。",
+      "questions": [
+        {
+          "prompt": "I ___ the report yesterday.",
+          "options": [
+            "finished",
+            "have finished",
+            "has finished"
+          ],
+          "answer": 0,
+          "explanation": "Yesterday 是已结束的过去时间，使用 finished。"
+        },
+        {
+          "prompt": "I ___ her since 2020.（从2020年认识她，至今仍认识）",
+          "options": [
+            "know",
+            "knew",
+            "have known"
+          ],
+          "answer": 2,
+          "explanation": "从过去延续到现在的状态用 have known。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-19",
+      "level": "B1",
+      "title": "过去进行时与背景动作",
+      "formation": "was/were + 动词-ing",
+      "explanation": "描述过去某时正在进行的动作，常作为较短事件发生时的背景。短事件通常用一般过去时。",
+      "mistake": "Was/were 后的实义动词要用 -ing，不能用原形。",
+      "example": "I was cooking when the phone rang.",
+      "reading": "",
+      "translation": "电话响时，我正在做饭。",
+      "questions": [
+        {
+          "prompt": "I ___ when the phone rang.（当时正在做饭）",
+          "options": [
+            "am cooking",
+            "was cooking",
+            "have cooked"
+          ],
+          "answer": 1,
+          "explanation": "过去某时正在发生，用 was cooking。"
+        },
+        {
+          "prompt": "They ___ when I arrived.（我到时他们正在学习）",
+          "options": [
+            "was studying",
+            "were studying",
+            "are studying"
+          ],
+          "answer": 1,
+          "explanation": "They 搭配 were，背景动作是 were studying。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-20",
+      "level": "B1",
+      "title": "第一条件句：现实可能",
+      "formation": "If + 一般现在时，will + 动词原形",
+      "explanation": "表达未来可能发生的条件及结果。本课练习通常的预测结构。",
+      "mistake": "通常不在这种 if 条件分句中用 will 表示普通将来。",
+      "example": "If it rains tomorrow, we will stay home.",
+      "reading": "",
+      "translation": "如果明天下雨，我们就待在家里。",
+      "questions": [
+        {
+          "prompt": "If it ___ tomorrow, we will stay home.",
+          "options": [
+            "will rain",
+            "rains",
+            "rained"
+          ],
+          "answer": 1,
+          "explanation": "未来条件分句用一般现在时 rains。"
+        },
+        {
+          "prompt": "If you study regularly, you ___ improve.",
+          "options": [
+            "will",
+            "would",
+            "are"
+          ],
+          "answer": 0,
+          "explanation": "现实的未来结果可用 will + 原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-21",
+      "level": "B1",
+      "title": "第二条件句：假设情形",
+      "formation": "If + 过去式，would + 动词原形",
+      "explanation": "表达与现在事实不同或不太可能的假设。这里的过去式表示假设距离，不一定是过去时间。",
+      "mistake": "Would 后接原形；正式建议句常用 If I were you。",
+      "example": "If I had more time, I would learn Japanese.",
+      "reading": "",
+      "translation": "如果我有更多时间，我会学日语。",
+      "questions": [
+        {
+          "prompt": "If I ___ more time now, I would travel more.",
+          "options": [
+            "have",
+            "will have",
+            "had"
+          ],
+          "answer": 2,
+          "explanation": "与现在情况不同的假设用过去式 had。"
+        },
+        {
+          "prompt": "If I were you, I ___ ask for help.",
+          "options": [
+            "will",
+            "would",
+            "am"
+          ],
+          "answer": 1,
+          "explanation": "If I were you 的假设结果使用 would。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-22",
+      "level": "B1",
+      "title": "被动语态：be + 过去分词",
+      "formation": "适当时态的 be + 过去分词",
+      "explanation": "当重点是动作承受者时，可以使用被动语态。执行者必要时用 by 引出。",
+      "mistake": "被动不是 be + 原形；过去发生的被动动作要把 be 变为 was/were。",
+      "example": "The windows are cleaned every Friday.",
+      "reading": "",
+      "translation": "这些窗户每周五都有人清洗。",
+      "questions": [
+        {
+          "prompt": "The windows ___ every Friday.（窗户被清洗）",
+          "options": [
+            "are cleaned",
+            "are cleaning",
+            "clean"
+          ],
+          "answer": 0,
+          "explanation": "窗户是动作承受者，使用 are cleaned。"
+        },
+        {
+          "prompt": "This bridge ___ in 1998.（桥在当年建成）",
+          "options": [
+            "is building",
+            "was built",
+            "has build"
+          ],
+          "answer": 1,
+          "explanation": "过去的被动结构是 was built。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-23",
+      "level": "B1",
+      "title": "关系从句：who / which",
+      "formation": "人 + who + 从句；物 + which + 从句",
+      "explanation": "关系从句补充或限定名词。Who 常指人，which 常指物；限定从句中 that 也可用于许多场合。",
+      "mistake": "关系词已经作主语时，不再重复 he、she、it。",
+      "example": "The woman who works here speaks Japanese.",
+      "reading": "",
+      "translation": "在这里工作的那位女士会说日语。",
+      "questions": [
+        {
+          "prompt": "The woman ___ works here is my friend.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 1,
+          "explanation": "先行词 woman 指人，并在从句中作主语，用 who。"
+        },
+        {
+          "prompt": "The laptop ___ is on the desk is mine.",
+          "options": [
+            "who",
+            "where",
+            "which"
+          ],
+          "answer": 2,
+          "explanation": "Laptop 指物，且关系词作从句主语，用 which。"
+        }
+      ]
+    },
+    {
+      "id": "en-grammar-24",
+      "level": "B1",
+      "title": "间接引语：时态与词序",
+      "formation": "过去的 said + 陈述句；间接问句使用陈述语序",
+      "explanation": "转述过去的话时，时态常后移；间接疑问句使用主语在动词前的陈述语序。若事实仍成立，时态有时可以不后移。",
+      "mistake": "He asked where I lived，不是 where did I live；时态后移不是所有语境下的硬性规则。",
+      "example": "She said that she was tired.",
+      "reading": "",
+      "translation": "她说她当时很累。",
+      "questions": [
+        {
+          "prompt": "She said, “I am tired.” 按过去转述、时态后移：She said that she ___ tired.",
+          "options": [
+            "is",
+            "was",
+            "has"
+          ],
+          "answer": 1,
+          "explanation": "按题目要求把 am 后移为 was，并把 I 改为 she。"
+        },
+        {
+          "prompt": "He asked me ___.（他问我住在哪里）",
+          "options": [
+            "where did I live",
+            "where I lived",
+            "where lived I"
+          ],
+          "answer": 1,
+          "explanation": "间接问句使用 where + 主语 I + 动词 lived。"
+        }
+      ]
+    }
+  ]
+}

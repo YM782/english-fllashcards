@@ -14,8 +14,8 @@
 ## 词库
 
 - `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
-- `cefr-vocabulary.json`：370 个 A1–B1 词汇，其中 A1 30 个、A2 40 个、B1 300 个。
-- 全站分级词库合计：486 个词条（Pre-A1 116 + A1–B1 370）。
+- `cefr-vocabulary.json`：450 个 A1–B1 词汇，其中 A1 70 个、A2 80 个、B1 300 个。
+- 全站分级词库合计：566 个词条（Pre-A1 116 + A1–B1 450）。
 - 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
 - 词库含单词与常用短语；B1 部分也收录少量职场和数字生活拓展词。
 
@@ -43,3 +43,12 @@
 B1 词汇主题参考 Cambridge English《B1 Preliminary and Preliminary for Schools Vocabulary List》（August 2025）及日常职场、科技情境。Cambridge 明确说明该列表是备考参考，并非所有考试词汇的穷尽清单；单词不同义项的 CEFR 难度也可能不同。因此，本项目的 B1 是便于学习的整理分级，不应理解为官方发布的唯一完整 B1 词表。
 
 参考：<https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf>
+
+## 语法学习与练习
+
+- 页面：https://ym782.github.io/english-fllashcards/grammar.html
+- 24 个 A1–B1 学习主题、48 道原创选择题；每个主题包含句型、讲解、例句、中文翻译和易错点。
+- 支持等级与关键词筛选、错题本、到期复习和设备语音朗读。
+- 答错后 10 分钟进入到期复习；到期前马上改对不会推迟该题的复习时间。独立答对后间隔逐步增加，最长 30 天。
+- 语法记录使用独立浏览器存储键，保留既有词汇、闯关与阅读进度。无法写入浏览器存储时页面会提示。
+- 本轮新增 80 个去重的实用词汇（A1 40、A2 40），含美式 IPA、中文释义及原创双语例句。分级用于学习安排，不是官方完整词表。

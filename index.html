@@ -41,6 +41,7 @@
 <a class="game-launch" href="./game.html">🎮 开始英语闯关 <small>中文提示 · 英文拼句 · 逐关解锁 →</small></a>
 <a class="game-launch academy-launch" href="./academy.html">📚 英语学习学院 <small>Pre-A1–B1 · 听力 · 拼写 · 组句 · 错题复习 →</small></a>
 <a class="game-launch academy-launch" href="./reading.html">📖 B1 阅读训练 <small>原创短文 · 阅读理解 · 美式朗读 →</small></a>
+<a class="game-launch academy-launch" href="./grammar.html">语法学习与练习 <small>句型 · 易错点 · 间隔复习</small></a>
 </header>
 <div class="toolbar">
  <div class="field search"><label for="search">搜索单词、中文或例句</label><input id="search" type="search" placeholder="例如：freedom、责任、menu" autocomplete="off" /></div>
@@ -114,8 +115,10 @@ const seed = [
  {w:'tasting',ipa:'/ˈteɪstɪŋ/',zh:'品尝；试吃；品鉴（taste 的现在分词或动名词）',cat:'日常表达',ex:'We are tasting different kinds of tea.',tr:'我们正在品尝不同种类的茶。'}
 ];
 const KEY='american-pronunciation-deck-v1';
-let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){saved={}}
-const state={favorites:saved.favorites||{},mastered:saved.mastered||{},custom:Array.isArray(saved.custom)?saved.custom:[],rate:saved.rate||'1',humanOnly:typeof saved.humanOnly==='boolean'?saved.humanOnly:false,filter:'全部',levelFilter:'B1之前',search:'',shuffle:false,playingAll:false};
+function storedRecord(value){return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}
+let saved={};try{saved=storedRecord(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(_){saved={}}
+const validCustom=Array.isArray(saved.custom)?saved.custom.filter(x=>x&&typeof x==='object'&&typeof x.w==='string'&&x.w.trim()).map(x=>({...x,col:Array.isArray(x.col)?x.col:[]})):[];
+const state={favorites:storedRecord(saved.favorites),mastered:storedRecord(saved.mastered),custom:validCustom,rate:['0.75','0.9','1','1.15'].includes(String(saved.rate))?String(saved.rate):'1',humanOnly:typeof saved.humanOnly==='boolean'?saved.humanOnly:false,filter:'全部',levelFilter:'B1之前',search:'',shuffle:false,playingAll:false};
 const $=id=>document.getElementById(id);
 function persist(){try{localStorage.setItem(KEY,JSON.stringify({favorites:state.favorites,mastered:state.mastered,custom:state.custom,rate:state.rate,humanOnly:state.humanOnly}))}catch(_){}}
 let cefrWords=[];let cefrLoading=true;
