@@ -4638,6 +4638,636 @@
       "ex": "I ran into an old friend yesterday.",
       "tr": "我昨天偶然遇到一位老朋友。",
       "level": "B1"
+    },
+    {
+      "w": "accommodate",
+      "ipa": "/əˈkɑːməˌdeɪt/",
+      "zh": "容纳；适应；为……提供便利",
+      "cat": "工作与生活",
+      "ex": "The schedule can accommodate people who work different shifts.",
+      "tr": "这个日程可以照顾到不同班次的工作人员。",
+      "level": "B2"
+    },
+    {
+      "w": "account for",
+      "ipa": "/əˈkaʊnt fɔːr/",
+      "zh": "解释；占（比例）",
+      "cat": "分析与表达",
+      "ex": "Several factors may account for the sudden increase in costs.",
+      "tr": "有几个因素可能解释成本为何突然上升。",
+      "level": "B2"
+    },
+    {
+      "w": "adequate",
+      "ipa": "/ˈædɪkwət/",
+      "zh": "足够的；合格的",
+      "cat": "工作与学习",
+      "ex": "The current evidence is not adequate to support that conclusion.",
+      "tr": "现有证据不足以支持那个结论。",
+      "level": "B2"
+    },
+    {
+      "w": "alternative",
+      "ipa": "/ɔːlˈtɝːnətɪv/",
+      "zh": "可替代的选择；替代方案",
+      "cat": "日常与决策",
+      "ex": "If the train is cancelled, we need an alternative route.",
+      "tr": "如果列车取消，我们就需要另一条路线。",
+      "level": "B2"
+    },
+    {
+      "w": "assess",
+      "ipa": "/əˈses/",
+      "zh": "评估；判断",
+      "cat": "工作与学习",
+      "ex": "We need to assess the risks before changing the system.",
+      "tr": "更改系统前，我们需要评估风险。",
+      "level": "B2"
+    },
+    {
+      "w": "assumption",
+      "ipa": "/əˈsʌmpʃən/",
+      "zh": "假设；想当然的看法",
+      "cat": "思维与表达",
+      "ex": "That argument is based on an assumption we have not tested.",
+      "tr": "那个论点建立在一个尚未验证的假设之上。",
+      "level": "B2"
+    },
+    {
+      "w": "attain",
+      "ipa": "/əˈteɪn/",
+      "zh": "达到；获得",
+      "cat": "目标与发展",
+      "ex": "With consistent practice, she attained a high level of fluency.",
+      "tr": "通过持续练习，她达到了很高的流利程度。",
+      "level": "B2"
+    },
+    {
+      "w": "circumstance",
+      "ipa": "/ˈsɝːkəmˌstæns/",
+      "zh": "情况；环境；条件",
+      "cat": "社会与生活",
+      "ex": "Under these circumstances, postponing the launch seems sensible.",
+      "tr": "在这种情况下，推迟发布似乎是明智的。",
+      "level": "B2"
+    },
+    {
+      "w": "consequence",
+      "ipa": "/ˈkɑːnsəˌkwens/",
+      "zh": "后果；结果",
+      "cat": "社会与表达",
+      "ex": "Every major decision has consequences that deserve careful thought.",
+      "tr": "每个重大决定都有值得认真考虑的后果。",
+      "level": "B2"
+    },
+    {
+      "w": "considerable",
+      "ipa": "/kənˈsɪdərəbəl/",
+      "zh": "相当大的；可观的",
+      "cat": "分析与表达",
+      "ex": "The new process has saved a considerable amount of time.",
+      "tr": "新流程节省了相当多的时间。",
+      "level": "B2"
+    },
+    {
+      "w": "convincing",
+      "ipa": "/kənˈvɪnsɪŋ/",
+      "zh": "令人信服的",
+      "cat": "思维与表达",
+      "ex": "She presented a convincing explanation supported by clear evidence.",
+      "tr": "她提出了一个有明确证据支持、令人信服的解释。",
+      "level": "B2"
+    },
+    {
+      "w": "decline",
+      "ipa": "/dɪˈklaɪn/",
+      "zh": "下降；婉拒",
+      "cat": "社会与工作",
+      "ex": "The company declined to comment on the report.",
+      "tr": "该公司拒绝对这份报告发表评论。",
+      "level": "B2"
+    },
+    {
+      "w": "demonstrate",
+      "ipa": "/ˈdemənˌstreɪt/",
+      "zh": "证明；展示",
+      "cat": "工作与学习",
+      "ex": "The experiment demonstrates how quickly the material reacts.",
+      "tr": "这项实验展示了这种材料反应得有多快。",
+      "level": "B2"
+    },
+    {
+      "w": "distinguish",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "zh": "区分；辨别",
+      "cat": "思维与表达",
+      "ex": "It is important to distinguish facts from personal opinions.",
+      "tr": "区分事实与个人观点很重要。",
+      "level": "B2"
+    },
+    {
+      "w": "efficient",
+      "ipa": "/ɪˈfɪʃənt/",
+      "zh": "高效的",
+      "cat": "工作与科技",
+      "ex": "A clear checklist makes the process more efficient.",
+      "tr": "清晰的检查清单能让流程更高效。",
+      "level": "B2"
+    },
+    {
+      "w": "emphasize",
+      "ipa": "/ˈemfəˌsaɪz/",
+      "zh": "强调",
+      "cat": "沟通与表达",
+      "ex": "The manager emphasized the importance of accurate documentation.",
+      "tr": "经理强调了准确记录的重要性。",
+      "level": "B2"
+    },
+    {
+      "w": "evaluate",
+      "ipa": "/ɪˈvæljuˌeɪt/",
+      "zh": "评价；评估",
+      "cat": "工作与学习",
+      "ex": "We should evaluate the results rather than rely on impressions.",
+      "tr": "我们应该评估结果，而不是依赖主观印象。",
+      "level": "B2"
+    },
+    {
+      "w": "flexible",
+      "ipa": "/ˈfleksəbəl/",
+      "zh": "灵活的；可变通的",
+      "cat": "工作与生活",
+      "ex": "The employer offers flexible working hours.",
+      "tr": "雇主提供灵活的工作时间。",
+      "level": "B2"
+    },
+    {
+      "w": "impact",
+      "ipa": "/ˈɪmˌpækt/",
+      "zh": "影响；冲击",
+      "cat": "社会与科技",
+      "ex": "The policy may have a significant impact on small businesses.",
+      "tr": "这项政策可能对小企业产生重大影响。",
+      "level": "B2"
+    },
+    {
+      "w": "interpret",
+      "ipa": "/ɪnˈtɝːprət/",
+      "zh": "解释；理解；诠释",
+      "cat": "思维与表达",
+      "ex": "People may interpret the same statement in different ways.",
+      "tr": "人们可能会以不同方式理解同一句话。",
+      "level": "B2"
+    },
+    {
+      "w": "justify",
+      "ipa": "/ˈdʒʌstəˌfaɪ/",
+      "zh": "证明……合理；为……辩护",
+      "cat": "论证与表达",
+      "ex": "The available data does not justify such a strong claim.",
+      "tr": "现有数据不足以证明如此强烈的主张是合理的。",
+      "level": "B2"
+    },
+    {
+      "w": "negotiate",
+      "ipa": "/nɪˈɡoʊʃiˌeɪt/",
+      "zh": "协商；谈判",
+      "cat": "职场与社会",
+      "ex": "They negotiated a new agreement that benefited both sides.",
+      "tr": "他们协商达成了一项对双方都有利的新协议。",
+      "level": "B2"
+    },
+    {
+      "w": "perspective",
+      "ipa": "/pɚˈspektɪv/",
+      "zh": "视角；观点",
+      "cat": "思维与表达",
+      "ex": "Try to consider the issue from the employee's perspective.",
+      "tr": "试着从员工的角度考虑这个问题。",
+      "level": "B2"
+    },
+    {
+      "w": "reliable",
+      "ipa": "/rɪˈlaɪəbəl/",
+      "zh": "可靠的；可信赖的",
+      "cat": "工作与生活",
+      "ex": "We need a reliable source before sharing this information.",
+      "tr": "分享这条信息之前，我们需要一个可靠的信息来源。",
+      "level": "B2"
+    },
+    {
+      "w": "whereas",
+      "ipa": "/werˈæz/",
+      "zh": "然而；而；鉴于",
+      "cat": "逻辑连接",
+      "ex": "The first option is cheaper, whereas the second is more durable.",
+      "tr": "第一个方案更便宜，而第二个方案更耐用。",
+      "level": "B2"
+    },
+    {
+      "w": "ambiguous",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "zh": "含糊不清的；有歧义的",
+      "cat": "学术与表达",
+      "ex": "The instructions were ambiguous, so different teams followed different procedures.",
+      "tr": "说明不够明确，因此不同团队采用了不同流程。",
+      "level": "C1"
+    },
+    {
+      "w": "articulate",
+      "ipa": "/ɑːrˈtɪkjəˌleɪt/",
+      "zh": "清晰表达；善于表达的",
+      "cat": "沟通与表达",
+      "ex": "She articulated her concerns without making the discussion personal.",
+      "tr": "她清晰表达了自己的担忧，同时没有把讨论变成人身攻击。",
+      "level": "C1"
+    },
+    {
+      "w": "coherent",
+      "ipa": "/koʊˈhɪrənt/",
+      "zh": "连贯的；条理清楚的",
+      "cat": "学术与表达",
+      "ex": "A coherent argument connects its evidence to a defensible conclusion.",
+      "tr": "连贯的论证会把证据与站得住脚的结论联系起来。",
+      "level": "C1"
+    },
+    {
+      "w": "constraint",
+      "ipa": "/kənˈstreɪnt/",
+      "zh": "限制；约束条件",
+      "cat": "工作与分析",
+      "ex": "Budget constraints forced the team to reconsider its priorities.",
+      "tr": "预算限制迫使团队重新考虑优先事项。",
+      "level": "C1"
+    },
+    {
+      "w": "credible",
+      "ipa": "/ˈkredəbəl/",
+      "zh": "可信的；可靠的",
+      "cat": "媒体与分析",
+      "ex": "The claim should not be accepted until credible evidence is provided.",
+      "tr": "在提供可信证据之前，不应接受这一主张。",
+      "level": "C1"
+    },
+    {
+      "w": "deliberate",
+      "ipa": "/dɪˈlɪbərət/",
+      "zh": "审慎考虑；故意的",
+      "cat": "决策与表达",
+      "ex": "The committee took a deliberate approach to a sensitive issue.",
+      "tr": "委员会对一个敏感问题采取了审慎的处理方式。",
+      "level": "C1"
+    },
+    {
+      "w": "discrepancy",
+      "ipa": "/dɪˈskrepənsi/",
+      "zh": "差异；不一致",
+      "cat": "调查与分析",
+      "ex": "The auditor identified a discrepancy between the invoice and the payment record.",
+      "tr": "审计人员发现发票与付款记录之间存在差异。",
+      "level": "C1"
+    },
+    {
+      "w": "empirical",
+      "ipa": "/ɪmˈpɪrɪkəl/",
+      "zh": "基于观察或实验的；经验实证的",
+      "cat": "学术与科学",
+      "ex": "The theory needs stronger empirical support.",
+      "tr": "这一理论需要更有力的实证支持。",
+      "level": "C1"
+    },
+    {
+      "w": "exacerbate",
+      "ipa": "/ɪɡˈzæsərˌbeɪt/",
+      "zh": "使恶化；加剧",
+      "cat": "社会与分析",
+      "ex": "Poor communication can exacerbate an already difficult situation.",
+      "tr": "沟通不畅可能使本已困难的局面进一步恶化。",
+      "level": "C1"
+    },
+    {
+      "w": "facilitate",
+      "ipa": "/fəˈsɪləˌteɪt/",
+      "zh": "促进；使更容易",
+      "cat": "工作与社会",
+      "ex": "The new platform is designed to facilitate collaboration across teams.",
+      "tr": "这个新平台旨在促进不同团队之间的协作。",
+      "level": "C1"
+    },
+    {
+      "w": "implication",
+      "ipa": "/ˌɪmpləˈkeɪʃən/",
+      "zh": "可能的影响；言外之意",
+      "cat": "分析与表达",
+      "ex": "We should consider the long-term implications of the decision.",
+      "tr": "我们应该考虑这一决定的长期影响。",
+      "level": "C1"
+    },
+    {
+      "w": "incentive",
+      "ipa": "/ɪnˈsentɪv/",
+      "zh": "激励；动机",
+      "cat": "经济与职场",
+      "ex": "A transparent promotion system can create an incentive to improve.",
+      "tr": "透明的晋升制度能够形成改进工作的激励。",
+      "level": "C1"
+    },
+    {
+      "w": "inherent",
+      "ipa": "/ɪnˈhɪrənt/",
+      "zh": "固有的；内在的",
+      "cat": "学术与表达",
+      "ex": "Every measurement method has inherent limitations.",
+      "tr": "每一种测量方法都有其固有局限。",
+      "level": "C1"
+    },
+    {
+      "w": "integrity",
+      "ipa": "/ɪnˈteɡrəti/",
+      "zh": "正直；诚信；完整性",
+      "cat": "职业伦理",
+      "ex": "Professional integrity requires people to report errors honestly.",
+      "tr": "职业诚信要求人们如实报告错误。",
+      "level": "C1"
+    },
+    {
+      "w": "mitigate",
+      "ipa": "/ˈmɪtəˌɡeɪt/",
+      "zh": "减轻；缓和",
+      "cat": "风险与治理",
+      "ex": "Regular backups can mitigate the damage caused by a cyberattack.",
+      "tr": "定期备份可以减轻网络攻击造成的损失。",
+      "level": "C1"
+    },
+    {
+      "w": "nuanced",
+      "ipa": "/ˈnuːɑːnst/",
+      "zh": "细致入微的；考虑周全的",
+      "cat": "表达与分析",
+      "ex": "The issue requires a nuanced discussion rather than a simple yes-or-no answer.",
+      "tr": "这个问题需要细致的讨论，而不是简单的是或否。",
+      "level": "C1"
+    },
+    {
+      "w": "obsolete",
+      "ipa": "/ˌɑːbsəˈliːt/",
+      "zh": "过时的；淘汰的",
+      "cat": "科技与社会",
+      "ex": "The organization replaced obsolete equipment with more secure systems.",
+      "tr": "该组织用更安全的系统替换了过时设备。",
+      "level": "C1"
+    },
+    {
+      "w": "paradigm",
+      "ipa": "/ˈperəˌdaɪm/",
+      "zh": "范式；思维模式",
+      "cat": "学术与科技",
+      "ex": "Cloud computing has changed the paradigm of software delivery.",
+      "tr": "云计算改变了软件交付的范式。",
+      "level": "C1"
+    },
+    {
+      "w": "preliminary",
+      "ipa": "/prɪˈlɪməˌneri/",
+      "zh": "初步的；预备的",
+      "cat": "研究与工作",
+      "ex": "The preliminary findings suggest that further testing is necessary.",
+      "tr": "初步发现表明，还需要进一步测试。",
+      "level": "C1"
+    },
+    {
+      "w": "scrutiny",
+      "ipa": "/ˈskruːtəni/",
+      "zh": "仔细审查；严格监督",
+      "cat": "治理与媒体",
+      "ex": "Public spending should be subject to independent scrutiny.",
+      "tr": "公共支出应接受独立审查。",
+      "level": "C1"
+    },
+    {
+      "w": "substantiate",
+      "ipa": "/səbˈstænʃiˌeɪt/",
+      "zh": "证实；为……提供证据",
+      "cat": "论证与研究",
+      "ex": "The journalist could not substantiate the allegation with documents.",
+      "tr": "记者无法用文件证实这项指控。",
+      "level": "C1"
+    },
+    {
+      "w": "viable",
+      "ipa": "/ˈvaɪəbəl/",
+      "zh": "可行的；能持续的",
+      "cat": "决策与商业",
+      "ex": "We need a financially viable plan that protects essential services.",
+      "tr": "我们需要一项既能保障基本服务、又具备财务可行性的计划。",
+      "level": "C1"
+    },
+    {
+      "w": "abate",
+      "ipa": "/əˈbeɪt/",
+      "zh": "减弱；减退",
+      "cat": "学术与新闻",
+      "ex": "The public concern did not abate after the official statement.",
+      "tr": "官方声明发布后，公众的担忧并未减弱。",
+      "level": "C2"
+    },
+    {
+      "w": "acquiesce",
+      "ipa": "/ˌækwiˈes/",
+      "zh": "勉强默许；默认接受",
+      "cat": "社会与表达",
+      "ex": "The board refused to acquiesce to pressure without reviewing the evidence.",
+      "tr": "董事会拒绝在未审查证据的情况下屈从压力。",
+      "level": "C2"
+    },
+    {
+      "w": "acrimonious",
+      "ipa": "/ˌækrəˈmoʊniəs/",
+      "zh": "尖刻的；充满敌意的",
+      "cat": "社会与关系",
+      "ex": "The negotiations became acrimonious after trust broke down.",
+      "tr": "信任破裂后，谈判变得充满敌意。",
+      "level": "C2"
+    },
+    {
+      "w": "alacrity",
+      "ipa": "/əˈlækrəti/",
+      "zh": "欣然；敏捷；积极主动",
+      "cat": "正式表达",
+      "ex": "She accepted the responsibility with unexpected alacrity.",
+      "tr": "她出乎意料地欣然接受了这项责任。",
+      "level": "C2"
+    },
+    {
+      "w": "anomalous",
+      "ipa": "/əˈnɑːmələs/",
+      "zh": "异常的；反常的",
+      "cat": "科学与分析",
+      "ex": "The researchers excluded an anomalous result and repeated the test.",
+      "tr": "研究人员排除了一个异常结果，并重复了测试。",
+      "level": "C2"
+    },
+    {
+      "w": "assuage",
+      "ipa": "/əˈsweɪdʒ/",
+      "zh": "缓和；减轻（担忧、痛苦）",
+      "cat": "沟通与社会",
+      "ex": "More detailed information may assuage residents' concerns.",
+      "tr": "更详细的信息或许能够缓解居民的担忧。",
+      "level": "C2"
+    },
+    {
+      "w": "capricious",
+      "ipa": "/kəˈprɪʃəs/",
+      "zh": "反复无常的；变化莫测的",
+      "cat": "正式表达",
+      "ex": "Investors are cautious when policy decisions appear capricious.",
+      "tr": "当政策决定显得反复无常时，投资者会保持谨慎。",
+      "level": "C2"
+    },
+    {
+      "w": "circumspect",
+      "ipa": "/ˈsɝːkəmˌspekt/",
+      "zh": "谨慎周全的",
+      "cat": "决策与表达",
+      "ex": "Given the uncertainty, the company adopted a circumspect strategy.",
+      "tr": "考虑到不确定性，该公司采取了谨慎周全的策略。",
+      "level": "C2"
+    },
+    {
+      "w": "cogent",
+      "ipa": "/ˈkoʊdʒənt/",
+      "zh": "有说服力的；论证严密的",
+      "cat": "学术与表达",
+      "ex": "Her report offers a cogent explanation of the failure.",
+      "tr": "她的报告对这次失败给出了严密而有说服力的解释。",
+      "level": "C2"
+    },
+    {
+      "w": "conundrum",
+      "ipa": "/kəˈnʌndrəm/",
+      "zh": "难题；棘手的问题",
+      "cat": "思维与表达",
+      "ex": "Policymakers face a conundrum: how to reduce costs without weakening services.",
+      "tr": "政策制定者面临一个难题：如何在不削弱服务的情况下降低成本。",
+      "level": "C2"
+    },
+    {
+      "w": "deleterious",
+      "ipa": "/ˌdeləˈtɪriəs/",
+      "zh": "有害的；造成损害的",
+      "cat": "学术与社会",
+      "ex": "Prolonged exposure to the chemical can have deleterious effects.",
+      "tr": "长期接触这种化学物质可能产生有害影响。",
+      "level": "C2"
+    },
+    {
+      "w": "ephemeral",
+      "ipa": "/ɪˈfemərəl/",
+      "zh": "短暂的；转瞬即逝的",
+      "cat": "学术与文化",
+      "ex": "Online attention can be ephemeral, while the consequences may last for years.",
+      "tr": "网络关注可能转瞬即逝，但其后果可能持续多年。",
+      "level": "C2"
+    },
+    {
+      "w": "equivocal",
+      "ipa": "/ɪˈkwɪvəkəl/",
+      "zh": "模棱两可的；含糊的",
+      "cat": "论证与表达",
+      "ex": "The witness gave an equivocal answer that raised further questions.",
+      "tr": "证人给出了一个模棱两可的回答，引发了更多疑问。",
+      "level": "C2"
+    },
+    {
+      "w": "fastidious",
+      "ipa": "/fæˈstɪdiəs/",
+      "zh": "一丝不苟的；挑剔的",
+      "cat": "工作与性格",
+      "ex": "The editor is fastidious about accuracy and consistency.",
+      "tr": "这位编辑对准确性和一致性一丝不苟。",
+      "level": "C2"
+    },
+    {
+      "w": "fortuitous",
+      "ipa": "/fɔːrˈtuːɪtəs/",
+      "zh": "偶然发生的；幸运的",
+      "cat": "正式表达",
+      "ex": "A fortuitous meeting led to a valuable research partnership.",
+      "tr": "一次偶然的会面促成了一项有价值的研究合作。",
+      "level": "C2"
+    },
+    {
+      "w": "idiosyncratic",
+      "ipa": "/ˌɪdiəˈsɪŋkrætɪk/",
+      "zh": "独特的；有个人特色的",
+      "cat": "文化与表达",
+      "ex": "His idiosyncratic writing style is easy to recognize.",
+      "tr": "他独特的写作风格很容易辨认。",
+      "level": "C2"
+    },
+    {
+      "w": "intransigent",
+      "ipa": "/ɪnˈtrænsɪdʒənt/",
+      "zh": "不妥协的；不让步的",
+      "cat": "社会与谈判",
+      "ex": "An intransigent position made a negotiated settlement impossible.",
+      "tr": "不肯让步的立场使协商解决变得不可能。",
+      "level": "C2"
+    },
+    {
+      "w": "magnanimous",
+      "ipa": "/mæɡˈnænəməs/",
+      "zh": "宽宏大量的；大度的",
+      "cat": "性格与关系",
+      "ex": "She was magnanimous in victory and praised her opponents.",
+      "tr": "她胜利后仍表现得宽宏大量，并称赞了对手。",
+      "level": "C2"
+    },
+    {
+      "w": "obfuscate",
+      "ipa": "/ˈɑːbfəˌskeɪt/",
+      "zh": "故意使复杂难懂；混淆",
+      "cat": "媒体与论证",
+      "ex": "Technical language should clarify the issue, not obfuscate it.",
+      "tr": "专业语言应该澄清问题，而不是故意把问题弄得晦涩难懂。",
+      "level": "C2"
+    },
+    {
+      "w": "perfunctory",
+      "ipa": "/pɚˈfʌŋktəri/",
+      "zh": "敷衍的；草草了事的",
+      "cat": "工作与表达",
+      "ex": "A perfunctory inspection is unlikely to identify serious defects.",
+      "tr": "敷衍的检查不太可能发现严重缺陷。",
+      "level": "C2"
+    },
+    {
+      "w": "recalcitrant",
+      "ipa": "/rɪˈkælsɪtrənt/",
+      "zh": "顽固不服从的；难以管束的",
+      "cat": "正式表达",
+      "ex": "The agency struggled to resolve a dispute with a recalcitrant contractor.",
+      "tr": "该机构难以解决与一名顽固承包商之间的争议。",
+      "level": "C2"
+    },
+    {
+      "w": "salient",
+      "ipa": "/ˈseɪliənt/",
+      "zh": "最重要的；显著的",
+      "cat": "分析与表达",
+      "ex": "The report highlights the salient differences between the two proposals.",
+      "tr": "报告突出了两项提案之间最显著的差异。",
+      "level": "C2"
+    },
+    {
+      "w": "tenuous",
+      "ipa": "/ˈtenjuəs/",
+      "zh": "脆弱的；牵强的；微弱的",
+      "cat": "论证与分析",
+      "ex": "The conclusion rests on a tenuous connection between two events.",
+      "tr": "这一结论建立在两个事件之间牵强的联系之上。",
+      "level": "C2"
     }
   ]
 }
