@@ -1011,6 +1011,148 @@
           "explanation": "Complaint numbers need context, including access, excluded cases, data collection, and outcomes."
         }
       ]
+    },
+    {
+      "id": "en-c1-workplace-clarification",
+      "title": "Clarifying a project delay professionally",
+      "category": "Workplace communication",
+      "level": "C1",
+      "goal": "Explain a delay without sounding defensive, clarify the cause, propose a realistic recovery plan, and confirm responsibilities.",
+      "roles": {
+        "A": "Project Lead",
+        "B": "Client"
+      },
+      "phrases": [
+        "To give you a clear picture…",
+        "The main bottleneck is…",
+        "I don't want to overpromise.",
+        "Would that revised timeline work for you?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Thanks for making time. I wanted to give you a clear picture of where the project stands.",
+          "zh": "感谢你抽出时间。我想清楚说明一下项目目前的进展。"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. We were expecting the testing phase to begin this week. Is that still realistic?",
+          "zh": "当然。我们原本预计本周开始测试阶段。现在看来仍然可行吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Not quite. We found an issue during integration, and resolving it properly is taking longer than anticipated.",
+          "zh": "不完全是。我们在集成过程中发现了一个问题，要妥善解决它比预期花费更多时间。"
+        },
+        {
+          "speaker": "B",
+          "text": "Can you explain whether this affects the overall delivery date?",
+          "zh": "你能解释一下这是否会影响最终交付日期吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "It may affect it by a few days. I don't want to overpromise, so we're validating the fix before confirming a new date.",
+          "zh": "可能会推迟几天。我不想做出过度承诺，因此我们会先验证修复方案，再确认新的日期。"
+        },
+        {
+          "speaker": "B",
+          "text": "What can be done in the meantime to keep things moving?",
+          "zh": "与此同时，可以做些什么来保持项目推进？"
+        },
+        {
+          "speaker": "A",
+          "text": "We can continue preparing the test cases and documentation in parallel. I'll send you an updated schedule by tomorrow afternoon.",
+          "zh": "我们可以并行准备测试用例和文档。我会在明天下午之前把更新后的时间表发给你。"
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds reasonable. Please flag any further risks as soon as they come up.",
+          "zh": "听起来合理。如果出现其他风险，请尽早告知。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why does the project lead avoid confirming a new delivery date immediately?",
+          "options": [
+            "The client has cancelled the project.",
+            "The fix is still being validated.",
+            "The team has not started any work."
+          ],
+          "answerIndex": 1,
+          "explanation": "The project lead wants to validate the fix before making a reliable commitment."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-evaluating-evidence",
+      "title": "Discussing the strength of evidence",
+      "category": "Research and critical thinking",
+      "level": "C2",
+      "goal": "Use precise language to distinguish verified facts, plausible interpretations, and unresolved questions.",
+      "roles": {
+        "A": "Analyst",
+        "B": "Editor"
+      },
+      "phrases": [
+        "That interpretation is plausible, but not conclusive.",
+        "We should distinguish correlation from causation.",
+        "The available evidence does not warrant that claim.",
+        "Let's be explicit about the limitations."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The new figures are consistent with our initial hypothesis, although they do not establish it conclusively.",
+          "zh": "新数据与我们最初的假设一致，但尚不足以确凿地证明这一假设。"
+        },
+        {
+          "speaker": "B",
+          "text": "Would it be fair to say that the policy caused the improvement?",
+          "zh": "我们能否公平地说，这项政策导致了改善？"
+        },
+        {
+          "speaker": "A",
+          "text": "I would avoid that wording. The improvement coincided with the policy, but other factors may also have contributed.",
+          "zh": "我会避免这种措辞。改善与政策实施同时发生，但其他因素也可能发挥了作用。"
+        },
+        {
+          "speaker": "B",
+          "text": "So the causal link remains uncertain?",
+          "zh": "所以因果联系仍然不确定？"
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly. The interpretation is plausible, but we need a stronger comparison and a longer observation period.",
+          "zh": "正是如此。这种解释看似合理，但我们需要更有力的对照以及更长的观察期。"
+        },
+        {
+          "speaker": "B",
+          "text": "Should we remove the conclusion altogether?",
+          "zh": "我们是否应该完全删除这个结论？"
+        },
+        {
+          "speaker": "A",
+          "text": "Not necessarily. We can retain it as a qualified finding and state clearly what the data can and cannot demonstrate.",
+          "zh": "不一定。我们可以将其保留为有限定条件的研究发现，并明确说明数据能够和不能证明什么。"
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed. Let's make the limitations visible rather than burying them in a footnote.",
+          "zh": "同意。我们应该清楚呈现研究局限，而不是把它们藏在脚注里。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the analyst's main concern?",
+          "options": [
+            "That the figures are inaccurate in every respect.",
+            "That a correlation is being described as proven causation.",
+            "That the report contains too many footnotes."
+          ],
+          "answerIndex": 1,
+          "explanation": "The analyst stresses that the observed correlation does not by itself establish causation."
+        }
+      ]
     }
   ]
 }
