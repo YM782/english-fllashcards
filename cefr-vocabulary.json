@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 466,
+    "count": 481,
     "levels": {
-      "A1": 74,
-      "A2": 92,
-      "B1": 300
+      "A1": 78,
+      "A2": 100,
+      "B1": 303
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
     "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
@@ -4206,6 +4206,141 @@
       "ex": "The total comes to fifteen dollars.",
       "tr": "总金额是15美元。",
       "level": "A1"
+    },
+    {
+      "w": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "zh": "尤其；特别",
+      "cat": "日常交流",
+      "ex": "I like this café, especially its coffee.",
+      "tr": "我喜欢这家咖啡馆，尤其喜欢它的咖啡。",
+      "level": "A2"
+    },
+    {
+      "w": "prefer",
+      "ipa": "/prɪˈfɝː/",
+      "zh": "更喜欢；宁愿",
+      "cat": "日常交流",
+      "ex": "I prefer tea to coffee.",
+      "tr": "比起咖啡，我更喜欢茶。",
+      "level": "A2"
+    },
+    {
+      "w": "probably not",
+      "ipa": "/ˈprɑː.bə.bli nɑːt/",
+      "zh": "可能不；大概不会",
+      "cat": "日常交流",
+      "ex": "Probably not. I have work tomorrow.",
+      "tr": "可能不行，我明天要上班。",
+      "level": "A2"
+    },
+    {
+      "w": "by the way",
+      "ipa": "/baɪ ðə ˈweɪ/",
+      "zh": "顺便说一下",
+      "cat": "日常交流",
+      "ex": "By the way, where do you live?",
+      "tr": "顺便问一下，你住在哪里？",
+      "level": "A1"
+    },
+    {
+      "w": "no problem",
+      "ipa": "/noʊ ˈprɑː.bləm/",
+      "zh": "没问题；不客气",
+      "cat": "日常交流",
+      "ex": "No problem. I can help you.",
+      "tr": "没问题，我可以帮你。",
+      "level": "A1"
+    },
+    {
+      "w": "sounds good",
+      "ipa": "/saʊndz ɡʊd/",
+      "zh": "听起来不错",
+      "cat": "日常交流",
+      "ex": "Sounds good. What time should we meet?",
+      "tr": "听起来不错。我们几点见面？",
+      "level": "A1"
+    },
+    {
+      "w": "make sure",
+      "ipa": "/meɪk ʃʊr/",
+      "zh": "确保；确认",
+      "cat": "日常交流",
+      "ex": "Make sure you bring your ID.",
+      "tr": "记得带上你的身份证件。",
+      "level": "A2"
+    },
+    {
+      "w": "take care",
+      "ipa": "/teɪk ker/",
+      "zh": "保重；照顾好自己",
+      "cat": "日常交流",
+      "ex": "Take care, and see you soon.",
+      "tr": "保重，回头见。",
+      "level": "A1"
+    },
+    {
+      "w": "figure out",
+      "ipa": "/ˈfɪɡ.jɚ aʊt/",
+      "zh": "弄明白；想出办法",
+      "cat": "日常交流",
+      "ex": "I'm trying to figure out the problem.",
+      "tr": "我正在想办法弄清楚这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "zh": "取；接；顺路买",
+      "cat": "日常生活",
+      "ex": "Can you pick me up at the station?",
+      "tr": "你能到车站接我吗？",
+      "level": "A2"
+    },
+    {
+      "w": "drop off",
+      "ipa": "/drɑːp ɔːf/",
+      "zh": "送到；顺路放下",
+      "cat": "交通出行",
+      "ex": "I'll drop you off near the entrance.",
+      "tr": "我会把你送到入口附近。",
+      "level": "B1"
+    },
+    {
+      "w": "be in a hurry",
+      "ipa": "/bi ɪn ə ˈhɝː.i/",
+      "zh": "赶时间",
+      "cat": "日常交流",
+      "ex": "Sorry, I'm in a hurry.",
+      "tr": "抱歉，我赶时间。",
+      "level": "A2"
+    },
+    {
+      "w": "give me a hand",
+      "ipa": "/ɡɪv mi ə hænd/",
+      "zh": "帮我一下",
+      "cat": "日常交流",
+      "ex": "Could you give me a hand with this?",
+      "tr": "你能帮我处理一下这个吗？",
+      "level": "A2"
+    },
+    {
+      "w": "what do you mean",
+      "ipa": "/wʌt də ju ˈmiːn/",
+      "zh": "你是什么意思",
+      "cat": "日常交流",
+      "ex": "What do you mean by that?",
+      "tr": "你那句话是什么意思？",
+      "level": "A2"
+    },
+    {
+      "w": "as soon as possible",
+      "ipa": "/əz suːn əz ˈpɑː.sə.bəl/",
+      "zh": "尽快",
+      "cat": "日常交流",
+      "ex": "Please call me as soon as possible.",
+      "tr": "请尽快给我打电话。",
+      "level": "B1"
     }
   ]
 }
