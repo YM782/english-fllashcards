@@ -4981,6 +4981,547 @@
         }
       ],
       "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-b2-001",
+      "category": "表达让步",
+      "level": "B2",
+      "pattern": "Although… , …",
+      "template": "Although {0}, we decided to continue.",
+      "translationTemplate": "虽然{0}，我们还是决定继续。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "the deadline was tight",
+              "zh": "期限很紧"
+            },
+            {
+              "text": "tha daadlana was taght",
+              "zh": "期限很紧"
+            },
+            {
+              "text": "the deadline was tight in practice",
+              "zh": "期限很紧（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the evidence was incomplete",
+              "zh": "证据不完整"
+            },
+            {
+              "text": "tha avadanca was ancamplata",
+              "zh": "证据不完整"
+            },
+            {
+              "text": "the evidence was incomplete in practice",
+              "zh": "证据不完整（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the plan was expensive",
+              "zh": "计划成本很高"
+            },
+            {
+              "text": "tha plan was axpansava",
+              "zh": "计划成本很高"
+            },
+            {
+              "text": "the plan was expensive in practice",
+              "zh": "计划成本很高（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-b2-002",
+      "category": "澄清观点",
+      "level": "B2",
+      "pattern": "What I mean is…",
+      "template": "What I mean is that {0}.",
+      "translationTemplate": "我的意思是{0}。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "we need more reliable data",
+              "zh": "我们需要更可靠的数据"
+            },
+            {
+              "text": "wa naad mara ralaabla data",
+              "zh": "我们需要更可靠的数据"
+            },
+            {
+              "text": "we need more reliable data in practice",
+              "zh": "我们需要更可靠的数据（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the schedule may have to change",
+              "zh": "日程可能需要调整"
+            },
+            {
+              "text": "tha schadala may hava ta changa",
+              "zh": "日程可能需要调整"
+            },
+            {
+              "text": "the schedule may have to change in practice",
+              "zh": "日程可能需要调整（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the result is not conclusive",
+              "zh": "结果还不能定论"
+            },
+            {
+              "text": "tha rasalt as nat canclasava",
+              "zh": "结果还不能定论"
+            },
+            {
+              "text": "the result is not conclusive in practice",
+              "zh": "结果还不能定论（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-b2-003",
+      "category": "提出条件",
+      "level": "B2",
+      "pattern": "Provided that…",
+      "template": "We can proceed, provided that {0}.",
+      "translationTemplate": "只要{0}，我们就可以继续。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "everyone agrees",
+              "zh": "所有人都同意"
+            },
+            {
+              "text": "avaryana agraas",
+              "zh": "所有人都同意"
+            },
+            {
+              "text": "everyone agrees in practice",
+              "zh": "所有人都同意（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the system passes the test",
+              "zh": "系统通过测试"
+            },
+            {
+              "text": "tha systam passas tha tast",
+              "zh": "系统通过测试"
+            },
+            {
+              "text": "the system passes the test in practice",
+              "zh": "系统通过测试（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the budget is approved",
+              "zh": "预算获批"
+            },
+            {
+              "text": "tha badgat as appravad",
+              "zh": "预算获批"
+            },
+            {
+              "text": "the budget is approved in practice",
+              "zh": "预算获批（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c1-001",
+      "category": "审慎表达",
+      "level": "C1",
+      "pattern": "It would appear that…",
+      "template": "It would appear that {0}.",
+      "translationTemplate": "目前看来，{0}。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "the policy has had a limited effect",
+              "zh": "这项政策的效果有限"
+            },
+            {
+              "text": "tha palacy has had a lamatad affact",
+              "zh": "这项政策的效果有限"
+            },
+            {
+              "text": "the policy has had a limited effect in practice",
+              "zh": "这项政策的效果有限（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the figures were misinterpreted",
+              "zh": "这些数据被误读了"
+            },
+            {
+              "text": "tha fagaras wara masantarpratad",
+              "zh": "这些数据被误读了"
+            },
+            {
+              "text": "the figures were misinterpreted in practice",
+              "zh": "这些数据被误读了（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "further research is required",
+              "zh": "还需要进一步研究"
+            },
+            {
+              "text": "farthar rasaarch as raqaarad",
+              "zh": "还需要进一步研究"
+            },
+            {
+              "text": "further research is required in practice",
+              "zh": "还需要进一步研究（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c1-002",
+      "category": "论证与证据",
+      "level": "C1",
+      "pattern": "There is little evidence to suggest…",
+      "template": "There is little evidence to suggest that {0}.",
+      "translationTemplate": "几乎没有证据表明{0}。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "the measure will work",
+              "zh": "这项措施会奏效"
+            },
+            {
+              "text": "tha maasara wall wark",
+              "zh": "这项措施会奏效"
+            },
+            {
+              "text": "the measure will work in practice",
+              "zh": "这项措施会奏效（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the two events are connected",
+              "zh": "这两个事件有关联"
+            },
+            {
+              "text": "tha twa avants ara cannactad",
+              "zh": "这两个事件有关联"
+            },
+            {
+              "text": "the two events are connected in practice",
+              "zh": "这两个事件有关联（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the risk has disappeared",
+              "zh": "风险已经消失"
+            },
+            {
+              "text": "tha rask has dasappaarad",
+              "zh": "风险已经消失"
+            },
+            {
+              "text": "the risk has disappeared in practice",
+              "zh": "风险已经消失（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c1-003",
+      "category": "承认复杂性",
+      "level": "C1",
+      "pattern": "The issue is more complex than…",
+      "template": "The issue is more complex than {0}.",
+      "translationTemplate": "这个问题比{0}更复杂。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "it might initially seem",
+              "zh": "最初看起来的情况"
+            },
+            {
+              "text": "at maght anataally saam",
+              "zh": "最初看起来的情况"
+            },
+            {
+              "text": "it might initially seem in practice",
+              "zh": "最初看起来的情况（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "a simple comparison suggests",
+              "zh": "简单比较所显示的情况"
+            },
+            {
+              "text": "a sampla camparasan saggasts",
+              "zh": "简单比较所显示的情况"
+            },
+            {
+              "text": "a simple comparison suggests in practice",
+              "zh": "简单比较所显示的情况（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the headline implies",
+              "zh": "标题所暗示的情况"
+            },
+            {
+              "text": "tha haadlana amplaas",
+              "zh": "标题所暗示的情况"
+            },
+            {
+              "text": "the headline implies in practice",
+              "zh": "标题所暗示的情况（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c2-001",
+      "category": "强调重点",
+      "level": "C2",
+      "pattern": "What matters is not… but…",
+      "template": "What matters is not {0}, but {1}.",
+      "translationTemplate": "重要的不是{0}，而是{1}。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "the speed",
+              "zh": "速度"
+            },
+            {
+              "text": "tha spaad",
+              "zh": "速度"
+            },
+            {
+              "text": "the speed in practice",
+              "zh": "速度（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the quality of the outcome",
+              "zh": "结果的质量"
+            },
+            {
+              "text": "tha qaalaty af tha aatcama",
+              "zh": "结果的质量"
+            },
+            {
+              "text": "the quality of the outcome in practice",
+              "zh": "结果的质量（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c2-002",
+      "category": "高级让步",
+      "level": "C2",
+      "pattern": "Difficult though it may be…",
+      "template": "Difficult though it may be, {0}.",
+      "translationTemplate": "尽管这可能很困难，{0}。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "we must address the underlying problem",
+              "zh": "我们仍必须解决根本问题"
+            },
+            {
+              "text": "wa mast addrass tha andarlyang prablam",
+              "zh": "我们仍必须解决根本问题"
+            },
+            {
+              "text": "we must address the underlying problem in practice",
+              "zh": "我们仍必须解决根本问题（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the evidence should be made public",
+              "zh": "证据仍应公开"
+            },
+            {
+              "text": "tha avadanca shaald ba mada pablac",
+              "zh": "证据仍应公开"
+            },
+            {
+              "text": "the evidence should be made public in practice",
+              "zh": "证据仍应公开（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the decision needs to be explained",
+              "zh": "仍需要解释这一决定"
+            },
+            {
+              "text": "tha dacasaan naads ta ba axplaanad",
+              "zh": "仍需要解释这一决定"
+            },
+            {
+              "text": "the decision needs to be explained in practice",
+              "zh": "仍需要解释这一决定（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
+    },
+    {
+      "id": "en-c2-003",
+      "category": "严谨限定",
+      "level": "C2",
+      "pattern": "To the extent that…",
+      "template": "To the extent that {0}, the conclusion remains valid.",
+      "translationTemplate": "在{0}的范围内，这个结论仍然成立。",
+      "slots": [
+        {
+          "name": "替换内容 1",
+          "options": [
+            {
+              "text": "the assumptions hold",
+              "zh": "这些假设成立"
+            },
+            {
+              "text": "tha assamptaans hald",
+              "zh": "这些假设成立"
+            },
+            {
+              "text": "the assumptions hold in practice",
+              "zh": "这些假设成立（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 2",
+          "options": [
+            {
+              "text": "the data is independently verified",
+              "zh": "数据经过独立核实"
+            },
+            {
+              "text": "tha data as andapandantly varafaad",
+              "zh": "数据经过独立核实"
+            },
+            {
+              "text": "the data is independently verified in practice",
+              "zh": "数据经过独立核实（在实际中）"
+            }
+          ]
+        },
+        {
+          "name": "替换内容 3",
+          "options": [
+            {
+              "text": "the method is applied consistently",
+              "zh": "方法得到一致应用"
+            },
+            {
+              "text": "tha mathad as applaad cansastantly",
+              "zh": "方法得到一致应用"
+            },
+            {
+              "text": "the method is applied consistently in practice",
+              "zh": "方法得到一致应用（在实际中）"
+            }
+          ]
+        }
+      ],
+      "note": "先用中文提示独立表达，再选择词块。注意语气、逻辑关系和正式程度。"
     }
   ]
 }
