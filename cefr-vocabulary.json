@@ -3,10 +3,10 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 450,
+    "count": 455,
     "levels": {
       "A1": 70,
-      "A2": 80,
+      "A2": 85,
       "B1": 300
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
@@ -4061,6 +4061,51 @@
       "cat": "思维表达",
       "ex": "I remember your name.",
       "tr": "我记得你的名字。",
+      "level": "A2"
+    },
+    {
+      "w": "bottle of",
+      "ipa": "/ˈbɑːtəl əv/",
+      "zh": "一瓶（……）",
+      "cat": "超市购物与数量单位",
+      "ex": "Could I have a bottle of water, please?",
+      "tr": "请给我一瓶水，好吗？",
+      "level": "A2"
+    },
+    {
+      "w": "carton",
+      "ipa": "/ˈkɑːrtən/",
+      "zh": "纸盒；盒装容器",
+      "cat": "超市购物与数量单位",
+      "ex": "I need a carton of milk.",
+      "tr": "我需要一盒牛奶。",
+      "level": "A2"
+    },
+    {
+      "w": "loaf of",
+      "ipa": "/ˈloʊf əv/",
+      "zh": "一条（面包等）",
+      "cat": "超市购物与数量单位",
+      "ex": "Please get a loaf of bread.",
+      "tr": "请买一条面包。",
+      "level": "A2"
+    },
+    {
+      "w": "dozen",
+      "ipa": "/ˈdʌzən/",
+      "zh": "一打；十二个",
+      "cat": "超市购物与数量单位",
+      "ex": "A dozen eggs costs less here.",
+      "tr": "这里一打鸡蛋更便宜。",
+      "level": "A2"
+    },
+    {
+      "w": "pound",
+      "ipa": "/paʊnd/",
+      "zh": "磅（重量单位）",
+      "cat": "超市购物与数量单位",
+      "ex": "I'd like a pound of apples, please.",
+      "tr": "我想买一磅苹果。",
       "level": "A2"
     }
   ]
