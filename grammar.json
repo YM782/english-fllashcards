@@ -1982,6 +1982,121 @@
           "explanation": "enough 放在不可数名词 time 前，表示时间充足。"
         }
       ]
+    },
+    {
+      "id": "en-b2-reported-speech",
+      "level": "B2",
+      "title": "间接引语：转述他人的话",
+      "formation": "主句动词 + (that) + 从句；必要时调整时态、代词和时间表达",
+      "explanation": "用来转述别人说过的话。若引述动词为过去时，常发生时态后移，但普遍事实或仍然成立的内容不一定后移。",
+      "mistake": "不要机械地把所有时态都后移；要结合说话时间和事实是否仍然成立。",
+      "example": "The manager said that the server had been restarted.",
+      "reading": "",
+      "translation": "经理说服务器已经重新启动。",
+      "questions": [
+        {
+          "prompt": "She said she ___ busy that day.",
+          "options": [
+            "was",
+            "is being",
+            "has be"
+          ],
+          "answer": 0,
+          "explanation": "过去转述中，am/is 常后移为 was。"
+        }
+      ]
+    },
+    {
+      "id": "en-b2-relative-clauses",
+      "level": "B2",
+      "title": "非限定性定语从句：补充说明",
+      "formation": "名词 + , which / who / whose + 从句",
+      "explanation": "用逗号隔开，补充背景信息；删除从句通常不会改变主句核心指代。",
+      "mistake": "非限定性定语从句通常不能用 that 引导。",
+      "example": "The update, which was released yesterday, fixes several security issues.",
+      "reading": "",
+      "translation": "昨天发布的这次更新修复了几个安全问题。",
+      "questions": [
+        {
+          "prompt": "The engineer, ___ designed the system, will explain it.",
+          "options": [
+            "who",
+            "that",
+            "what"
+          ],
+          "answer": 0,
+          "explanation": "非限定性定语从句修饰人，用 who。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-inversion-not-only",
+      "level": "C1",
+      "title": "部分倒装：Not only… but also…",
+      "formation": "Not only + 助动词 / be + 主语 + 动词…, but (also) + 正常语序",
+      "explanation": "Not only 放在句首强调附加信息时，前半句使用部分倒装。",
+      "mistake": "只有 Not only 置于句首时才倒装；放在句中时通常不倒装。",
+      "example": "Not only did the team identify the vulnerability, but it also developed a reliable fix.",
+      "reading": "",
+      "translation": "团队不仅发现了这个漏洞，还开发出了可靠的修复方案。",
+      "questions": [
+        {
+          "prompt": "Not only ___ the issue, but they also documented it.",
+          "options": [
+            "did they resolve",
+            "they resolved",
+            "they did resolved"
+          ],
+          "answer": 0,
+          "explanation": "Not only 置于句首，助动词 did 提前。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-concession-whereas",
+      "level": "C1",
+      "title": "对照让步：whereas / while / albeit",
+      "formation": "分句 + whereas / while + 分句；albeit + 形容词／副词／短语",
+      "explanation": "用于精确呈现差异或让步，使论述更有层次。whereas 常突出对照；albeit 较正式，表示尽管如此。",
+      "mistake": "whereas 不等于 because；它表达对比而非原因。",
+      "example": "The first option is cheaper, whereas the second is considerably more reliable.",
+      "reading": "",
+      "translation": "第一种方案更便宜，而第二种方案可靠得多。",
+      "questions": [
+        {
+          "prompt": "The tool is powerful, ___ it requires considerable expertise.",
+          "options": [
+            "whereas",
+            "because of",
+            "despite of"
+          ],
+          "answer": 0,
+          "explanation": "whereas 可连接两个对照分句。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-hedging",
+      "level": "C2",
+      "title": "审慎限定判断：would appear to / insofar as",
+      "formation": "主语 + would appear to + 动词；insofar as + 从句",
+      "explanation": "在证据不完整时限定结论范围，避免把推测写成确定事实。",
+      "mistake": "限定语不是含糊其辞；应明确指出证据支持到什么程度。",
+      "example": "The findings would appear to support the policy, insofar as its effects can be measured reliably.",
+      "reading": "",
+      "translation": "就其影响能够被可靠衡量的范围而言，这些发现似乎支持该政策。",
+      "questions": [
+        {
+          "prompt": "Choose the most cautious academic wording.",
+          "options": [
+            "The results would appear to suggest a link.",
+            "The results prove everything.",
+            "There is absolutely no uncertainty."
+          ],
+          "answer": 0,
+          "explanation": "would appear to suggest 是审慎表达，不把相关性夸大为确定结论。"
+        }
+      ]
     }
   ]
 }
