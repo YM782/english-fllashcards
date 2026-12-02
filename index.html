@@ -39,12 +39,12 @@
  <p>美式 IPA、中文释义和例句。优先查找可授权的真人录音；没有真人录音时，默认使用设备的美式英语合成语音。你也可以手动开启「仅真人录音」。学习进度保存在当前浏览器。</p>
  <div class="stats"><div class="stat"><b id="total">0</b><span>总卡片</span></div><div class="stat"><b id="mastered">0</b><span>已掌握</span></div><div class="stat"><b id="favorites">0</b><span>已收藏</span></div></div>
 <a class="game-launch" href="./game.html">🎮 开始英语闯关 <small>中文提示 · 英文拼句 · 逐关解锁 →</small></a>
-<a class="game-launch academy-launch" href="./academy.html">📚 英语学习学院 <small>Pre-A1–B1 · 听力 · 拼写 · 组句 · 错题复习 →</small></a>
-<a class="game-launch academy-launch" href="./reading.html">📖 B1 阅读训练 <small>原创短文 · 阅读理解 · 美式朗读 →</small></a>
+<a class="game-launch academy-launch" href="./academy.html">📚 英语学习学院 <small>Pre-A1–C2 · 听力 · 拼写 · 组句 · 错题复习 →</small></a>
+<a class="game-launch academy-launch" href="./reading.html">📖 B1–C2 阅读训练 <small>原创短文 · 阅读理解 · 美式朗读 →</small></a>
 
 <a class="game-launch academy-launch" href="./grammar.html">语法学习与练习 <small>句型 · 易错点 · 间隔复习</small></a>
-<a class="game-launch academy-launch" href="./sentence-practice.html">高频句型组合训练 <small>100 个交流框架 · 中文提示 · 替换词块 · 美式朗读 →</small></a>
-<a class="game-launch academy-launch" href="./dialogue-practice.html">真实场景角色对话 <small>10 个完整场景 · 角色扮演 · 听力与口语 →</small></a>
+<a class="game-launch academy-launch" href="./sentence-practice.html">高频句型组合训练 <small>109 个交流框架 · 中文提示 · 替换词块 · 美式朗读 →</small></a>
+<a class="game-launch academy-launch" href="./dialogue-practice.html">真实场景角色对话 <small>13 个完整场景 · 角色扮演 · 听力与口语 →</small></a>
 </header>
 <div class="toolbar">
  <div class="field search"><label for="search">搜索单词、中文或例句</label><input id="search" type="search" placeholder="例如：freedom、责任、menu" autocomplete="off" /></div>
@@ -53,7 +53,7 @@
  <div class="actions"><button class="btn primary" id="playAll" type="button">▶ 顺序朗读</button><button class="btn" id="shuffle" type="button">⇄ 打乱</button></div>
  <label class="human-option" for="humanOnly"><input type="checkbox" id="humanOnly" />仅真人录音（没有可用录音时不播放合成音）</label>
 </div>
-<div class="levelbar"><label for="levelFilter">CEFR 词汇等级</label><select id="levelFilter"><option value="B1之前">B1 之前 · A1 + A2</option><option value="A1">A1 · 初级</option><option value="A2">A2 · 初级进阶</option><option value="B1">B1 · 中级入门</option><option value="全部">全部词汇（含拓展词）</option><option value="拓展词">B2 及以上 / 未分级拓展词</option><option value="自定义">我的自定义词汇</option></select><span class="level-summary" id="levelSummary">正在加载 A1–B1 词汇…</span></div>
+<div class="levelbar"><label for="levelFilter">CEFR 词汇等级</label><select id="levelFilter"><option value="B1之前">B1 之前 · A1 + A2</option><option value="A1">A1 · 初级</option><option value="A2">A2 · 初级进阶</option><option value="B1">B1 · 中级入门</option><option value="B2">B2 · 中高级</option><option value="C1">C1 · 高级</option><option value="C2">C2 · 精通级</option><option value="全部">全部词汇（含拓展词）</option><option value="拓展词">未分级拓展词</option><option value="自定义">我的自定义词汇</option></select><span class="level-summary" id="levelSummary">正在加载 A1–C2 词汇…</span></div>
 <div class="subbar"><div class="filters" id="filters"></div><div class="note" id="count"></div></div>
 <main class="grid" id="cards" aria-live="polite"></main>
 <section class="panel">
@@ -132,22 +132,22 @@ function cambridgeUrl(w){const word=String(w||'').trim().toLowerCase();return /^
 function esc(s){return String(s||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
 function extraMarkup(x){const rows=[];if(x.pos)rows.push('<div class="extra-row"><b>词性：</b>'+esc(x.pos)+'</div>');if(x.col?.length)rows.push('<div class="extra-row"><b>常用搭配：</b>'+x.col.map(esc).join('；')+'</div>');if(x.fam?.length)rows.push('<div class="extra-row"><b>词族：</b>'+x.fam.map(esc).join('；')+'</div>');if(x.syn?.length)rows.push('<div class="extra-row"><b>近义词：</b>'+x.syn.map(esc).join('；')+'</div>');if(x.ant?.length)rows.push('<div class="extra-row"><b>反义词：</b>'+x.ant.map(esc).join('；')+'</div>');if(x.tip)rows.push('<div class="extra-row"><b>用法提示：</b>'+esc(x.tip)+'</div>');if(x.ex2)rows.push('<div class="extra-row"><b>扩展例句：</b>'+esc(x.ex2)+(x.tr2?' · '+esc(x.tr2):'')+'</div>');if(x.note)rows.push('<div class="extra-row"><b>特别提醒：</b>'+esc(x.note)+'</div>');return rows.length?'<details class="extra-details"><summary>词族、搭配与用法扩展</summary>'+rows.join('')+'</details>':''}
 
-function filtered(){let items=all().filter(x=>{let id=idOf(x);let match=state.filter==='全部'||x.cat===state.filter||(state.filter==='收藏'&&state.favorites[id])||(state.filter==='未掌握'&&!state.mastered[id]);let level=x.level||'未分级';let levelMatch=state.levelFilter==='全部'||(state.levelFilter==='B1之前'&&['A1','A2'].includes(level))||(state.levelFilter==='拓展词'&&!['A1','A2','B1','自定义'].includes(level))||state.levelFilter===level;let q=state.search.toLowerCase().trim();return match&&levelMatch&&(!q||[x.w,x.zh,x.ipa,x.ex,x.tr,x.tip,(x.col||[]).join(' ')].join(' ').toLowerCase().includes(q))});if(state.shuffle)items.sort((a,b)=>shuffleRank(idOf(a))-shuffleRank(idOf(b)));return items}
+function filtered(){let items=all().filter(x=>{let id=idOf(x);let match=state.filter==='全部'||x.cat===state.filter||(state.filter==='收藏'&&state.favorites[id])||(state.filter==='未掌握'&&!state.mastered[id]);let level=x.level||'未分级';let levelMatch=state.levelFilter==='全部'||(state.levelFilter==='B1之前'&&['A1','A2'].includes(level))||(state.levelFilter==='拓展词'&&!['A1','A2','B1','B2','C1','C2','自定义'].includes(level))||state.levelFilter===level;let q=state.search.toLowerCase().trim();return match&&levelMatch&&(!q||[x.w,x.zh,x.ipa,x.ex,x.tr,x.tip,(x.col||[]).join(' ')].join(' ').toLowerCase().includes(q))});if(state.shuffle)items.sort((a,b)=>shuffleRank(idOf(a))-shuffleRank(idOf(b)));return items}
 
 const shuffleMap=new Map();function shuffleRank(id){if(!shuffleMap.has(id))shuffleMap.set(id,Math.random());return shuffleMap.get(id)}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').classList.remove('show'),2300)}
 function render(){const items=all();$('total').textContent=items.length;$('mastered').textContent=items.filter(x=>state.mastered[idOf(x)]).length;$('favorites').textContent=items.filter(x=>state.favorites[idOf(x)]).length;
  const categories=['全部',...Array.from(new Set(items.map(x=>x.cat).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'zh-CN')),'收藏','未掌握'];$('filters').innerHTML=categories.map(c=>`<button class="chip ${state.filter===c?'active':''}" type="button" data-filter="${esc(c)}">${esc(c)}</button>`).join('');
- $('levelFilter').value=state.levelFilter;const a1=items.filter(x=>x.level==='A1').length,a2=items.filter(x=>x.level==='A2').length,b1=items.filter(x=>x.level==='B1').length;$('levelSummary').textContent=cefrLoading?'正在加载 A1–B1 词汇…':'A1 '+a1+' 词 · A2 '+a2+' 词 · B1 '+b1+' 词 · 核心 '+(a1+a2+b1)+' 词';
+ $('levelFilter').value=state.levelFilter;const a1=items.filter(x=>x.level==='A1').length,a2=items.filter(x=>x.level==='A2').length,b1=items.filter(x=>x.level==='B1').length,b2=items.filter(x=>x.level==='B2').length,c1=items.filter(x=>x.level==='C1').length,c2=items.filter(x=>x.level==='C2').length;$('levelSummary').textContent=cefrLoading?'正在加载 A1–C2 词汇…':'A1 '+a1+' · A2 '+a2+' · B1 '+b1+' · B2 '+b2+' · C1 '+c1+' · C2 '+c2+' · 共 '+(a1+a2+b1+b2+c1+c2)+' 个分级词条';
  const shown=filtered();$('count').textContent=`显示 ${shown.length} / ${items.length} 张卡片`;
- $('cards').innerHTML=cefrLoading?'<div class="empty">正在加载 A1–B1 词汇库…</div>':shown.length?shown.map(x=>{let id=idOf(x),fav=!!state.favorites[id],done=!!state.mastered[id];return `<article class="card" data-id="${esc(id)}"><div class="card-top"><div><div class="word">${esc(x.w)}</div><div class="ipa">${esc(x.ipa||'（尚未填写音标）')}</div><div class="meaning">${esc(x.zh)}</div><div class="word-tags"><span class="level-badge ${x.level==='A2'?'a2':x.level==='B1'?'b1':''}">${esc(x.level||'未分级')}</span><span class="category">${esc(x.cat||'综合')}</span></div></div><button type="button" class="star ${fav?'on':''}" data-action="fav" title="${fav?'取消收藏':'收藏'}" aria-label="${fav?'取消收藏':'收藏'}">${fav?'★':'☆'}</button></div><div class="example"><div class="example-en">${esc(x.ex||'点击播放单词，练习发音。')}</div>${x.tr?`<div class="example-zh">${esc(x.tr)}</div>`:''}</div>${extraMarkup(x)}<div class="card-actions"><button class="play" type="button" data-action="word">▶ 美式真人发音</button><a class="play cambridge" data-provider="cambridge" href="${esc(cambridgeUrl(x.w))}" target="_blank" rel="noopener noreferrer" title="打开剑桥词典，点击 US 扬声器听美式真人发音" aria-label="在剑桥词典收听 ${esc(x.w)} 的美式真人发音">🎧 剑桥词典 US ↗</a>${x.ex?'<button class="play secondary" type="button" data-action="example">♫ 例句</button>':''}<button class="play secondary" type="button" data-action="tts" title="使用手机或电脑的合成语音，非真人录音">🔉 备用合成音</button><button type="button" class="done ${done?'yes':''}" data-action="done">${done?'✓ 已掌握':'○ 标记掌握'}</button>${x.customId?'<button class="delete" type="button" data-action="delete">删除</button>':''}</div><div class="audio-meta"><span class="audio-status" data-audio-status role="status"></span><button class="audio-source" type="button" data-action="source" hidden aria-expanded="false" title="查看真人录音作者及许可">ⓘ 来源</button><div class="audio-credit" data-audio-credit hidden></div></div></article>`}).join(''):'<div class="empty">没有找到匹配的单词。可以清空搜索或切换分类。</div>';schedulePrefetch()}
+ $('cards').innerHTML=cefrLoading?'<div class="empty">正在加载 A1–C2 词汇库…</div>':shown.length?shown.map(x=>{let id=idOf(x),fav=!!state.favorites[id],done=!!state.mastered[id];return `<article class="card" data-id="${esc(id)}"><div class="card-top"><div><div class="word">${esc(x.w)}</div><div class="ipa">${esc(x.ipa||'（尚未填写音标）')}</div><div class="meaning">${esc(x.zh)}</div><div class="word-tags"><span class="level-badge ${x.level==='A2'?'a2':x.level==='B1'?'b1':''}">${esc(x.level||'未分级')}</span><span class="category">${esc(x.cat||'综合')}</span></div></div><button type="button" class="star ${fav?'on':''}" data-action="fav" title="${fav?'取消收藏':'收藏'}" aria-label="${fav?'取消收藏':'收藏'}">${fav?'★':'☆'}</button></div><div class="example"><div class="example-en">${esc(x.ex||'点击播放单词，练习发音。')}</div>${x.tr?`<div class="example-zh">${esc(x.tr)}</div>`:''}</div>${extraMarkup(x)}<div class="card-actions"><button class="play" type="button" data-action="word">▶ 美式真人发音</button><a class="play cambridge" data-provider="cambridge" href="${esc(cambridgeUrl(x.w))}" target="_blank" rel="noopener noreferrer" title="打开剑桥词典，点击 US 扬声器听美式真人发音" aria-label="在剑桥词典收听 ${esc(x.w)} 的美式真人发音">🎧 剑桥词典 US ↗</a>${x.ex?'<button class="play secondary" type="button" data-action="example">♫ 例句</button>':''}<button class="play secondary" type="button" data-action="tts" title="使用手机或电脑的合成语音，非真人录音">🔉 备用合成音</button><button type="button" class="done ${done?'yes':''}" data-action="done">${done?'✓ 已掌握':'○ 标记掌握'}</button>${x.customId?'<button class="delete" type="button" data-action="delete">删除</button>':''}</div><div class="audio-meta"><span class="audio-status" data-audio-status role="status"></span><button class="audio-source" type="button" data-action="source" hidden aria-expanded="false" title="查看真人录音作者及许可">ⓘ 来源</button><div class="audio-credit" data-audio-credit hidden></div></div></article>`}).join(''):'<div class="empty">没有找到匹配的单词。可以清空搜索或切换分类。</div>';schedulePrefetch()}
 
 
 async function loadCEFRVocabulary(){
  try{
   const response=await fetch('./cefr-vocabulary.json');if(!response.ok)throw new Error('CEFR词库读取失败');
   const data=await response.json();if(!Array.isArray(data.words))throw new Error('词库格式不正确');
-  cefrWords=data.words.filter(x=>x&&(x.level==='A1'||x.level==='A2'||x.level==='B1'));
+  cefrWords=data.words.filter(x=>x&&(x.level==='A1'||x.level==='A2'||x.level==='B1'||x.level==='B2'||x.level==='C1'||x.level==='C2'));
   const levels=new Map(cefrWords.map(x=>[String(x.w).toLowerCase().trim(),x.level]));
   const overrides={
    'lola':'专有名称','geology rocks!':'拓展短语','appreciate':'A2','opinion':'A2','worried':'A2','awesome':'A2','exactly':'A2',
@@ -161,7 +161,7 @@ async function loadCEFRVocabulary(){
  }catch(error){
   cefrLoading=false;seed.forEach(x=>{if(!x.level)x.level='拓展词'});
   state.levelFilter='全部';$('levelFilter').value='全部';
-  $('levelSummary').textContent='A1–B1词库暂时无法加载；当前显示已有卡片。';render();
+  $('levelSummary').textContent='A1–C2词库暂时无法加载；当前显示已有卡片。';render();
  }
 }
 
