@@ -1453,6 +1453,213 @@
           "explanation": "that 从句需要完整语序 it is。"
         }
       ]
+    },
+    {
+      "id": "en-b2-inversion",
+      "level": "B2",
+      "title": "强调与倒装：Not only… but also…",
+      "formation": "Not only + 助动词／be + 主语 + 动词……, but also + ……",
+      "explanation": "Not only 放在句首时，前半句通常使用部分倒装，用来强调两个并列事实。",
+      "mistake": "倒装只发生在 Not only 引导的前半句；不要把 but also 后面的正常语序也倒装。",
+      "example": "Not only did the update fix the bug, but it also improved performance.",
+      "reading": "",
+      "translation": "这次更新不仅修复了错误，还提升了性能。",
+      "questions": [
+        {
+          "prompt": "Not only ___ the issue, but she also explained the cause.",
+          "options": [
+            "did she solve",
+            "she solved",
+            "solved she"
+          ],
+          "answer": 0,
+          "explanation": "Not only 位于句首时，助动词 did 放在主语 she 前。"
+        }
+      ]
+    },
+    {
+      "id": "en-b2-mixed-conditionals",
+      "level": "B2",
+      "title": "混合条件句：If I had…, I would…",
+      "formation": "If + had + 过去分词，主句 + would + 动词原形（过去条件影响现在）",
+      "explanation": "混合条件句把过去未发生的情况与现在结果联系起来。",
+      "mistake": "注意区分过去的假设和现在的结果，不能机械地把两个分句都写成同一时态。",
+      "example": "If I had accepted that offer, I would be working in Tokyo now.",
+      "reading": "",
+      "translation": "如果我当时接受了那个工作机会，我现在就在东京工作了。",
+      "questions": [
+        {
+          "prompt": "If she had taken the course, she ___ more confident now.",
+          "options": [
+            "would feel",
+            "will feel",
+            "would have felt"
+          ],
+          "answer": 0,
+          "explanation": "过去未参加课程，导致现在可能缺乏自信；主句使用 would + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-b2-participle-clauses",
+      "level": "B2",
+      "title": "分词短语：Having done…, …",
+      "formation": "Having + 过去分词，主句（表示主句动作前已完成的动作）",
+      "explanation": "完成分词短语可压缩从句，突出两个动作的先后关系，常见于正式写作。",
+      "mistake": "分词短语的逻辑主语通常应与主句主语一致，避免悬垂分词。",
+      "example": "Having reviewed the evidence, the committee published its findings.",
+      "reading": "",
+      "translation": "审查证据后，委员会公布了调查结果。",
+      "questions": [
+        {
+          "prompt": "___ the data, the team changed its approach.",
+          "options": [
+            "Having analyzed",
+            "Have analyzed",
+            "To analyzing"
+          ],
+          "answer": 0,
+          "explanation": "Having analyzed 表示分析数据这一动作先于改变方法。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-hedging",
+      "level": "C1",
+      "title": "审慎表达：It would appear that…",
+      "formation": "It would appear / seem that + 从句；There is some evidence to suggest that + 从句",
+      "explanation": "学术和专业表达中，hedging 用于说明结论的确定程度，避免把有限证据说成绝对事实。",
+      "mistake": "审慎表达不是含糊其辞；应明确说明证据、范围和不确定性。",
+      "example": "It would appear that the policy has had a limited effect on employment.",
+      "reading": "",
+      "translation": "目前看来，这项政策对就业的影响有限。",
+      "questions": [
+        {
+          "prompt": "Which phrase best signals a cautious conclusion?",
+          "options": [
+            "It is unquestionably true that…",
+            "It would appear that…",
+            "There is no possible doubt that…"
+          ],
+          "answer": 1,
+          "explanation": "It would appear that 表示基于现有信息作出的审慎判断。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-subjunctive",
+      "level": "C1",
+      "title": "正式建议与要求：It is essential that…",
+      "formation": "It is essential / vital / recommended that + 主语 + 动词原形",
+      "explanation": "正式英语中，表示建议、要求或必要性的 that 从句可使用虚拟语气，动词用原形。",
+      "mistake": "主语是第三人称单数时也不加 -s；英式英语有时使用 should + 动词原形。",
+      "example": "It is essential that every applicant provide accurate information.",
+      "reading": "",
+      "translation": "每位申请人提供准确信息至关重要。",
+      "questions": [
+        {
+          "prompt": "It is vital that each employee ___ the safety procedure.",
+          "options": [
+            "follow",
+            "follows",
+            "followed"
+          ],
+          "answer": 0,
+          "explanation": "essential/vital that 从句采用动词原形 follow。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-concession",
+      "level": "C1",
+      "title": "让步与限定：Much as…",
+      "formation": "Much as + 主语 + 动词，主句；Regardless of / notwithstanding + 名词",
+      "explanation": "用于承认某一事实，同时强调它并不能改变主句结论，常见于正式讨论。",
+      "mistake": "Much as 不是 much like；后面需要完整分句。",
+      "example": "Much as I value the proposal, I cannot support it without a clearer budget.",
+      "reading": "",
+      "translation": "尽管我很重视这项提案，但在预算不够明确的情况下，我无法支持它。",
+      "questions": [
+        {
+          "prompt": "___ I appreciate the offer, I have to decline.",
+          "options": [
+            "Much as",
+            "Despite as",
+            "Although as"
+          ],
+          "answer": 0,
+          "explanation": "Much as 引导让步分句，意思接近 although。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-inversion",
+      "level": "C2",
+      "title": "高级倒装：Under no circumstances…",
+      "formation": "Under no circumstances / At no point + 助动词 + 主语 + 动词",
+      "explanation": "否定或限制性状语置于句首时，正式英语通常使用倒装，以加强语气。",
+      "mistake": "不要写成 Under no circumstances the system should…；助动词必须置于主语前。",
+      "example": "Under no circumstances should confidential data be shared without authorization.",
+      "reading": "",
+      "translation": "在任何情况下，都不得未经授权分享机密数据。",
+      "questions": [
+        {
+          "prompt": "At no point ___ the risks to be negligible.",
+          "options": [
+            "were the risks considered",
+            "the risks were considered",
+            "did considered the risks"
+          ],
+          "answer": 0,
+          "explanation": "At no point 置于句首，使用部分倒装 were the risks considered。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-cleft",
+      "level": "C2",
+      "title": "复杂焦点句：What matters is…",
+      "formation": "What + 从句 + is + 焦点信息；It is/was + 焦点 + that/who + ……",
+      "explanation": "分裂句和伪分裂句可突出论证重点，帮助读者识别真正重要的信息。",
+      "mistake": "What 从句整体作主语时，谓语通常使用单数；确保焦点与后文逻辑一致。",
+      "example": "What the review calls into question is not the data itself, but the way it was interpreted.",
+      "reading": "",
+      "translation": "这次审查质疑的并不是数据本身，而是数据被解读的方式。",
+      "questions": [
+        {
+          "prompt": "What the evidence establishes ___ the need for further testing.",
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": 0,
+          "explanation": "What 引导的主语从句整体视为单数，谓语用 is。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-concessive-inversion",
+      "level": "C2",
+      "title": "高级让步倒装：However difficult…",
+      "formation": "形容词／副词 + as/though + 主语 + 谓语；However + 形容词／副词 + 主谓",
+      "explanation": "将形容词或副词前置可形成正式让步结构，表达“尽管……”。",
+      "mistake": "形容词前置时不要额外添加 although；结构本身已经表达让步。",
+      "example": "Difficult though the decision may be, delaying it would only increase the uncertainty.",
+      "reading": "",
+      "translation": "尽管这个决定可能很困难，但拖延只会增加不确定性。",
+      "questions": [
+        {
+          "prompt": "___ compelling the argument may be, it still requires evidence.",
+          "options": [
+            "However",
+            "Despite",
+            "Nevertheless"
+          ],
+          "answer": 0,
+          "explanation": "However + 形容词 + 主谓，表示无论论点多么有说服力，仍然需要证据。"
+        }
+      ]
     }
   ]
 }
