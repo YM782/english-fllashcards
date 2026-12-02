@@ -1153,6 +1153,219 @@
           "explanation": "The analyst stresses that the observed correlation does not by itself establish causation."
         }
       ]
+    },
+    {
+      "id": "en-a2-pharmacy-cold",
+      "title": "At the pharmacy: asking for cold medicine",
+      "category": "Everyday errands",
+      "level": "A2",
+      "goal": "Explain simple symptoms, ask for a suitable over-the-counter medicine, and check how to take it.",
+      "roles": {
+        "A": "Customer",
+        "B": "Pharmacist"
+      },
+      "phrases": [
+        "I've had a cough for two days.",
+        "Do you have anything for…?",
+        "How often should I take it?",
+        "Are there any side effects?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi. I've had a sore throat and a cough for two days.",
+          "zh": "你好。我喉咙痛、咳嗽已经两天了。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry to hear that. Do you have a fever?",
+          "zh": "听起来不太舒服。你发烧了吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I don't think so. I'm just looking for something to relieve the symptoms.",
+          "zh": "没有，我觉得没有。我只是想买点缓解症状的药。"
+        },
+        {
+          "speaker": "B",
+          "text": "This over-the-counter medicine may help. Please read the directions carefully.",
+          "zh": "这种非处方药可能有帮助。请仔细阅读使用说明。"
+        },
+        {
+          "speaker": "A",
+          "text": "How often should I take it?",
+          "zh": "我应该多久服用一次？"
+        },
+        {
+          "speaker": "B",
+          "text": "Follow the instructions on the package, and don't take more than the recommended amount.",
+          "zh": "请按照包装说明服用，不要超过推荐剂量。"
+        },
+        {
+          "speaker": "A",
+          "text": "Are there any side effects I should know about?",
+          "zh": "有什么我需要了解的副作用吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "If you have concerns or your symptoms get worse, speak with a healthcare professional.",
+          "zh": "如果你有顾虑或症状加重，请咨询医疗专业人员。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What does the customer want?",
+          "options": [
+            "A prescription for antibiotics.",
+            "Something to relieve cold-like symptoms.",
+            "A doctor's appointment."
+          ],
+          "answerIndex": 1,
+          "explanation": "The customer asks for something to relieve a sore throat and cough."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-asking-directions",
+      "title": "Asking for directions and checking the route",
+      "category": "Travel and transportation",
+      "level": "B1",
+      "goal": "Ask for directions, confirm a landmark, and check whether a bus or train goes to the right place.",
+      "roles": {
+        "A": "Visitor",
+        "B": "Local resident"
+      },
+      "phrases": [
+        "Am I going in the right direction?",
+        "How long does it take to get there?",
+        "Do I need to change trains?",
+        "Could you point it out on the map?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I'm trying to get to the city library. Am I going in the right direction?",
+          "zh": "打扰一下，我想去市立图书馆。我走的方向对吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Not quite. Go straight for two blocks, then turn left at the traffic lights.",
+          "zh": "不完全对。直走两个街区，然后在红绿灯处左转。"
+        },
+        {
+          "speaker": "A",
+          "text": "Is it near the shopping center?",
+          "zh": "它在购物中心附近吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's right across from the shopping center, next to a small park.",
+          "zh": "是的。它就在购物中心正对面，挨着一个小公园。"
+        },
+        {
+          "speaker": "A",
+          "text": "How long does it take to walk there?",
+          "zh": "走路过去要多久？"
+        },
+        {
+          "speaker": "B",
+          "text": "About ten minutes, depending on the traffic lights.",
+          "zh": "大约十分钟，具体取决于红绿灯情况。"
+        },
+        {
+          "speaker": "A",
+          "text": "Great. Could you point it out on my map?",
+          "zh": "太好了。你能在我的地图上指出来吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. You're here, and the library is just over here.",
+          "zh": "当然。你现在在这里，图书馆就在这边。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Where is the library?",
+          "options": [
+            "Behind the train station.",
+            "Across from the shopping center.",
+            "Inside the shopping center."
+          ],
+          "answerIndex": 1,
+          "explanation": "The local resident says it is right across from the shopping center."
+        }
+      ]
+    },
+    {
+      "id": "en-b1-making-plans",
+      "title": "Making plans and changing the time",
+      "category": "Social conversation",
+      "level": "B1",
+      "goal": "Suggest an activity, explain a scheduling conflict, and agree on a new time.",
+      "roles": {
+        "A": "Friend 1",
+        "B": "Friend 2"
+      },
+      "phrases": [
+        "Are you free this weekend?",
+        "Something came up.",
+        "Would another time work for you?",
+        "That works for me."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you free this Saturday? I was thinking we could have lunch together.",
+          "zh": "你这周六有空吗？我想我们可以一起吃午饭。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to, but something came up. I need to help my family in the morning.",
+          "zh": "我很愿意，不过临时有点事。我早上得帮家里处理事情。"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem. Would the afternoon work for you?",
+          "zh": "没关系。下午你方便吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "That should be fine. What time were you thinking?",
+          "zh": "应该可以。你想几点？"
+        },
+        {
+          "speaker": "A",
+          "text": "How about around two? We could meet near the station.",
+          "zh": "两点左右怎么样？我们可以在车站附近见面。"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. Could you send me the exact location?",
+          "zh": "听起来不错。你能把具体地点发给我吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Of course. I'll message you later today.",
+          "zh": "当然。我今天晚些时候发消息给你。"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. Looking forward to it!",
+          "zh": "太好了！期待见面！"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why can't Friend 2 meet in the morning?",
+          "options": [
+            "They have to help their family.",
+            "They are working all day.",
+            "They are going out of town."
+          ],
+          "answerIndex": 0,
+          "explanation": "Friend 2 needs to help their family in the morning."
+        }
+      ]
     }
   ]
 }
