@@ -5515,6 +5515,286 @@
         }
       ],
       "note": "用于数据分析，提醒不能把相关性直接当作因果关系。"
+    },
+    {
+      "id": "en-b1-frame-118",
+      "category": "礼貌请求",
+      "level": "A2",
+      "pattern": "Could you possibly…?",
+      "template": "Could you possibly {0}?",
+      "translationTemplate": "你能否{0}？",
+      "slots": [
+        {
+          "name": "请求",
+          "options": [
+            {
+              "text": "send me the address",
+              "zh": "把地址发给我"
+            },
+            {
+              "text": "check this for me",
+              "zh": "帮我检查一下这个"
+            },
+            {
+              "text": "wait here for a moment",
+              "zh": "在这里稍等一下"
+            }
+          ]
+        }
+      ],
+      "note": "比 Can you…? 更委婉，适合不太熟悉的人或工作场合。"
+    },
+    {
+      "id": "en-b1-frame-119",
+      "category": "征求许可",
+      "level": "A2",
+      "pattern": "Would you mind if I…?",
+      "template": "Would you mind if I {0}?",
+      "translationTemplate": "你介意我{0}吗？",
+      "slots": [
+        {
+          "name": "行为",
+          "options": [
+            {
+              "text": "opened the window",
+              "zh": "打开窗户"
+            },
+            {
+              "text": "sat here",
+              "zh": "坐在这里"
+            },
+            {
+              "text": "called you later",
+              "zh": "晚点给你打电话"
+            }
+          ]
+        }
+      ],
+      "note": "注意回答：No, not at all 表示不介意；Yes, I do 表示介意。"
+    },
+    {
+      "id": "en-b1-frame-120",
+      "category": "寻找物品",
+      "level": "A2",
+      "pattern": "I'm looking for…",
+      "template": "I'm looking for {0}.",
+      "translationTemplate": "我正在找{0}。",
+      "slots": [
+        {
+          "name": "物品或地点",
+          "options": [
+            {
+              "text": "the nearest pharmacy",
+              "zh": "最近的药店"
+            },
+            {
+              "text": "a place to stay",
+              "zh": "住宿的地方"
+            },
+            {
+              "text": "the customer service desk",
+              "zh": "客服服务台"
+            }
+          ]
+        }
+      ],
+      "note": "在商店、车站、酒店等场合都非常实用。"
+    },
+    {
+      "id": "en-b1-frame-121",
+      "category": "确认信息",
+      "level": "B1",
+      "pattern": "Do you happen to know…?",
+      "template": "Do you happen to know {0}?",
+      "translationTemplate": "你是否刚好知道{0}？",
+      "slots": [
+        {
+          "name": "信息",
+          "options": [
+            {
+              "text": "what time the store closes",
+              "zh": "商店几点关门"
+            },
+            {
+              "text": "where I can buy a ticket",
+              "zh": "我在哪里可以买票"
+            },
+            {
+              "text": "whether this bus goes downtown",
+              "zh": "这辆公交是否去市中心"
+            }
+          ]
+        }
+      ],
+      "note": "happen to 让询问更委婉、自然。"
+    },
+    {
+      "id": "en-b1-frame-122",
+      "category": "表达不确定",
+      "level": "B1",
+      "pattern": "I'm not sure whether…",
+      "template": "I'm not sure whether {0}.",
+      "translationTemplate": "我不确定是否{0}。",
+      "slots": [
+        {
+          "name": "情况",
+          "options": [
+            {
+              "text": "the office is open today",
+              "zh": "办公室今天开门"
+            },
+            {
+              "text": "I can make it on time",
+              "zh": "我能准时赶到"
+            },
+            {
+              "text": "this is the right address",
+              "zh": "这是正确的地址"
+            }
+          ]
+        }
+      ],
+      "note": "比直接说 I don't know 更柔和，也更适合解释不确定性。"
+    },
+    {
+      "id": "en-b1-frame-123",
+      "category": "解释取决因素",
+      "level": "B1",
+      "pattern": "It depends on…",
+      "template": "It depends on {0}.",
+      "translationTemplate": "这取决于{0}。",
+      "slots": [
+        {
+          "name": "因素",
+          "options": [
+            {
+              "text": "the weather",
+              "zh": "天气"
+            },
+            {
+              "text": "how much it costs",
+              "zh": "费用是多少"
+            },
+            {
+              "text": "when you are free",
+              "zh": "你什么时候有空"
+            }
+          ]
+        }
+      ],
+      "note": "高频口语框架，后面可接名词或 how / when 引导的从句。"
+    },
+    {
+      "id": "en-b1-frame-124",
+      "category": "说明刚才打算",
+      "level": "B1",
+      "pattern": "I was about to…",
+      "template": "I was just about to {0}.",
+      "translationTemplate": "我正准备{0}呢。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "call you",
+              "zh": "给你打电话"
+            },
+            {
+              "text": "leave the house",
+              "zh": "出门"
+            },
+            {
+              "text": "send the message",
+              "zh": "发送消息"
+            }
+          ]
+        }
+      ],
+      "note": "表示某件事马上就要发生，常用于解释时机巧合。"
+    },
+    {
+      "id": "en-b1-frame-125",
+      "category": "说明没有时间",
+      "level": "B1",
+      "pattern": "I haven't had a chance to…",
+      "template": "I haven't had a chance to {0} yet.",
+      "translationTemplate": "我还没来得及{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "read your email",
+              "zh": "读你的邮件"
+            },
+            {
+              "text": "check the details",
+              "zh": "确认细节"
+            },
+            {
+              "text": "talk to the manager",
+              "zh": "和经理谈谈"
+            }
+          ]
+        }
+      ],
+      "note": "自然表达“还没来得及”，比 I didn't do it 更委婉。"
+    },
+    {
+      "id": "en-b1-frame-126",
+      "category": "提出建议",
+      "level": "B1",
+      "pattern": "If I were you,…",
+      "template": "If I were you, I'd {0}.",
+      "translationTemplate": "如果我是你，我会{0}。",
+      "slots": [
+        {
+          "name": "建议",
+          "options": [
+            {
+              "text": "ask for more information",
+              "zh": "再多问一些信息"
+            },
+            {
+              "text": "take a short break",
+              "zh": "稍微休息一下"
+            },
+            {
+              "text": "compare a few options first",
+              "zh": "先比较几个选项"
+            }
+          ]
+        }
+      ],
+      "note": "给建议时使用的虚拟语气固定表达。"
+    },
+    {
+      "id": "en-b1-frame-127",
+      "category": "描述结果",
+      "level": "B1",
+      "pattern": "I ended up…",
+      "template": "I ended up {0}.",
+      "translationTemplate": "结果我最终{0}。",
+      "slots": [
+        {
+          "name": "结果",
+          "options": [
+            {
+              "text": "taking a taxi",
+              "zh": "打了出租车"
+            },
+            {
+              "text": "staying home",
+              "zh": "待在家里"
+            },
+            {
+              "text": "ordering something different",
+              "zh": "点了别的东西"
+            }
+          ]
+        }
+      ],
+      "note": "end up 后面常接动名词，表示最终结果与原计划可能不同。"
     }
   ]
 }
