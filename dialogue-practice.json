@@ -58,6 +58,28 @@
           "text": "Of course. Please tap your card here.",
           "zh": "当然可以。请在这里感应银行卡。"
         }
+      ],
+      "questions": [
+        {
+          "question": "Where is the milk?",
+          "options": [
+            "In aisle five",
+            "Near the checkout",
+            "In the freezer"
+          ],
+          "answerIndex": 0,
+          "explanation": "The store assistant says it is in aisle five, next to the yogurt."
+        },
+        {
+          "question": "How much is one carton?",
+          "options": [
+            "$1.50",
+            "$2.50",
+            "$5.00"
+          ],
+          "answerIndex": 1,
+          "explanation": "The price is two dollars and fifty cents."
+        }
       ]
     },
     {
@@ -115,6 +137,28 @@
           "speaker": "A",
           "text": "Thanks. Could I get the bill when you're ready?",
           "zh": "谢谢。方便的时候可以把账单给我吗？"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What does the customer order?",
+          "options": [
+            "A salad and tea",
+            "A cheeseburger and a Coke",
+            "A chicken sandwich"
+          ],
+          "answerIndex": 1,
+          "explanation": "The customer orders a cheeseburger and a Coke."
+        },
+        {
+          "question": "What does the waiter say after the order?",
+          "options": [
+            "I'll bring it right over.",
+            "Please wait outside.",
+            "The kitchen is closed."
+          ],
+          "answerIndex": 0,
+          "explanation": "The waiter says, “I'll bring it right over.”"
         }
       ]
     },
@@ -174,6 +218,28 @@
           "text": "You're welcome. Have a nice day!",
           "zh": "不客气。祝你今天愉快！"
         }
+      ],
+      "questions": [
+        {
+          "question": "How long is the walk to the station?",
+          "options": [
+            "About five minutes",
+            "About twenty minutes",
+            "About an hour"
+          ],
+          "answerIndex": 0,
+          "explanation": "The local person says it is about a five-minute walk."
+        },
+        {
+          "question": "What should the visitor do at the traffic light?",
+          "options": [
+            "Turn right",
+            "Turn left, then cross the street",
+            "Take a bus"
+          ],
+          "answerIndex": 1,
+          "explanation": "The directions are to turn left and then cross the street."
+        }
       ]
     },
     {
@@ -231,6 +297,28 @@
           "speaker": "A",
           "text": "Thank you. When should I come back?",
           "zh": "谢谢。我什么时候需要复诊？"
+        }
+      ],
+      "questions": [
+        {
+          "question": "When did the headache start?",
+          "options": [
+            "This morning",
+            "Last week",
+            "Yesterday"
+          ],
+          "answerIndex": 2,
+          "explanation": "The patient says, “I've had a headache since yesterday.”"
+        },
+        {
+          "question": "Does the patient have a cough?",
+          "options": [
+            "Yes, a bad cough",
+            "No, there is no cough",
+            "The patient is not sure"
+          ],
+          "answerIndex": 1,
+          "explanation": "The patient says there is a slight fever but no cough."
         }
       ]
     },
@@ -290,6 +378,28 @@
           "text": "Usually about fifteen minutes.",
           "zh": "通常大约十五分钟。"
         }
+      ],
+      "questions": [
+        {
+          "question": "Which documents does the customer have?",
+          "options": [
+            "A photo ID and proof of address",
+            "A passport only",
+            "A driver's license only"
+          ],
+          "answerIndex": 0,
+          "explanation": "The customer has a photo ID and proof of address."
+        },
+        {
+          "question": "How can the customer avoid the monthly fee?",
+          "options": [
+            "Use the card every day",
+            "Keep a minimum balance",
+            "Open two accounts"
+          ],
+          "answerIndex": 1,
+          "explanation": "The clerk says there is no monthly fee if the minimum balance is maintained."
+        }
       ]
     },
     {
@@ -347,6 +457,28 @@
           "speaker": "A",
           "text": "I'd like to develop my skills while contributing to the team.",
           "zh": "我希望在提升技能的同时为团队作出贡献。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What did the candidate study?",
+          "options": [
+            "Business administration",
+            "Computer science with a cybersecurity focus",
+            "Mechanical engineering"
+          ],
+          "answerIndex": 1,
+          "explanation": "The candidate has a bachelor's degree in computer science, focusing on cybersecurity."
+        },
+        {
+          "question": "What practical learning has the candidate done?",
+          "options": [
+            "Built labs and practiced network troubleshooting",
+            "Managed a large company",
+            "Designed mobile games"
+          ],
+          "answerIndex": 0,
+          "explanation": "The candidate built labs and practiced network troubleshooting."
         }
       ]
     },
@@ -406,6 +538,28 @@
           "text": "Of course. I'll send you an update as soon as I know more.",
           "zh": "当然。一有更多消息我就给你更新。"
         }
+      ],
+      "questions": [
+        {
+          "question": "When did the network problem start?",
+          "options": [
+            "After a laptop restart that morning",
+            "After a software update last month",
+            "After changing the password"
+          ],
+          "answerIndex": 0,
+          "explanation": "The problem started after the laptop restarted that morning."
+        },
+        {
+          "question": "What will IT support check?",
+          "options": [
+            "The printer ink",
+            "Network logs and the connection",
+            "The employee's phone"
+          ],
+          "answerIndex": 1,
+          "explanation": "IT support will check the network logs and test the connection."
+        }
       ]
     },
     {
@@ -463,6 +617,28 @@
           "speaker": "A",
           "text": "Thanks. I'll continue with the report in the meantime.",
           "zh": "谢谢。在这期间我会继续整理报告。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What did the developer finish yesterday?",
+          "options": [
+            "A security presentation",
+            "Network configuration tests",
+            "A new website"
+          ],
+          "answerIndex": 1,
+          "explanation": "The developer finished the network configuration tests."
+        },
+        {
+          "question": "What is blocking progress?",
+          "options": [
+            "No access to the test server",
+            "A missing laptop",
+            "A delayed train"
+          ],
+          "answerIndex": 0,
+          "explanation": "The developer needs access to the test server before continuing."
         }
       ]
     },
@@ -522,6 +698,28 @@
           "text": "The apartment will be available from the first of next month.",
           "zh": "这套公寓从下个月一号开始可以入住。"
         }
+      ],
+      "questions": [
+        {
+          "question": "Which utility is included in the rent?",
+          "options": [
+            "Electricity",
+            "Gas",
+            "Water"
+          ],
+          "answerIndex": 2,
+          "explanation": "Water is included; electricity and gas are separate."
+        },
+        {
+          "question": "How much is the security deposit?",
+          "options": [
+            "Half a month's rent",
+            "One month's rent",
+            "Two months' rent"
+          ],
+          "answerIndex": 1,
+          "explanation": "The deposit is one month's rent."
+        }
       ]
     },
     {
@@ -579,6 +777,28 @@
           "speaker": "B",
           "text": "Sounds good. See you on Saturday!",
           "zh": "听起来不错。星期六见！"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is Michael inviting John to do?",
+          "options": [
+            "Go hiking on Saturday",
+            "Watch a movie on Sunday",
+            "Have lunch on Friday"
+          ],
+          "answerIndex": 0,
+          "explanation": "Michael invites John to go hiking on Saturday."
+        },
+        {
+          "question": "Where will they meet?",
+          "options": [
+            "At a restaurant",
+            "Outside the train station",
+            "At John's office"
+          ],
+          "answerIndex": 1,
+          "explanation": "They agree to meet outside the train station at noon."
         }
       ]
     }
