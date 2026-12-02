@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "language": "en-US",
+  "dialogues": [
+    {
+      "id": "en-shop",
+      "title": "At the supermarket",
+      "category": "Shopping",
+      "level": "A1",
+      "goal": "Find everyday items, ask where something is, and pay at the checkout.",
+      "roles": {
+        "A": "Customer",
+        "B": "Store assistant"
+      },
+      "phrases": [
+        "Where can I find…?",
+        "How much is this?",
+        "Can I pay by card?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, where can I find the milk?",
+          "zh": "打扰一下，请问牛奶在哪里？"
+        },
+        {
+          "speaker": "B",
+          "text": "It's in aisle five, next to the yogurt.",
+          "zh": "在第五通道，酸奶旁边。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. Do you have any whole milk?",
+          "zh": "谢谢。你们有全脂牛奶吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's on the top shelf.",
+          "zh": "有，在最上层的架子上。"
+        },
+        {
+          "speaker": "A",
+          "text": "Great. How much is this carton?",
+          "zh": "太好了。这盒多少钱？"
+        },
+        {
+          "speaker": "B",
+          "text": "It's two dollars and fifty cents.",
+          "zh": "两美元五十美分。"
+        },
+        {
+          "speaker": "A",
+          "text": "I'll take two, please. Can I pay by card?",
+          "zh": "我要两盒。可以刷卡吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Please tap your card here.",
+          "zh": "当然可以。请在这里感应银行卡。"
+        }
+      ]
+    },
+    {
+      "id": "en-restaurant",
+      "title": "Ordering at a restaurant",
+      "category": "Food",
+      "level": "A1",
+      "goal": "Ask for a menu, order a meal, and request the bill.",
+      "roles": {
+        "A": "Customer",
+        "B": "Waiter"
+      },
+      "phrases": [
+        "Could I see the menu, please?",
+        "What do you recommend?",
+        "Could I get…?"
+      ],
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi! Welcome. How are you doing today?",
+          "zh": "你好，欢迎光临。今天过得怎么样？"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm good, thanks. Could I see the menu, please?",
+          "zh": "我很好，谢谢。可以给我看看菜单吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Here you go. Our cheeseburgers are popular.",
+          "zh": "当然。给你。我们的芝士汉堡很受欢迎。"
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds good. Could I get a cheeseburger and a Coke?",
+          "zh": "听起来不错。我要一个芝士汉堡和一杯可乐。"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Would you like fries with that?",
+          "zh": "好的。要配薯条吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, please. That's all for now.",
+          "zh": "好的。目前就这些。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll bring it right over.",
+          "zh": "我马上给你送过来。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. Could I get the bill when you're ready?",
+          "zh": "谢谢。方便的时候可以把账单给我吗？"
+        }
+      ]
+    },
+    {
+      "id": "en-directions",
+      "title": "Asking for directions",
+      "category": "Travel",
+      "level": "A1",
+      "goal": "Ask for directions and understand simple route instructions.",
+      "roles": {
+        "A": "Visitor",
+        "B": "Local person"
+      },
+      "phrases": [
+        "How do I get to…?",
+        "Go straight ahead.",
+        "It's across from…"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, how do I get to the train station?",
+          "zh": "打扰一下，请问去火车站怎么走？"
+        },
+        {
+          "speaker": "B",
+          "text": "Go straight ahead for two blocks.",
+          "zh": "直走两个街区。"
+        },
+        {
+          "speaker": "A",
+          "text": "Should I turn left at the traffic light?",
+          "zh": "我应该在红绿灯处左转吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Then cross the street.",
+          "zh": "是的，然后过马路。"
+        },
+        {
+          "speaker": "A",
+          "text": "Is it far from here?",
+          "zh": "离这里远吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's about a five-minute walk.",
+          "zh": "不远，步行大约五分钟。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you for your help.",
+          "zh": "谢谢你的帮助。"
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome. Have a nice day!",
+          "zh": "不客气。祝你今天愉快！"
+        }
+      ]
+    },
+    {
+      "id": "en-doctor",
+      "title": "At a doctor's office",
+      "category": "Health",
+      "level": "A2",
+      "goal": "Describe a symptom, explain when it started, and ask what to do.",
+      "roles": {
+        "A": "Patient",
+        "B": "Doctor"
+      },
+      "phrases": [
+        "I've had… since…",
+        "It hurts when…",
+        "What should I do?"
+      ],
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning. What brings you in today?",
+          "zh": "早上好。今天哪里不舒服？"
+        },
+        {
+          "speaker": "A",
+          "text": "I've had a headache since yesterday.",
+          "zh": "我从昨天开始头疼。"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you have a fever or a cough?",
+          "zh": "你发烧或咳嗽吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "I have a slight fever, but I don't have a cough.",
+          "zh": "我有点发烧，但不咳嗽。"
+        },
+        {
+          "speaker": "B",
+          "text": "Have you taken any medicine?",
+          "zh": "你吃过药了吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. What should I do?",
+          "zh": "还没有。我应该怎么办？"
+        },
+        {
+          "speaker": "B",
+          "text": "Get some rest and drink plenty of water. I'll check your temperature.",
+          "zh": "好好休息，多喝水。我来给你量一下体温。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. When should I come back?",
+          "zh": "谢谢。我什么时候需要复诊？"
+        }
+      ]
+    },
+    {
+      "id": "en-bank",
+      "title": "Opening a bank account",
+      "category": "Daily life",
+      "level": "A2",
+      "goal": "Ask about documents and the process for opening an account.",
+      "roles": {
+        "A": "Customer",
+        "B": "Bank clerk"
+      },
+      "phrases": [
+        "I'd like to open…",
+        "What documents do I need?",
+        "How long does it take?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello. I'd like to open a bank account.",
+          "zh": "你好。我想开一个银行账户。"
+        },
+        {
+          "speaker": "B",
+          "text": "Certainly. Do you have a photo ID with you?",
+          "zh": "当然可以。你带身份证件了吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I also have proof of my address.",
+          "zh": "带了。我还有住址证明。"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. May I see both documents?",
+          "zh": "很好。可以看一下这两份文件吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. Is there a monthly fee?",
+          "zh": "可以。这个账户有月费吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "There's no monthly fee if you keep a minimum balance.",
+          "zh": "如果保持最低余额，就没有月费。"
+        },
+        {
+          "speaker": "A",
+          "text": "I see. How long does it take to open the account?",
+          "zh": "明白了。开户需要多长时间？"
+        },
+        {
+          "speaker": "B",
+          "text": "Usually about fifteen minutes.",
+          "zh": "通常大约十五分钟。"
+        }
+      ]
+    },
+    {
+      "id": "en-interview",
+      "title": "A job interview",
+      "category": "Work",
+      "level": "B1",
+      "goal": "Introduce your background, explain your strengths, and ask a question.",
+      "roles": {
+        "A": "Candidate",
+        "B": "Interviewer"
+      },
+      "phrases": [
+        "I have a degree in…",
+        "I'm interested in…",
+        "I'm looking for an opportunity to…"
+      ],
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you tell me a little about yourself?",
+          "zh": "可以简单介绍一下你自己吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "I have a bachelor's degree in computer science, with a focus on cybersecurity.",
+          "zh": "我拥有计算机科学学士学位，方向是网络安全。"
+        },
+        {
+          "speaker": "B",
+          "text": "What interests you about this position?",
+          "zh": "你对这个职位有什么兴趣？"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm interested in solving technical problems and helping organizations improve security.",
+          "zh": "我对解决技术问题、帮助组织提升安全性很感兴趣。"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you have any practical experience?",
+          "zh": "你有实际工作经验吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "I don't have formal industry experience yet, but I've built labs and practiced network troubleshooting.",
+          "zh": "我目前还没有正式行业工作经验，但搭建过实验环境，也练习过网络故障排查。"
+        },
+        {
+          "speaker": "B",
+          "text": "What would you like to learn in this role?",
+          "zh": "你希望在这个岗位上学习什么？"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to develop my skills while contributing to the team.",
+          "zh": "我希望在提升技能的同时为团队作出贡献。"
+        }
+      ]
+    },
+    {
+      "id": "en-it-support",
+      "title": "Reporting an IT problem",
+      "category": "IT",
+      "level": "B1",
+      "goal": "Describe a technical issue and explain what you have tried.",
+      "roles": {
+        "A": "Employee",
+        "B": "IT support"
+      },
+      "phrases": [
+        "I'm having trouble with…",
+        "It started after…",
+        "Could you take a look?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'm having trouble connecting to the company network.",
+          "zh": "你好，我连接公司网络时遇到了问题。"
+        },
+        {
+          "speaker": "B",
+          "text": "When did the problem start?",
+          "zh": "问题是什么时候开始的？"
+        },
+        {
+          "speaker": "A",
+          "text": "It started after my laptop restarted this morning.",
+          "zh": "今天早上笔记本电脑重启后就开始了。"
+        },
+        {
+          "speaker": "B",
+          "text": "Have you tried reconnecting to the Wi-Fi?",
+          "zh": "你试过重新连接 Wi-Fi 吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but it still doesn't work. Other websites are loading slowly too.",
+          "zh": "试过了，但还是不行。其他网站加载也很慢。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll check the network logs and test the connection.",
+          "zh": "我会检查网络日志并测试连接。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. Could you let me know when you find the cause?",
+          "zh": "谢谢。找到原因后可以告诉我吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I'll send you an update as soon as I know more.",
+          "zh": "当然。一有更多消息我就给你更新。"
+        }
+      ]
+    },
+    {
+      "id": "en-standup",
+      "title": "At a team stand-up",
+      "category": "Work",
+      "level": "B1",
+      "goal": "Give a concise update about completed work, current tasks, and blockers.",
+      "roles": {
+        "A": "Developer",
+        "B": "Team lead"
+      },
+      "phrases": [
+        "Yesterday, I…",
+        "Today, I'm working on…",
+        "I'm blocked by…"
+      ],
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning. What's your update for today?",
+          "zh": "早上好。你今天有什么进展？"
+        },
+        {
+          "speaker": "A",
+          "text": "Yesterday, I finished the network configuration tests.",
+          "zh": "昨天我完成了网络配置测试。"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. What are you working on today?",
+          "zh": "很好。你今天在做什么？"
+        },
+        {
+          "speaker": "A",
+          "text": "Today, I'm reviewing the access logs and documenting the results.",
+          "zh": "今天我在检查访问日志并记录结果。"
+        },
+        {
+          "speaker": "B",
+          "text": "Is anything blocking your progress?",
+          "zh": "有什么事情阻碍你的进度吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "I need access to the test server before I can continue.",
+          "zh": "我需要先获得测试服务器的访问权限才能继续。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll ask the administrator to grant access.",
+          "zh": "我会请管理员开通权限。"
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. I'll continue with the report in the meantime.",
+          "zh": "谢谢。在这期间我会继续整理报告。"
+        }
+      ]
+    },
+    {
+      "id": "en-apartment",
+      "title": "Viewing an apartment",
+      "category": "Housing",
+      "level": "B1",
+      "goal": "Ask about rent, utilities, deposit, and the lease.",
+      "roles": {
+        "A": "Prospective tenant",
+        "B": "Landlord"
+      },
+      "phrases": [
+        "Is the rent inclusive of…?",
+        "How much is the deposit?",
+        "When is the apartment available?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello. I'm interested in this apartment. Is it still available?",
+          "zh": "你好。我对这套公寓感兴趣。现在还可以租吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it is. Would you like to take a look around?",
+          "zh": "可以。你想四处看看吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, thank you. Is the rent inclusive of utilities?",
+          "zh": "好的，谢谢。房租包含水电等费用吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Water is included, but electricity and gas are separate.",
+          "zh": "包含水费，但电费和燃气费需要另付。"
+        },
+        {
+          "speaker": "A",
+          "text": "I see. How much is the security deposit?",
+          "zh": "明白了。押金是多少？"
+        },
+        {
+          "speaker": "B",
+          "text": "It's one month's rent.",
+          "zh": "相当于一个月的房租。"
+        },
+        {
+          "speaker": "A",
+          "text": "When would I be able to move in?",
+          "zh": "我什么时候可以入住？"
+        },
+        {
+          "speaker": "B",
+          "text": "The apartment will be available from the first of next month.",
+          "zh": "这套公寓从下个月一号开始可以入住。"
+        }
+      ]
+    },
+    {
+      "id": "en-invitation",
+      "title": "Making weekend plans",
+      "category": "Social",
+      "level": "A2",
+      "goal": "Invite someone, respond politely, and agree on a time.",
+      "roles": {
+        "A": "Michael",
+        "B": "John"
+      },
+      "phrases": [
+        "Would you like to…?",
+        "I'd love to, but…",
+        "How about…?"
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you doing anything this weekend?",
+          "zh": "你这个周末有安排吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. Why do you ask?",
+          "zh": "还没有。怎么了？"
+        },
+        {
+          "speaker": "A",
+          "text": "Would you like to go hiking with us on Saturday?",
+          "zh": "星期六想和我们一起去徒步吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to, but I might have to work in the morning.",
+          "zh": "我很想去，但早上可能得工作。"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem. How about meeting at noon?",
+          "zh": "没关系。中午见面怎么样？"
+        },
+        {
+          "speaker": "B",
+          "text": "That works for me. Where should we meet?",
+          "zh": "我可以。我们在哪里碰面？"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's meet outside the train station.",
+          "zh": "我们在火车站外面见吧。"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. See you on Saturday!",
+          "zh": "听起来不错。星期六见！"
+        }
+      ]
+    }
+  ]
+}
