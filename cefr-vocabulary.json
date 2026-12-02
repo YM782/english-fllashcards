@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 605,
+    "count": 618,
     "levels": {
       "A1": 78,
-      "A2": 112,
-      "B1": 332,
+      "A2": 118,
+      "B1": 339,
       "B2": 26,
       "C1": 29,
       "C2": 28
@@ -5459,6 +5459,123 @@
       "cat": "日常交流",
       "ex": "Neither answer is correct.",
       "tr": "两个答案都不正确。",
+      "level": "B1"
+    },
+    {
+      "w": "hang out",
+      "ipa": "/hæŋ aʊt/",
+      "zh": "一起闲逛；共度时光",
+      "cat": "社交",
+      "ex": "Do you want to hang out after work?",
+      "tr": "下班后你想一起出去逛逛吗？",
+      "level": "A2"
+    },
+    {
+      "w": "get back",
+      "ipa": "/ɡet bæk/",
+      "zh": "回来；恢复联系；取回",
+      "cat": "日常交流",
+      "ex": "I'll get back to you as soon as I have an answer.",
+      "tr": "我一有答复就会回复你。",
+      "level": "B1"
+    },
+    {
+      "w": "turn on",
+      "ipa": "/tɝːn ɑːn/",
+      "zh": "打开（电器、设备）",
+      "cat": "居家生活",
+      "ex": "Could you turn on the lights?",
+      "tr": "你能把灯打开吗？",
+      "level": "A2"
+    },
+    {
+      "w": "turn off",
+      "ipa": "/tɝːn ɔːf/",
+      "zh": "关闭（电器、设备）",
+      "cat": "居家生活",
+      "ex": "Please turn off the air conditioner before you leave.",
+      "tr": "离开前请关掉空调。",
+      "level": "A2"
+    },
+    {
+      "w": "fill out",
+      "ipa": "/fɪl aʊt/",
+      "zh": "填写（表格）",
+      "cat": "生活手续",
+      "ex": "Please fill out this form and sign at the bottom.",
+      "tr": "请填写这张表，并在底部签名。",
+      "level": "B1"
+    },
+    {
+      "w": "set up",
+      "ipa": "/set ʌp/",
+      "zh": "设置；建立；安排",
+      "cat": "工作与技术",
+      "ex": "Can you help me set up my new phone?",
+      "tr": "你能帮我设置一下新手机吗？",
+      "level": "B1"
+    },
+    {
+      "w": "work out",
+      "ipa": "/wɝːk aʊt/",
+      "zh": "解决；进展顺利；锻炼",
+      "cat": "日常交流",
+      "ex": "I'm sure we'll work out a solution together.",
+      "tr": "我相信我们会一起找到解决办法。",
+      "level": "B1"
+    },
+    {
+      "w": "show up",
+      "ipa": "/ʃoʊ ʌp/",
+      "zh": "出现；到场",
+      "cat": "日常交流",
+      "ex": "He didn't show up for the meeting.",
+      "tr": "他没有出席会议。",
+      "level": "B1"
+    },
+    {
+      "w": "call back",
+      "ipa": "/kɔːl bæk/",
+      "zh": "回电话",
+      "cat": "沟通",
+      "ex": "I'm busy right now. Can I call you back later?",
+      "tr": "我现在很忙，可以晚点给你回电话吗？",
+      "level": "A2"
+    },
+    {
+      "w": "take off",
+      "ipa": "/teɪk ɔːf/",
+      "zh": "脱下；起飞",
+      "cat": "旅行与生活",
+      "ex": "Please take off your shoes before entering.",
+      "tr": "进屋前请脱鞋。",
+      "level": "A2"
+    },
+    {
+      "w": "wait for",
+      "ipa": "/weɪt fɔːr/",
+      "zh": "等待",
+      "cat": "日常交流",
+      "ex": "I'll wait for you outside the station.",
+      "tr": "我会在车站外面等你。",
+      "level": "A2"
+    },
+    {
+      "w": "get in touch",
+      "ipa": "/ɡet ɪn tʌtʃ/",
+      "zh": "取得联系",
+      "cat": "沟通",
+      "ex": "Feel free to get in touch if you have any questions.",
+      "tr": "如果有任何问题，欢迎随时联系我。",
+      "level": "B1"
+    },
+    {
+      "w": "keep in mind",
+      "ipa": "/kiːp ɪn maɪnd/",
+      "zh": "记住；考虑到",
+      "cat": "日常交流",
+      "ex": "Keep in mind that the store closes early on Sundays.",
+      "tr": "记住，这家店星期天关门比较早。",
       "level": "B1"
     }
   ]
