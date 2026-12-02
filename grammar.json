@@ -1123,6 +1123,336 @@
           "explanation": "How about 后接动名词。"
         }
       ]
+    },
+    {
+      "id": "en-asking-clarify",
+      "level": "A2",
+      "title": "澄清与确认：Do you mean…?",
+      "formation": "Do you mean + 名词／从句?；Are you saying (that)…?",
+      "explanation": "用于确认自己是否理解正确，避免误会。Do you mean…? 比直接反驳更自然。",
+      "mistake": "不要把 mean 当作“意思是”后面直接接 to do 的所有情况；确认对方意思时用 Do you mean…?。",
+      "example": "Do you mean we should wait here?",
+      "reading": "",
+      "translation": "你的意思是我们应该在这里等吗？",
+      "questions": [
+        {
+          "prompt": "Do you mean we ___ here? ",
+          "options": [
+            "wait",
+            "waits",
+            "waiting"
+          ],
+          "answer": 0,
+          "explanation": "情态结构 should 后接原形 wait。"
+        },
+        {
+          "prompt": "确认对方意思可以说：",
+          "options": [
+            "Do you mean…?",
+            "You meaning…?",
+            "Are mean…?"
+          ],
+          "answer": 0,
+          "explanation": "Do you mean…? 是自然的确认表达。"
+        }
+      ]
+    },
+    {
+      "id": "en-giving-reason",
+      "level": "A2",
+      "title": "解释原因：because / so",
+      "formation": "because + 原因；so + 结果",
+      "explanation": "because 引出原因，so 引出结果。口语中常用它们让回答更完整。",
+      "mistake": "标准书面句中通常避免在同一个简单句里重复使用 because 和 so 连接同一因果关系。",
+      "example": "I took a taxi because I was running late.",
+      "reading": "",
+      "translation": "因为快迟到了，所以我坐了出租车。",
+      "questions": [
+        {
+          "prompt": "I stayed home ___ I was sick.",
+          "options": [
+            "because",
+            "so",
+            "although"
+          ],
+          "answer": 0,
+          "explanation": "because 后面接原因。"
+        },
+        {
+          "prompt": "It was raining, ___ we took a taxi.",
+          "options": [
+            "because",
+            "so",
+            "but"
+          ],
+          "answer": 1,
+          "explanation": "so 引出结果。"
+        }
+      ]
+    },
+    {
+      "id": "en-past-experience",
+      "level": "A2",
+      "title": "询问经历：Have you ever…?",
+      "formation": "Have you ever + 过去分词…?；Yes, I have. / No, I haven't.",
+      "explanation": "询问截至现在的人生经历，常与 ever、never、before 连用。",
+      "mistake": "Have you ever 后接过去分词，不接动词原形或过去式。",
+      "example": "Have you ever tried Japanese food?",
+      "reading": "",
+      "translation": "你以前吃过日本料理吗？",
+      "questions": [
+        {
+          "prompt": "Have you ever ___ to Japan?",
+          "options": [
+            "been",
+            "go",
+            "went"
+          ],
+          "answer": 0,
+          "explanation": "现在完成时 have ever 后接过去分词 been。"
+        },
+        {
+          "prompt": "I have never ___ sushi.",
+          "options": [
+            "eat",
+            "ate",
+            "eaten"
+          ],
+          "answer": 2,
+          "explanation": "eat 的过去分词是 eaten。"
+        }
+      ]
+    },
+    {
+      "id": "en-polite-refusal",
+      "level": "A2",
+      "title": "礼貌拒绝：I'd love to, but…",
+      "formation": "I'd love to, but + 原因；I'm afraid I can't…",
+      "explanation": "先表达愿意或感谢，再说明不能接受，语气更委婉。",
+      "mistake": "不要只说 No，在邀请场景中可先感谢或表达遗憾。",
+      "example": "I'd love to join you, but I have to work tonight.",
+      "reading": "",
+      "translation": "我很想和你一起去，但今晚我得工作。",
+      "questions": [
+        {
+          "prompt": "I'd love to, but I ___ work tonight.",
+          "options": [
+            "have to",
+            "has to",
+            "having"
+          ],
+          "answer": 0,
+          "explanation": "主语 I 搭配 have to。"
+        },
+        {
+          "prompt": "礼貌拒绝邀请可以说：",
+          "options": [
+            "I'd love to, but…",
+            "No way, never.",
+            "You are wrong."
+          ],
+          "answer": 0,
+          "explanation": "先表达愿意，再委婉说明原因。"
+        }
+      ]
+    },
+    {
+      "id": "en-suggest-why-not",
+      "level": "A2",
+      "title": "提出建议：Why don't we…?",
+      "formation": "Why don't we + 动词原形…?；Let's + 动词原形",
+      "explanation": "用于和对方一起提出建议。Why don't you…? 也可向对方建议。",
+      "mistake": "Why don't we 后接动词原形；不使用 Why don't we to go。",
+      "example": "Why don't we grab a coffee after work?",
+      "reading": "",
+      "translation": "我们下班后去喝杯咖啡怎么样？",
+      "questions": [
+        {
+          "prompt": "Why don't we ___ a walk?",
+          "options": [
+            "take",
+            "takes",
+            "taking"
+          ],
+          "answer": 0,
+          "explanation": "Why don't we 后接动词原形 take。"
+        },
+        {
+          "prompt": "Let's ___ at six.",
+          "options": [
+            "meeting",
+            "meet",
+            "meets"
+          ],
+          "answer": 1,
+          "explanation": "Let's 后接动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-express-opinion",
+      "level": "B1",
+      "title": "表达观点：In my opinion… / I think…",
+      "formation": "In my opinion, + 句子；I think (that) + 句子",
+      "explanation": "表达观点时先说明立场，再补充原因或例子。",
+      "mistake": "I think 后面接完整从句；不要把 opinion 和 think 混成 I opinion。",
+      "example": "In my opinion, learning a language takes time and practice.",
+      "reading": "",
+      "translation": "我认为，学习一门语言需要时间和练习。",
+      "questions": [
+        {
+          "prompt": "In my opinion, this ___ a good idea.",
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": 0,
+          "explanation": "this 是单数主语，用 is。"
+        },
+        {
+          "prompt": "I think ___ we should leave now.",
+          "options": [
+            "what",
+            "that",
+            "to"
+          ],
+          "answer": 1,
+          "explanation": "that 可引导宾语从句，也常省略。"
+        }
+      ]
+    },
+    {
+      "id": "en-comparing-options",
+      "level": "A2",
+      "title": "比较选择：I'd rather…than…",
+      "formation": "I'd rather + 动词原形 + than + 动词原形",
+      "explanation": "表示两者之间更愿意选择哪一个。",
+      "mistake": "rather 和 than 两边的动词形式保持平行，常用动词原形。",
+      "example": "I'd rather walk than wait for the bus.",
+      "reading": "",
+      "translation": "比起等公交，我宁愿走路。",
+      "questions": [
+        {
+          "prompt": "I'd rather ___ at home than go out.",
+          "options": [
+            "stay",
+            "staying",
+            "to stay"
+          ],
+          "answer": 0,
+          "explanation": "would rather 后接动词原形。"
+        },
+        {
+          "prompt": "I'd rather walk ___ drive.",
+          "options": [
+            "then",
+            "than",
+            "to"
+          ],
+          "answer": 1,
+          "explanation": "比较选择使用 than。"
+        }
+      ]
+    },
+    {
+      "id": "en-making-requests",
+      "level": "B1",
+      "title": "提出正式请求：Would it be possible to…?",
+      "formation": "Would it be possible to + 动词原形…?",
+      "explanation": "适合工作邮件、服务咨询和较正式的请求，比 Can you…? 更委婉。",
+      "mistake": "possible 后常接 to do；不要说 possible reschedule。",
+      "example": "Would it be possible to reschedule the meeting?",
+      "reading": "",
+      "translation": "可以重新安排会议时间吗？",
+      "questions": [
+        {
+          "prompt": "Would it be possible ___ the meeting?",
+          "options": [
+            "reschedule",
+            "to reschedule",
+            "rescheduling"
+          ],
+          "answer": 1,
+          "explanation": "possible 后接 to + 动词原形。"
+        },
+        {
+          "prompt": "更委婉的正式请求是：",
+          "options": [
+            "Would it be possible to…?",
+            "Do it now.",
+            "You must…"
+          ],
+          "answer": 0,
+          "explanation": "该表达礼貌且正式。"
+        }
+      ]
+    },
+    {
+      "id": "en-conditional-real",
+      "level": "B1",
+      "title": "真实条件：If… , will…",
+      "formation": "If + 一般现在时，主句 + will + 动词原形",
+      "explanation": "描述未来可能发生的条件和结果。",
+      "mistake": "通常不在 if 条件从句中使用 will 表示普通未来条件。",
+      "example": "If I finish work early, I'll call you.",
+      "reading": "",
+      "translation": "如果我早点下班，我就给你打电话。",
+      "questions": [
+        {
+          "prompt": "If it ___ tomorrow, we'll stay home.",
+          "options": [
+            "rains",
+            "will rain",
+            "raining"
+          ],
+          "answer": 0,
+          "explanation": "if 从句用一般现在时表达未来条件。"
+        },
+        {
+          "prompt": "If you need help, I ___ you.",
+          "options": [
+            "help",
+            "will help",
+            "helped"
+          ],
+          "answer": 1,
+          "explanation": "主句用 will + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-explain-problem",
+      "level": "B1",
+      "title": "说明问题：The problem is that…",
+      "formation": "The problem is that + 句子；What happened was that + 句子",
+      "explanation": "用于解释故障、困难或误会，先概括问题再给出细节。",
+      "mistake": "that 后面需要完整句子，包含主语和谓语。",
+      "example": "The problem is that I can't access my account.",
+      "reading": "",
+      "translation": "问题是我无法登录我的账户。",
+      "questions": [
+        {
+          "prompt": "The problem is that I ___ connect to the network.",
+          "options": [
+            "can't",
+            "don't can",
+            "am not"
+          ],
+          "answer": 0,
+          "explanation": "can't 后接动词原形 connect。"
+        },
+        {
+          "prompt": "The problem is that ___ too expensive.",
+          "options": [
+            "it is",
+            "is it",
+            "it"
+          ],
+          "answer": 0,
+          "explanation": "that 从句需要完整语序 it is。"
+        }
+      ]
     }
   ]
 }
