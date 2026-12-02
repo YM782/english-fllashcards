@@ -3,10 +3,10 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 455,
+    "count": 456,
     "levels": {
       "A1": 70,
-      "A2": 85,
+      "A2": 86,
       "B1": 300
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
@@ -4106,6 +4106,15 @@
       "cat": "超市购物与数量单位",
       "ex": "I'd like a pound of apples, please.",
       "tr": "我想买一磅苹果。",
+      "level": "A2"
+    },
+    {
+      "w": "aisle",
+      "ipa": "/aɪl/",
+      "zh": "（商店、超市里的）走道；通道",
+      "cat": "超市购物与数量单位",
+      "ex": "Excuse me, which aisle is the bread in?",
+      "tr": "打扰一下，请问面包在哪条货架通道？",
       "level": "A2"
     }
   ]
