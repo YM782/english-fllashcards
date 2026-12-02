@@ -130,7 +130,7 @@ function renderList(){
 }
 function renderArticle(){
  const a=articles[current];showTranslation=false;
- $('article').innerHTML='<div class="article-head"><div><span class="tag">'+esc(a.topic)+' · B1</span><h2>'+esc(a.title)+'</h2><div class="meta">阅读约 '+a.minutes+' 分钟 · '+a.questions.length+' 道理解题</div></div><div class="meta">文章 '+(current+1)+' / '+articles.length+'</div></div>'+
+ $('article').innerHTML='<div class="article-head"><div><span class="tag">'+esc(a.topic)+' · '+esc(a.level||'B1')+'</span><h2>'+esc(a.title)+'</h2><div class="meta">阅读约 '+a.minutes+' 分钟 · '+a.questions.length+' 道理解题</div></div><div class="meta">文章 '+(current+1)+' / '+articles.length+'</div></div>'+
  '<div class="actions"><button class="btn primary" id="readAloud">🔊 美式朗读</button><button class="btn" id="toggleTranslation">显示中文参考</button></div>'+
  '<div class="passage" id="passage">'+esc(a.passage)+'</div><div class="translation" id="translation" hidden>'+esc(a.translation)+'</div>'+
  '<h3>核心词汇</h3><div class="vocab">'+a.vocab.map(v=>'<div class="vocab-item"><b>'+esc(v[0])+'</b><small>'+esc(v[1])+' · '+esc(v[2])+'</small></div>').join('')+'</div>'+
