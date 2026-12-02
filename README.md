@@ -14,10 +14,10 @@
 ## 词库
 
 - `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
-- `cefr-vocabulary.json`：450 个 A1–B1 词汇，其中 A1 70 个、A2 80 个、B1 300 个。
-- 全站分级词库合计：566 个词条（Pre-A1 116 + A1–B1 450）。
+- `cefr-vocabulary.json`：455 个 A1–B1 词汇，其中 A1 70 个、A2 85 个、B1 300 个。
+- 全站分级词库合计：571 个词条（Pre-A1 116 + A1–B1 455）。
 - 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
-- 词库含单词与常用短语；B1 部分也收录少量职场和数字生活拓展词。
+- 词库含单词与常用短语；包含“超市购物与数量单位”主题，如 bottle of、carton、loaf of、dozen 和 pound。
 
 ## 闯关游戏
 
