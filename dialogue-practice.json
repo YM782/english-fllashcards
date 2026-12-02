@@ -1366,6 +1366,77 @@
           "explanation": "Friend 2 needs to help their family in the morning."
         }
       ]
+    },
+    {
+      "id": "en-b2-it-job-interview",
+      "title": "An IT support interview: explaining a troubleshooting process",
+      "category": "Technology and career",
+      "level": "B2",
+      "goal": "Describe a structured troubleshooting process, explain how evidence is gathered, and communicate clearly without overstating experience.",
+      "roles": {
+        "A": "Interviewer",
+        "B": "Candidate"
+      },
+      "phrases": [
+        "I'd start by narrowing down the scope.",
+        "I'd check the logs and reproduce the issue.",
+        "I'd document each step.",
+        "If necessary, I'd escalate the issue with clear evidence."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How would you approach a report that several employees cannot access an internal application?",
+          "zh": "如果有人报告多名员工无法访问内部应用程序，你会如何处理？"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd first establish the scope: whether the issue affects one user, a particular team, or the entire organization.",
+          "zh": "我会先确定影响范围：问题只影响一名用户、某个团队，还是整个组织。"
+        },
+        {
+          "speaker": "A",
+          "text": "What would you check next?",
+          "zh": "接下来你会检查什么？"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd verify network connectivity, check the application's status, and review relevant logs for errors.",
+          "zh": "我会检查网络连接、应用程序状态，并查看相关日志中的错误。"
+        },
+        {
+          "speaker": "A",
+          "text": "What if you couldn't identify the cause?",
+          "zh": "如果你无法确定原因呢？"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd document what I've tested, preserve the relevant evidence, and escalate the issue to the appropriate team.",
+          "zh": "我会记录已经测试过的内容，保留相关证据，并将问题升级给适当的团队。"
+        },
+        {
+          "speaker": "A",
+          "text": "How would you keep users informed?",
+          "zh": "你会如何让用户了解进展？"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd provide concise updates, explain what is known and unknown, and avoid promising a resolution time without sufficient evidence.",
+          "zh": "我会简明地更新进展，解释哪些情况已经明确、哪些仍不确定，并避免在证据不足时承诺解决时间。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the candidate's first step?",
+          "options": [
+            "Reinstall the application immediately.",
+            "Establish the scope of the issue.",
+            "Blame the network team."
+          ],
+          "answerIndex": 1,
+          "explanation": "The candidate first determines how many users or teams are affected."
+        }
+      ]
     }
   ]
 }
