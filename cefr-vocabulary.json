@@ -5268,6 +5268,123 @@
       "ex": "The conclusion rests on a tenuous connection between two events.",
       "tr": "这一结论建立在两个事件之间牵强的联系之上。",
       "level": "C2"
+    },
+    {
+      "w": "accountability",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "zh": "问责；责任担当",
+      "cat": "职场与治理",
+      "ex": "Clear accountability makes it easier to identify who is responsible for a decision.",
+      "tr": "明确的问责机制有助于确定谁应对一项决定负责。",
+      "level": "C1"
+    },
+    {
+      "w": "counterpart",
+      "ipa": "/ˈkaʊntɚˌpɑːrt/",
+      "zh": "对应的人或物；同行",
+      "cat": "工作与合作",
+      "ex": "I discussed the proposal with my counterpart at the Tokyo office.",
+      "tr": "我和东京办公室的对接同事讨论了这项提案。",
+      "level": "B2"
+    },
+    {
+      "w": "corroborate",
+      "ipa": "/kəˈrɑːbəˌreɪt/",
+      "zh": "证实；提供佐证",
+      "cat": "调查与研究",
+      "ex": "The witness's account was corroborated by independent records.",
+      "tr": "证人的陈述得到了独立记录的佐证。",
+      "level": "C1"
+    },
+    {
+      "w": "contentious",
+      "ipa": "/kənˈtenʃəs/",
+      "zh": "有争议的；引发争论的",
+      "cat": "社会与政策",
+      "ex": "The proposed changes remain contentious among local residents.",
+      "tr": "拟议中的改革在当地居民中仍然存在争议。",
+      "level": "C1"
+    },
+    {
+      "w": "disseminate",
+      "ipa": "/dɪˈseməˌneɪt/",
+      "zh": "传播；散布信息",
+      "cat": "沟通与研究",
+      "ex": "The agency publishes guides to disseminate reliable information.",
+      "tr": "该机构发布指南以传播可靠信息。",
+      "level": "C1"
+    },
+    {
+      "w": "untenable",
+      "ipa": "/ʌnˈtenəbəl/",
+      "zh": "站不住脚的；难以维持的",
+      "cat": "批判性思维",
+      "ex": "The original argument became untenable once its central assumption was disproved.",
+      "tr": "核心假设一经证伪，原有论点便站不住脚了。",
+      "level": "C2"
+    },
+    {
+      "w": "inadvertent",
+      "ipa": "/ˌɪnədˈvɝːtənt/",
+      "zh": "非故意的；无意中发生的",
+      "cat": "法律与职场",
+      "ex": "The disclosure was inadvertent, but the organization still had to report it.",
+      "tr": "这次披露并非故意，但该组织仍必须报告此事。",
+      "level": "C2"
+    },
+    {
+      "w": "protracted",
+      "ipa": "/proʊˈtræktɪd/",
+      "zh": "长期持续的；拖延很久的",
+      "cat": "谈判与争议",
+      "ex": "The dispute followed a protracted legal process involving several appeals.",
+      "tr": "这场争议经历了漫长的法律程序，其中包括多次上诉。",
+      "level": "C2"
+    },
+    {
+      "w": "plausible",
+      "ipa": "/ˈplɔːzəbəl/",
+      "zh": "看似合理的；貌似可信的",
+      "cat": "批判性阅读",
+      "ex": "That is a plausible explanation, but it needs to be tested against the evidence.",
+      "tr": "这是一个看似合理的解释，但仍需用证据检验。",
+      "level": "C1"
+    },
+    {
+      "w": "discretion",
+      "ipa": "/dɪˈskreʃən/",
+      "zh": "谨慎；自行决定权；酌情权",
+      "cat": "职场与制度",
+      "ex": "Managers may use their discretion, provided that the rules are applied consistently.",
+      "tr": "只要规则得到一致适用，管理人员可以酌情处理。",
+      "level": "C1"
+    },
+    {
+      "w": "pervasive",
+      "ipa": "/pɚˈveɪsɪv/",
+      "zh": "普遍存在的；无处不在的",
+      "cat": "社会与科技",
+      "ex": "The report examines the pervasive influence of digital platforms on public debate.",
+      "tr": "报告研究了数字平台对公共讨论无处不在的影响。",
+      "level": "C1"
+    },
+    {
+      "w": "incongruous",
+      "ipa": "/ɪnˈkɑːŋɡruəs/",
+      "zh": "不协调的；不相称的",
+      "cat": "高级阅读",
+      "ex": "The official explanation seemed incongruous with the evidence presented later.",
+      "tr": "官方解释似乎与后来呈现的证据不相吻合。",
+      "level": "C2"
+    },
+    {
+      "w": "ostensible",
+      "ipa": "/ɑːˈstensəbəl/",
+      "zh": "表面上的；据称的",
+      "cat": "正式评论",
+      "ex": "The ostensible purpose of the measure was efficiency, although its effects were broader.",
+      "tr": "这项措施表面上的目的是提高效率，尽管其影响范围更广。",
+      "level": "C2"
     }
   ]
 }
