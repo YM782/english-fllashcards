@@ -4712,12 +4712,12 @@
       "level": "B2"
     },
     {
-      "w": "consequence",
-      "ipa": "/ˈkɑːnsəˌkwens/",
-      "zh": "后果；结果",
-      "cat": "社会与表达",
-      "ex": "Every major decision has consequences that deserve careful thought.",
-      "tr": "每个重大决定都有值得认真考虑的后果。",
+      "w": "implement",
+      "ipa": "/ˈɪmpləˌment/",
+      "zh": "实施；执行",
+      "cat": "工作与政策",
+      "ex": "The organization plans to implement the new security policy next month.",
+      "tr": "该组织计划下个月实施新的安全政策。",
       "level": "B2"
     },
     {
@@ -4766,12 +4766,12 @@
       "level": "B2"
     },
     {
-      "w": "efficient",
-      "ipa": "/ɪˈfɪʃənt/",
-      "zh": "高效的",
-      "cat": "工作与科技",
-      "ex": "A clear checklist makes the process more efficient.",
-      "tr": "清晰的检查清单能让流程更高效。",
+      "w": "inevitable",
+      "ipa": "/ɪnˈevɪtəbəl/",
+      "zh": "不可避免的",
+      "cat": "社会与表达",
+      "ex": "Some disruption is inevitable during a major system upgrade.",
+      "tr": "大型系统升级期间出现一些中断是不可避免的。",
       "level": "B2"
     },
     {
@@ -4793,21 +4793,21 @@
       "level": "B2"
     },
     {
-      "w": "flexible",
-      "ipa": "/ˈfleksəbəl/",
-      "zh": "灵活的；可变通的",
-      "cat": "工作与生活",
-      "ex": "The employer offers flexible working hours.",
-      "tr": "雇主提供灵活的工作时间。",
+      "w": "widespread",
+      "ipa": "/ˈwaɪdˌspred/",
+      "zh": "广泛的；普遍的",
+      "cat": "社会与科技",
+      "ex": "The change received widespread support from local residents.",
+      "tr": "这项变化得到了当地居民的广泛支持。",
       "level": "B2"
     },
     {
-      "w": "impact",
-      "ipa": "/ˈɪmˌpækt/",
-      "zh": "影响；冲击",
-      "cat": "社会与科技",
-      "ex": "The policy may have a significant impact on small businesses.",
-      "tr": "这项政策可能对小企业产生重大影响。",
+      "w": "emerge",
+      "ipa": "/ɪˈmɝːdʒ/",
+      "zh": "出现；显现",
+      "cat": "分析与表达",
+      "ex": "Several problems emerged during the final review.",
+      "tr": "最终审查期间出现了几个问题。",
       "level": "B2"
     },
     {
@@ -4829,30 +4829,30 @@
       "level": "B2"
     },
     {
-      "w": "negotiate",
-      "ipa": "/nɪˈɡoʊʃiˌeɪt/",
-      "zh": "协商；谈判",
-      "cat": "职场与社会",
-      "ex": "They negotiated a new agreement that benefited both sides.",
-      "tr": "他们协商达成了一项对双方都有利的新协议。",
+      "w": "substantial",
+      "ipa": "/səbˈstænʃəl/",
+      "zh": "大量的；相当大的",
+      "cat": "工作与分析",
+      "ex": "The proposal would require a substantial investment in training.",
+      "tr": "这项提案需要在培训方面进行相当大的投入。",
       "level": "B2"
     },
     {
-      "w": "perspective",
-      "ipa": "/pɚˈspektɪv/",
-      "zh": "视角；观点",
-      "cat": "思维与表达",
-      "ex": "Try to consider the issue from the employee's perspective.",
-      "tr": "试着从员工的角度考虑这个问题。",
+      "w": "acquire",
+      "ipa": "/əˈkwaɪɚ/",
+      "zh": "获得；习得",
+      "cat": "学习与发展",
+      "ex": "You can acquire practical skills through supervised projects.",
+      "tr": "你可以通过有指导的项目获得实践技能。",
       "level": "B2"
     },
     {
-      "w": "reliable",
-      "ipa": "/rɪˈlaɪəbəl/",
-      "zh": "可靠的；可信赖的",
-      "cat": "工作与生活",
-      "ex": "We need a reliable source before sharing this information.",
-      "tr": "分享这条信息之前，我们需要一个可靠的信息来源。",
+      "w": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "zh": "不情愿的；勉强的",
+      "cat": "交流与工作",
+      "ex": "She was reluctant to share personal information without a clear reason.",
+      "tr": "在没有明确理由的情况下，她不愿分享个人信息。",
       "level": "B2"
     },
     {
