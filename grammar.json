@@ -1660,6 +1660,190 @@
           "explanation": "However + 形容词 + 主谓，表示无论论点多么有说服力，仍然需要证据。"
         }
       ]
+    },
+    {
+      "id": "en-c1-evidence-vs-claim",
+      "level": "C1",
+      "title": "区分证据与主张：Evidence vs. claim",
+      "formation": "Evidence suggests / indicates / supports + claim",
+      "explanation": "在学术与专业表达中，必须区分可核实的证据与基于证据提出的解释。suggests 和 indicates 通常比 proves 更谨慎。",
+      "mistake": "不要在证据不足时随意使用 proves；相关性、单一案例或个人陈述通常不足以证明因果关系。",
+      "example": "The available data suggest a correlation, but they do not establish causation.",
+      "reading": "",
+      "translation": "现有数据表明二者存在相关性，但并不能确立因果关系。",
+      "questions": [
+        {
+          "prompt": "The report ___ that further investigation is necessary; it does not prove misconduct.",
+          "options": [
+            "suggests",
+            "guarantees",
+            "contradicts"
+          ],
+          "answer": 0,
+          "explanation": "suggests 表示证据指向某种可能性，语气比 proves 更审慎。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-inversion-only-if",
+      "level": "C1",
+      "title": "Only if 引导的部分倒装",
+      "formation": "Only if + 从句 + 助动词／情态动词 + 主语 + 动词",
+      "explanation": "Only if 将必要条件放在句首时，主句通常使用部分倒装，以突出条件。",
+      "mistake": "倒装发生在主句，不是 if 从句；不要写成 Only if can we verify the data。",
+      "example": "Only if the data are independently verified can the conclusion be trusted.",
+      "reading": "",
+      "translation": "只有数据经过独立核实，这个结论才值得信任。",
+      "questions": [
+        {
+          "prompt": "Only if the risks are assessed ___ the project proceed.",
+          "options": [
+            "the project can",
+            "can the project",
+            "the project"
+          ],
+          "answer": 1,
+          "explanation": "Only if 置于句首，主句部分倒装：can the project proceed。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-participle-clause",
+      "level": "C1",
+      "title": "分词短语压缩原因与背景",
+      "formation": "Having + past participle, 主句… / V-ing, 主句…",
+      "explanation": "分词结构可以压缩从句，使正式写作更紧凑。Having done 常强调动作先于主句发生。",
+      "mistake": "分词短语的逻辑主语必须与主句主语一致，避免悬垂分词。",
+      "example": "Having reviewed the audit findings, the committee recommended further action.",
+      "reading": "",
+      "translation": "审阅审计结果后，委员会建议采取进一步行动。",
+      "questions": [
+        {
+          "prompt": "___ the evidence, the panel issued its recommendations.",
+          "options": [
+            "Having reviewed",
+            "Have reviewed",
+            "To reviewing"
+          ],
+          "answer": 0,
+          "explanation": "Having reviewed 表示先完成审查，再发布建议。"
+        }
+      ]
+    },
+    {
+      "id": "en-c1-cleft-what",
+      "level": "C1",
+      "title": "What 主语从句强调重点",
+      "formation": "What + clause + be + focus",
+      "explanation": "What 引导的名词性从句可以把真正重要的信息放在句首，适合演讲、报告和论证。",
+      "mistake": "What 从句在整体上充当主语；不要把 what 和 that 随意互换。",
+      "example": "What matters most is whether the policy works in practice.",
+      "reading": "",
+      "translation": "最重要的是这项政策在实践中是否有效。",
+      "questions": [
+        {
+          "prompt": "___ matters is how the decision is implemented.",
+          "options": [
+            "What",
+            "Which it",
+            "That what"
+          ],
+          "answer": 0,
+          "explanation": "What matters 作主语从句，表示“重要的事情”。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-subjunctive-recommend",
+      "level": "C2",
+      "title": "正式建议中的虚拟语气",
+      "formation": "It is essential / recommended that + 主语 + 动词原形",
+      "explanation": "在正式英语中，表示建议、要求、必要性的 that 从句可使用动词原形虚拟语气。",
+      "mistake": "不要因主语是第三人称单数而添加 -s；例如 should be 或 be，而不是 is。",
+      "example": "It is essential that every incident be documented and independently reviewed.",
+      "reading": "",
+      "translation": "每一起事件都必须记录在案并接受独立审查，这一点至关重要。",
+      "questions": [
+        {
+          "prompt": "The panel recommended that the procedure ___ revised.",
+          "options": [
+            "is",
+            "be",
+            "was"
+          ],
+          "answer": 1,
+          "explanation": "recommend that 后的正式虚拟语气使用动词原形 be。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-inversion-hardly",
+      "level": "C2",
+      "title": "Hardly / Scarcely 的时间倒装",
+      "formation": "Hardly had + 主语 + 过去分词 + when + 一般过去时",
+      "explanation": "Hardly 或 scarcely 放在句首时，主句使用过去完成时倒装，表示一件事刚发生另一件事就发生。",
+      "mistake": "常用搭配是 hardly…when，不要误写成 hardly…than。",
+      "example": "Hardly had the investigation begun when new evidence emerged.",
+      "reading": "",
+      "translation": "调查刚一开始，新的证据就出现了。",
+      "questions": [
+        {
+          "prompt": "Hardly ___ the meeting started when the alarm went off.",
+          "options": [
+            "had",
+            "has",
+            "did"
+          ],
+          "answer": 0,
+          "explanation": "Hardly had + 主语 + 过去分词 + when。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-concessive-may",
+      "level": "C2",
+      "title": "May…，but… 的让步结构",
+      "formation": "主语 + may + 动词…, but + 主句",
+      "explanation": "may 在这里表示承认某种可能或优点，再用 but 引出限制或反面因素，适合平衡论证。",
+      "mistake": "不要把 may 误解为单纯将来时；此处常表示“或许确实……，但……”。",
+      "example": "The proposal may be well intentioned, but its practical consequences remain uncertain.",
+      "reading": "",
+      "translation": "这项提案或许出于善意，但其实际后果仍不确定。",
+      "questions": [
+        {
+          "prompt": "The system may be efficient, but it ___ adequate safeguards.",
+          "options": [
+            "does not necessarily provide",
+            "necessarily provides",
+            "providing"
+          ],
+          "answer": 0,
+          "explanation": "does not necessarily provide 表示效率并不必然意味着具备充分保障。"
+        }
+      ]
+    },
+    {
+      "id": "en-c2-nominalisation",
+      "level": "C2",
+      "title": "名词化：让正式写作更紧凑",
+      "formation": "动词／形容词 → 名词短语；the implementation / assessment / likelihood of…",
+      "explanation": "名词化常见于报告、政策文件和学术写作，可以把过程或性质作为讨论对象，但过度使用会让句子生硬。",
+      "mistake": "避免连续堆叠多个抽象名词；必要时改回清晰的动词句。",
+      "example": "The implementation of the recommendations will require sustained oversight.",
+      "reading": "",
+      "translation": "这些建议的实施需要持续监督。",
+      "questions": [
+        {
+          "prompt": "Choose the clearest formal noun form of 'assess'.",
+          "options": [
+            "assessment",
+            "assessful",
+            "assessingness"
+          ],
+          "answer": 0,
+          "explanation": "assessment 是 assess 的常用名词形式。"
+        }
+      ]
     }
   ]
 }
