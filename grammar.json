@@ -1844,6 +1844,144 @@
           "explanation": "assessment 是 assess 的常用名词形式。"
         }
       ]
+    },
+    {
+      "id": "en-a2-polite-request-could",
+      "level": "A2",
+      "title": "礼貌请求：Could you…? / Could I…?",
+      "formation": "Could you + 动词原形…?；Could I + 动词原形…?",
+      "explanation": "Could 比 Can 更委婉，常用于向陌生人、店员或同事提出请求，也可以询问是否允许自己做某事。",
+      "mistake": "Could 后面必须接动词原形，不加 to，也不加 -s。",
+      "example": "Could you speak a little more slowly? Could I have a receipt, please?",
+      "reading": "",
+      "translation": "你能说得慢一点吗？可以给我一张收据吗？",
+      "questions": [
+        {
+          "prompt": "___ you show me the way to the station, please?",
+          "options": [
+            "Could",
+            "Are",
+            "Do"
+          ],
+          "answer": 0,
+          "explanation": "礼貌请求使用 Could you + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-a2-present-continuous-arrangement",
+      "level": "A2",
+      "title": "现在进行时表示已安排的将来",
+      "formation": "am / is / are + V-ing + 将来时间",
+      "explanation": "当计划已经安排好，尤其是见面、出行、预约时，可以用现在进行时表达将来。",
+      "mistake": "通常要有 tomorrow、tonight、next week 等将来时间背景，避免和正在发生的动作混淆。",
+      "example": "I'm meeting a friend after work tomorrow.",
+      "reading": "",
+      "translation": "我明天下班后要和朋友见面。",
+      "questions": [
+        {
+          "prompt": "We ___ dinner with our neighbors tonight.",
+          "options": [
+            "are having",
+            "have had",
+            "had"
+          ],
+          "answer": 0,
+          "explanation": "已经安排好的今晚活动可以用现在进行时表示将来。"
+        }
+      ]
+    },
+    {
+      "id": "en-b1-used-to",
+      "level": "B1",
+      "title": "过去常常：used to + 动词原形",
+      "formation": "主语 + used to + 动词原形",
+      "explanation": "描述过去经常发生、但现在已经不再如此的习惯或状态。",
+      "mistake": "used to 后面接动词原形；不要与 be used to + 名词／动名词（习惯于）混淆。",
+      "example": "I used to take the bus to work, but now I walk.",
+      "reading": "",
+      "translation": "我以前坐公交上班，但现在步行。",
+      "questions": [
+        {
+          "prompt": "I ___ live near the station, but I moved last year.",
+          "options": [
+            "used to",
+            "am used to",
+            "use to"
+          ],
+          "answer": 0,
+          "explanation": "肯定句表示过去习惯，用 used to + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-b1-first-conditional",
+      "level": "B1",
+      "title": "真实条件句：If + 一般现在时",
+      "formation": "If + 一般现在时，主语 + will / can / may + 动词原形",
+      "explanation": "用于谈论未来真实可能发生的条件及其结果。",
+      "mistake": "通常不要在 if 从句中使用 will；把 will 放在主句。",
+      "example": "If it rains tomorrow, we'll stay at home.",
+      "reading": "",
+      "translation": "如果明天下雨，我们就待在家里。",
+      "questions": [
+        {
+          "prompt": "If I finish early, I ___ you.",
+          "options": [
+            "will call",
+            "called",
+            "am call"
+          ],
+          "answer": 0,
+          "explanation": "if 从句用一般现在时，主句用 will + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-b1-present-perfect-experience",
+      "level": "B1",
+      "title": "现在完成时谈经历：Have you ever…?",
+      "formation": "Have / Has + 主语 + ever + 过去分词…?",
+      "explanation": "询问或描述截至现在的人生经历，不强调具体发生时间。",
+      "mistake": "如果明确说了 yesterday、last year 等过去时间，通常改用一般过去时。",
+      "example": "Have you ever been to Japan? I've never tried sushi like this.",
+      "reading": "",
+      "translation": "你去过日本吗？我从来没吃过这种寿司。",
+      "questions": [
+        {
+          "prompt": "___ you ever tried Japanese curry?",
+          "options": [
+            "Have",
+            "Did",
+            "Are"
+          ],
+          "answer": 0,
+          "explanation": "询问截至现在的经历，使用 Have you ever + 过去分词。"
+        }
+      ]
+    },
+    {
+      "id": "en-b1-too-enough",
+      "level": "B1",
+      "title": "too 与 enough：太……／足够……",
+      "formation": "too + 形容词；形容词 + enough；enough + 名词",
+      "explanation": "too 表示超过合适程度，常带负面结果；enough 表示达到所需程度。",
+      "mistake": "enough 放在形容词后面，但放在名词前面：warm enough / enough time。",
+      "example": "This room is too small for us, but the other one is big enough.",
+      "reading": "",
+      "translation": "这个房间对我们来说太小了，但另一个房间足够大。",
+      "questions": [
+        {
+          "prompt": "We don't have ___ time to catch the next train.",
+          "options": [
+            "enough",
+            "too",
+            "many"
+          ],
+          "answer": 0,
+          "explanation": "enough 放在不可数名词 time 前，表示时间充足。"
+        }
+      ]
     }
   ]
 }
