@@ -14,8 +14,8 @@
 ## 词库
 
 - `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
-- `cefr-vocabulary.json`：466 个 A1–B1 词汇，其中 A1 74 个、A2 92 个、B1 300 个。
-- 全站分级词库合计：582 个词条（Pre-A1 116 + A1–B1 466）。
+- `cefr-vocabulary.json`：481 个 A1–B1 词汇，其中 A1 78 个、A2 100 个、B1 303 个。
+- 全站分级词库合计：597 个词条（Pre-A1 116 + A1–B1 481）。
 - 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
 - 词库含单词与常用短语；包含“超市购物与数量单位”主题，如 bottle of、carton、loaf of、dozen、pound、aisle、supermarket、grocery、shopping cart、basket、checkout、cashier、receipt、discount、bargain、dairy、frozen、fresh、ingredients 和 total。
 
@@ -47,8 +47,9 @@ B1 词汇主题参考 Cambridge English《B1 Preliminary and Preliminary for Sch
 ## 语法学习与练习
 
 - 页面：https://ym782.github.io/english-fllashcards/grammar.html
-- 24 个 A1–B1 学习主题、48 道原创选择题；每个主题包含句型、讲解、例句、中文翻译和易错点。
+- 34 个 A1–B1 学习主题、68 道原创选择题；每个主题包含句型、讲解、例句、中文翻译和易错点。
 - 支持等级与关键词筛选、错题本、到期复习和设备语音朗读。
 - 答错后 10 分钟进入到期复习；到期前马上改对不会推迟该题的复习时间。独立答对后间隔逐步增加，最长 30 天。
 - 语法记录使用独立浏览器存储键，保留既有词汇、闯关与阅读进度。无法写入浏览器存储时页面会提示。
-- 本轮新增 80 个去重的实用词汇（A1 40、A2 40），含美式 IPA、中文释义及原创双语例句。分级用于学习安排，不是官方完整词表。
+- 2026-12-02 新增 10 个高频交流语法主题：礼貌请求、表达想要与需要、近期计划、义务、频率提问、委婉征求许可、耗时表达、表达期待和提出建议。每个主题含原创例句、中文翻译、易错点与练习题。
+- 当前新增 15 个去重的高频日常词汇与短语，包含 by the way、sounds good、make sure、pick up、figure out 等；保留美式 IPA 和双语例句。词库等级用于学习安排，不是官方完整词表。
