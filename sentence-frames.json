@@ -3763,40 +3763,19 @@
       "translationTemplate": "你越{0}，就会越有信心。",
       "slots": [
         {
-          "name": "替换部分 1",
+          "name": "替换部分",
           "options": [
             {
-              "text": "y",
-              "zh": "o"
+              "text": "you practice",
+              "zh": "练习"
             },
             {
-              "text": "练",
-              "zh": "习"
-            }
-          ]
-        },
-        {
-          "name": "替换部分 2",
-          "options": [
-            {
-              "text": "y",
-              "zh": "o"
+              "text": "you listen carefully",
+              "zh": "认真听"
             },
             {
-              "text": "听"
-            }
-          ]
-        },
-        {
-          "name": "替换部分 3",
-          "options": [
-            {
-              "text": "y",
-              "zh": "o"
-            },
-            {
-              "text": "使",
-              "zh": "用"
+              "text": "you use English every day",
+              "zh": "每天使用英语"
             }
           ]
         }
