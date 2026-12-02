@@ -5795,6 +5795,156 @@
         }
       ],
       "note": "end up 后面常接动名词，表示最终结果与原计划可能不同。"
+    },
+    {
+      "id": "en-c1-frame-128",
+      "category": "精确澄清",
+      "level": "C1",
+      "pattern": "What I mean by… is…",
+      "template": "What I mean by {0} is {1}.",
+      "translationTemplate": "我所说的{0}，指的是{1}。",
+      "slots": [
+        {
+          "name": "概念",
+          "options": [
+            {
+              "text": "a practical solution",
+              "zh": "实际可行的解决方案"
+            }
+          ]
+        },
+        {
+          "name": "解释",
+          "options": [
+            {
+              "text": "one that can be implemented with the resources available",
+              "zh": "能够利用现有资源实施的方案"
+            }
+          ]
+        }
+      ],
+      "note": "用于定义术语或消除误解。"
+    },
+    {
+      "id": "en-c1-frame-129",
+      "category": "审慎表达",
+      "level": "C1",
+      "pattern": "There is little evidence to suggest…",
+      "template": "There is little evidence to suggest that {0}.",
+      "translationTemplate": "几乎没有证据表明{0}。",
+      "slots": [
+        {
+          "name": "判断",
+          "options": [
+            {
+              "text": "the change caused the outage",
+              "zh": "这次变更导致了服务中断"
+            },
+            {
+              "text": "the two events are directly related",
+              "zh": "这两个事件存在直接关联"
+            }
+          ]
+        }
+      ],
+      "note": "适合分析报告；避免将猜测写成事实。"
+    },
+    {
+      "id": "en-c1-frame-130",
+      "category": "权衡利弊",
+      "level": "C1",
+      "pattern": "The benefits need to be weighed against…",
+      "template": "The benefits need to be weighed against {0}.",
+      "translationTemplate": "需要将这些好处与{0}进行权衡。",
+      "slots": [
+        {
+          "name": "代价",
+          "options": [
+            {
+              "text": "the potential security risks",
+              "zh": "潜在安全风险"
+            },
+            {
+              "text": "the long-term maintenance costs",
+              "zh": "长期维护成本"
+            }
+          ]
+        }
+      ],
+      "note": "用于决策分析和正式讨论。"
+    },
+    {
+      "id": "en-c1-frame-131",
+      "category": "提出条件",
+      "level": "C1",
+      "pattern": "Provided that…",
+      "template": "We can proceed, provided that {0}.",
+      "translationTemplate": "只要{0}，我们就可以继续推进。",
+      "slots": [
+        {
+          "name": "条件",
+          "options": [
+            {
+              "text": "the security review is completed",
+              "zh": "安全审查完成"
+            },
+            {
+              "text": "all stakeholders agree",
+              "zh": "所有相关方达成一致"
+            }
+          ]
+        }
+      ],
+      "note": "表示明确条件，比 if 更正式。"
+    },
+    {
+      "id": "en-c2-frame-132",
+      "category": "限定结论",
+      "level": "C2",
+      "pattern": "To the extent that…",
+      "template": "To the extent that {0}, the conclusion remains valid.",
+      "translationTemplate": "在{0}这一范围内，该结论仍然成立。",
+      "slots": [
+        {
+          "name": "适用范围",
+          "options": [
+            {
+              "text": "the underlying assumptions hold",
+              "zh": "基础假设成立"
+            }
+          ]
+        }
+      ],
+      "note": "用于严格限定结论的适用范围。"
+    },
+    {
+      "id": "en-c2-frame-133",
+      "category": "承认局限",
+      "level": "C2",
+      "pattern": "This is not to say that…",
+      "template": "This is not to say that {0}; rather, {1}.",
+      "translationTemplate": "这并不是说{0}；更准确地说，{1}。",
+      "slots": [
+        {
+          "name": "避免误解",
+          "options": [
+            {
+              "text": "the proposal has no merit",
+              "zh": "这项提议毫无价值"
+            }
+          ]
+        },
+        {
+          "name": "真正观点",
+          "options": [
+            {
+              "text": "its advantages need to be assessed alongside its costs",
+              "zh": "需要将其优点与成本一并评估"
+            }
+          ]
+        }
+      ],
+      "note": "用于防止读者把限定观点误解成绝对否定。"
     }
   ]
 }
