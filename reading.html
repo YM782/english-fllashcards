@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17365f">
-<title>B1 英语阅读训练 · English Reading Lab</title>
+<title>B1–C2 英语阅读训练 · English Reading Lab</title>
 <style>
 :root{--navy:#17365f;--blue:#315fc7;--ink:#1d293b;--muted:#64748b;--line:#e2e8f0;--paper:#fff;--bg:#f4f7fb;--green:#18794e;--green-bg:#eaf7ef;--red:#b42318;--red-bg:#fff0ee}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -32,9 +32,9 @@ footer{color:var(--muted);font-size:12px;margin:18px 4px}
 <body>
 <div class="wrap">
 <header>
- <div class="eyebrow">AMERICAN ENGLISH · B1 READING LAB</div>
- <h1>B1 英语阅读训练</h1>
- <p>原创生活与职场短文 · 阅读理解 · 美式朗读 · 核心词汇。先读英文，再做题，最后查看中文参考。</p>
+ <div class="eyebrow">AMERICAN ENGLISH · B1–C2 READING LAB</div>
+ <h1>B1–C2 英语阅读训练</h1>
+ <p>从生活短文到学术与公共议题 · 阅读理解 · 美式朗读 · 高阶词汇。先读英文，再做题，最后查看中文参考。</p>
  <div class="toplinks"><a href="./grammar.html">语法练习</a>
   <a href="./index.html">← 发音卡片</a>
   <a href="./game.html">闯关游戏</a>
@@ -42,7 +42,7 @@ footer{color:var(--muted);font-size:12px;margin:18px 4px}
  </div>
 </header>
 <div class="stats">
- <div class="stat"><b id="readDone">0 / 4</b><span>已完成文章</span></div>
+ <div class="stat"><b id="readDone">0 / 6</b><span>已完成文章</span></div>
  <div class="stat"><b id="readBest">0%</b><span>最高正确率</span></div>
  <div class="stat"><b id="readStreak">0</b><span>连续答对题数</span></div>
 </div>
@@ -97,6 +97,26 @@ questions:[
 {q:'What happened when residents shared their opinions?',c:['Everyone agreed immediately.','The project was cancelled.','They found several ideas they could support together.','The council ignored the discussion.'],a:2,why:'居民虽然并非事事意见一致，但找到了一些共同支持的方案。'},
 {q:'What is the main lesson of the passage?',c:['Public decisions should never change.','Only experts should discuss local services.','Listening and participation can improve public services.','Surveys always produce perfect results.'],a:2,why:'文章主旨是：倾听、尊重讨论和公众参与有助于改善公共服务。'}
 ]}
+,
+{id:'c1-evidence',level:'C1',title:'Why Evidence Needs Context',topic:'Research and Critical Thinking',minutes:5,
+passage:"Evidence is essential to sound decision-making, but evidence rarely speaks entirely for itself. A statistic may appear decisive until we examine how it was collected, which groups were included, and what the measurement actually represents. For example, a fall in reported complaints might indicate that a service has improved. It could also mean that people have become less willing to report problems because the process is confusing or they no longer trust the institution. These explanations are not equally likely in every case, but both deserve consideration. Researchers therefore compare different kinds of information rather than relying on a single indicator. They may examine administrative records, independent audits, court decisions, interviews, and changes over time. This approach does not eliminate uncertainty. Instead, it makes uncertainty visible and allows readers to judge how strong a conclusion really is. A credible report should distinguish what has been demonstrated, what is suggested, and what remains unknown.",
+translation:"证据对于合理决策至关重要，但证据很少能够完全自行说明问题。一项统计数据看起来可能很有决定性，但当我们考察它是如何收集的、包含哪些群体，以及实际测量的是什么时，情况就可能不同。例如，投诉数量下降可能意味着服务有所改善；也可能意味着流程令人困惑，或人们不再信任相关机构，因此更不愿意举报问题。这些解释在不同情况下的可能性并不相同，但都值得考虑。因此，研究人员会比较不同类型的信息，而不是依赖单一指标。他们可能会查看行政记录、独立审计、法院判决、访谈以及随时间发生的变化。这种方法无法消除不确定性，而是让不确定性变得清晰，使读者能够判断结论究竟有多可靠。可信的报告应区分已经得到证明的内容、有证据暗示的内容，以及仍然未知的部分。",
+vocab:[['decisive','/dɪˈsaɪsɪv/','决定性的'],['indicator','/ˈɪndɪˌkeɪtɚ/','指标'],['administrative record','/ədˈmɪnɪˌstreɪtɪv ˈrekɚd/','行政记录'],['independent audit','/ˌɪndɪˈpendənt ˈɔːdɪt/','独立审计'],['credible','/ˈkredəbəl/','可信的'],['uncertainty','/ʌnˈsɝːtənti/','不确定性']],
+questions:[
+{q:'Why might a decline in reported complaints be difficult to interpret?',c:['It always proves that a service has improved.','It may reflect improvement or reduced willingness to report problems.','It means that records are never useful.','It is unrelated to public trust.'],a:1,why:'投诉减少可能来自服务改善，也可能来自举报意愿下降或信任不足。'},
+{q:'What does the passage recommend?',c:['Relying on one simple statistic.','Avoiding interviews and court records.','Comparing multiple types of evidence.','Removing uncertainty from every report.'],a:2,why:'文章建议交叉比较行政记录、审计、判决、访谈和长期变化。'},
+{q:'A credible report should distinguish between…',c:['facts, suggestions, and unknowns.','public and private companies only.','statistics and personal opinions only.','short-term and long-term costs only.'],a:0,why:'结尾强调区分已证明、被暗示和仍未知的内容。'}
+]},
+{id:'c2-measurement',level:'C2',title:'The Limits of Measurement in Public Policy',topic:'Public Policy and Society',minutes:6,
+passage:"Public institutions increasingly rely on measurable targets to demonstrate performance. Targets can improve transparency, expose persistent weaknesses, and make comparisons possible. Yet the apparent precision of a metric should not be confused with a complete account of reality. Once a measure becomes a target, organizations may concentrate on what is counted at the expense of what matters but is harder to quantify. A hospital judged primarily by waiting times, for instance, might improve its figures by changing how cases are classified, while the quality of care remains unchanged. This does not make measurement inherently misleading; it makes the design and interpretation of measures consequential. Robust evaluation combines quantitative indicators with qualitative evidence, examines unintended incentives, and asks whose experience is absent from the dataset. It also distinguishes outputs from outcomes: the number of inspections conducted is not the same as the degree to which public safety has improved. Ultimately, accountability requires more than publishing a dashboard. It requires explaining the assumptions behind the indicators, disclosing limitations, and remaining willing to revise a policy when the evidence contradicts its original rationale.",
+translation:"公共机构越来越依赖可量化目标来展示绩效。目标可以提高透明度、暴露长期存在的弱点，并使比较成为可能。然而，指标看似精确，并不意味着它能够完整呈现现实。一旦某项衡量标准变成目标，组织就可能把注意力集中在可计数的事项上，而忽视那些重要但难以量化的内容。例如，如果医院主要依据等待时间接受评价，它可能通过改变病例分类方式来改善数据，但医疗质量本身并没有变化。这并不意味着测量本身必然具有误导性，而是说明指标的设计和解释会产生重要后果。稳健的评估应结合定量指标与定性证据，检查意料之外的激励，并追问数据集中缺失了哪些人的经历。评估还应区分产出与结果：完成了多少次检查，并不等于公共安全改善了多少。归根结底，问责不仅仅是公布一个数据仪表板。它还要求解释指标背后的假设、公开局限，并在证据与政策最初的理由相矛盾时，愿意修订政策。",
+vocab:[['quantifiable','/ˈkwɑːntəˌfaɪəbəl/','可量化的'],['metric','/ˈmetrɪk/','衡量指标'],['at the expense of','/ət ði ɪkˈspens əv/','以牺牲……为代价'],['inherently','/ɪnˈhɪrəntli/','本质上；固有地'],['qualitative','/ˈkwɑːləˌteɪtɪv/','定性的'],['accountability','/əˌkaʊntəˈbɪləti/','问责；责任追究']],
+questions:[
+{q:'What is the central limitation of performance metrics described in the passage?',c:['They cannot be published online.','They may encourage organizations to optimize what is counted rather than what matters.','They always produce inaccurate numbers.','They prevent comparisons between institutions.'],a:1,why:'当指标成为目标时，组织可能优化可计数的数据，而不是实质性结果。'},
+{q:'Why does the hospital example matter?',c:['It shows that waiting times are irrelevant.','It proves that all hospitals manipulate data.','It illustrates how classifications can improve a metric without improving care.','It argues that hospitals should stop measuring performance.'],a:2,why:'病例分类变化可能改善等待时间数据，但医疗质量未必改善。'},
+{q:'According to the passage, accountability requires…',c:['publishing a dashboard and nothing more.','explaining assumptions, disclosing limitations, and revising policy when warranted.','using only quantitative evidence.','avoiding policy changes after publication.'],a:1,why:'作者强调解释指标假设、公开局限，并根据证据修订政策。'}
+]}
+
 ];
 let current=0,answers={},checked={},showTranslation=false,voiceList=[];
 let progress={done:[],best:0,streak:0};try{progress=Object.assign(progress,JSON.parse(localStorage.getItem(STORE)||'{}'))}catch(_){}if(!Array.isArray(progress.done))progress.done=[];progress.best=Number(progress.best)||0;progress.streak=Number(progress.streak)||0;
