@@ -1,0 +1,5007 @@
+{
+  "version": 1,
+  "language": "en-US",
+  "title": "100个高频英语交流句型框架",
+  "description": "原创学习材料；每个框架含中文提示、可替换词块、组合句、设备语音朗读和本地掌握记录。",
+  "frames": [
+    {
+      "id": "en-001",
+      "category": "日常习惯",
+      "level": "A1",
+      "pattern": "I usually + 动词原形",
+      "template": "I usually {0} in the morning.",
+      "translationTemplate": "我通常早上{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "d",
+              "zh": "r"
+            },
+            {
+              "text": "喝",
+              "zh": "咖"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "g",
+              "zh": "o"
+            },
+            {
+              "text": "散",
+              "zh": "步"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "看",
+              "zh": "新"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-002",
+      "category": "日常习惯",
+      "level": "A1",
+      "pattern": "I often + 动词原形",
+      "template": "I often {0} after work.",
+      "translationTemplate": "我下班后经常{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "o"
+            },
+            {
+              "text": "做",
+              "zh": "晚"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "学",
+              "zh": "英"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "g",
+              "zh": "o"
+            },
+            {
+              "text": "购",
+              "zh": "物"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-003",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "I don't usually + 动词原形",
+      "template": "I don't usually {0} on weekdays.",
+      "translationTemplate": "我工作日通常不{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "e",
+              "zh": "a"
+            },
+            {
+              "text": "在",
+              "zh": "外"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "熬",
+              "zh": "夜"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "a"
+            },
+            {
+              "text": "看",
+              "zh": "电"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-004",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "I'm used to + 名词／动名词",
+      "template": "I'm used to {0}.",
+      "translationTemplate": "我已经习惯{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "早",
+              "zh": "起"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "o"
+            },
+            {
+              "text": "使",
+              "zh": "用"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "a"
+            },
+            {
+              "text": "坐",
+              "zh": "电"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-005",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "I'm trying to + 动词原形",
+      "template": "I'm trying to {0}.",
+      "translationTemplate": "我正在努力{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "s",
+              "zh": "a"
+            },
+            {
+              "text": "存",
+              "zh": "钱"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "p"
+            },
+            {
+              "text": "说",
+              "zh": "得"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "e",
+              "zh": "x"
+            },
+            {
+              "text": "每",
+              "zh": "天"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-006",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "I tend to + 动词原形",
+      "template": "I tend to {0} when I'm tired.",
+      "translationTemplate": "我累的时候往往会{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "d",
+              "zh": "r"
+            },
+            {
+              "text": "喝",
+              "zh": "太"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "g",
+              "zh": "o"
+            },
+            {
+              "text": "早",
+              "zh": "睡"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "待",
+              "zh": "在"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-007",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "I have a habit of + 动名词",
+      "template": "I have a habit of {0}.",
+      "translationTemplate": "我有{0}的习惯。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "看",
+              "zh": "手"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "m",
+              "zh": "a"
+            },
+            {
+              "text": "列",
+              "zh": "待"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "睡",
+              "zh": "前"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-008",
+      "category": "日常习惯",
+      "level": "A2",
+      "pattern": "It takes me + 时间 + to do",
+      "template": "It takes me {0} to get to work.",
+      "translationTemplate": "我上班需要{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "w"
+            },
+            {
+              "text": "二",
+              "zh": "十"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": "b"
+            },
+            {
+              "text": "大",
+              "zh": "约"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "f",
+              "zh": "o"
+            },
+            {
+              "text": "四",
+              "zh": "十"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-009",
+      "category": "日常习惯",
+      "level": "B1",
+      "pattern": "I've been + 动名词",
+      "template": "I've been {0} lately.",
+      "translationTemplate": "我最近一直在{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "学",
+              "zh": "习"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "l",
+              "zh": "o"
+            },
+            {
+              "text": "找",
+              "zh": "工"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "o"
+            },
+            {
+              "text": "锻",
+              "zh": "炼"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-010",
+      "category": "日常习惯",
+      "level": "B1",
+      "pattern": "I used to + 动词原形",
+      "template": "I used to {0}, but not anymore.",
+      "translationTemplate": "我以前常常{0}，但现在不这样了。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "p",
+              "zh": "l"
+            },
+            {
+              "text": "玩",
+              "zh": "电"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "l",
+              "zh": "i"
+            },
+            {
+              "text": "住",
+              "zh": "在"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "d",
+              "zh": "r"
+            },
+            {
+              "text": "喝",
+              "zh": "汽"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-011",
+      "category": "提问与澄清",
+      "level": "A1",
+      "pattern": "What's the best way to + 动词",
+      "template": "What's the best way to {0}?",
+      "translationTemplate": "{0}最好的方法是什么？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "学",
+              "zh": "习"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "到",
+              "zh": "车"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "c",
+              "zh": "o"
+            },
+            {
+              "text": "联",
+              "zh": "系"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-012",
+      "category": "提问与澄清",
+      "level": "A1",
+      "pattern": "Where can I + 动词原形",
+      "template": "Where can I {0}?",
+      "translationTemplate": "我在哪里可以{0}？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "b",
+              "zh": "u"
+            },
+            {
+              "text": "买",
+              "zh": "火"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "f",
+              "zh": "i"
+            },
+            {
+              "text": "找",
+              "zh": "到"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "给",
+              "zh": "手"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-013",
+      "category": "提问与澄清",
+      "level": "A2",
+      "pattern": "Could you tell me where + 从句",
+      "template": "Could you tell me where {0} is?",
+      "translationTemplate": "你能告诉我{0}在哪里吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "最",
+              "zh": "近"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "公",
+              "zh": "交"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "入",
+              "zh": "口"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-014",
+      "category": "提问与澄清",
+      "level": "A2",
+      "pattern": "Do you happen to know + 疑问词",
+      "template": "Do you happen to know {0}?",
+      "translationTemplate": "你碰巧知道{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "w",
+              "zh": "h"
+            },
+            {
+              "text": "商",
+              "zh": "店"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "h",
+              "zh": "o"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "h"
+            },
+            {
+              "text": "她",
+              "zh": "住"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-015",
+      "category": "提问与澄清",
+      "level": "A2",
+      "pattern": "What do you mean by + 名词",
+      "template": "What do you mean by {0}?",
+      "translationTemplate": "你说的{0}是什么意思？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "那",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "截",
+              "zh": "止"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-016",
+      "category": "提问与澄清",
+      "level": "A2",
+      "pattern": "Could you say that again?",
+      "template": "Could you say that again, {0}?",
+      "translationTemplate": "你能再说一遍吗，{0}？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "p",
+              "zh": "l"
+            },
+            {
+              "text": "好",
+              "zh": "吗"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "稍",
+              "zh": "微"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "i",
+              "zh": "n"
+            },
+            {
+              "text": "用",
+              "zh": "英"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-017",
+      "category": "提问与澄清",
+      "level": "A2",
+      "pattern": "Are you saying that + 从句",
+      "template": "Are you saying that {0}?",
+      "translationTemplate": "你的意思是{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "会",
+              "zh": "议"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "火",
+              "zh": "车"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-018",
+      "category": "提问与澄清",
+      "level": "B1",
+      "pattern": "Just to make sure, + 从句",
+      "template": "Just to make sure, {0}, right?",
+      "translationTemplate": "为了确认一下，{0}，对吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "需"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "付",
+              "zh": "款"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-019",
+      "category": "提问与澄清",
+      "level": "B1",
+      "pattern": "Could you clarify what + 从句",
+      "template": "Could you clarify what {0}?",
+      "translationTemplate": "你能说明一下{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "需"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "新",
+              "zh": "规"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "h",
+              "zh": "a"
+            },
+            {
+              "text": "昨",
+              "zh": "天"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-020",
+      "category": "提问与澄清",
+      "level": "B1",
+      "pattern": "I didn't quite catch + 名词",
+      "template": "I didn't quite catch {0}.",
+      "translationTemplate": "我刚才没太听清{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "最",
+              "zh": "后"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "的"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "地",
+              "zh": "址"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-021",
+      "category": "请求与许可",
+      "level": "A1",
+      "pattern": "Can I + 动词原形",
+      "template": "Can I {0}?",
+      "translationTemplate": "我可以{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "s",
+              "zh": "i"
+            },
+            {
+              "text": "坐",
+              "zh": "这"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "u",
+              "zh": "s"
+            },
+            {
+              "text": "用",
+              "zh": "一"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "p",
+              "zh": "a"
+            },
+            {
+              "text": "刷",
+              "zh": "卡"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-022",
+      "category": "请求与许可",
+      "level": "A1",
+      "pattern": "Could you + 动词原形",
+      "template": "Could you {0}, please?",
+      "translationTemplate": "你能帮我{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "o",
+              "zh": "p"
+            },
+            {
+              "text": "打",
+              "zh": "开"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "h",
+              "zh": "e"
+            },
+            {
+              "text": "帮",
+              "zh": "帮"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "a"
+            },
+            {
+              "text": "等",
+              "zh": "一"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-023",
+      "category": "请求与许可",
+      "level": "A2",
+      "pattern": "Would you mind + 动名词",
+      "template": "Would you mind {0}?",
+      "translationTemplate": "你介意{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "l"
+            },
+            {
+              "text": "关",
+              "zh": "上"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "p"
+            },
+            {
+              "text": "说",
+              "zh": "慢"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "m",
+              "zh": "o"
+            },
+            {
+              "text": "挪",
+              "zh": "一"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-024",
+      "category": "请求与许可",
+      "level": "A2",
+      "pattern": "Would it be okay if I + 过去式",
+      "template": "Would it be okay if I {0}?",
+      "translationTemplate": "我{0}可以吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "稍",
+              "zh": "微"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "u",
+              "zh": "s"
+            },
+            {
+              "text": "使",
+              "zh": "用"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "c",
+              "zh": "a"
+            },
+            {
+              "text": "晚",
+              "zh": "点"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-025",
+      "category": "请求与许可",
+      "level": "A2",
+      "pattern": "Do you mind if I + 现在式",
+      "template": "Do you mind if I {0}?",
+      "translationTemplate": "你介意我{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "o",
+              "zh": "p"
+            },
+            {
+              "text": "打",
+              "zh": "开"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": "s"
+            },
+            {
+              "text": "问",
+              "zh": "一"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "a"
+            },
+            {
+              "text": "拍",
+              "zh": "张"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-026",
+      "category": "请求与许可",
+      "level": "A2",
+      "pattern": "Could you help me with + 名词",
+      "template": "Could you help me with {0}?",
+      "translationTemplate": "你能帮我处理{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "张"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "m",
+              "zh": "y"
+            },
+            {
+              "text": "我",
+              "zh": "的"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "份"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-027",
+      "category": "请求与许可",
+      "level": "A2",
+      "pattern": "Is there any chance I could + 动词",
+      "template": "Is there any chance I could {0}?",
+      "translationTemplate": "我有没有可能{0}？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "更",
+              "zh": "改"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "获",
+              "zh": "得"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "提",
+              "zh": "前"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-028",
+      "category": "请求与许可",
+      "level": "B1",
+      "pattern": "I was wondering if you could + 动词",
+      "template": "I was wondering if you could {0}.",
+      "translationTemplate": "我想请问你是否可以{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "s",
+              "zh": "e"
+            },
+            {
+              "text": "把",
+              "zh": "详"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "检",
+              "zh": "查"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "g",
+              "zh": "i"
+            },
+            {
+              "text": "帮",
+              "zh": "我"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-029",
+      "category": "请求与许可",
+      "level": "B1",
+      "pattern": "Would you be able to + 动词",
+      "template": "Would you be able to {0} by Friday?",
+      "translationTemplate": "你能在星期五之前{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "f",
+              "zh": "i"
+            },
+            {
+              "text": "完",
+              "zh": "成"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "检",
+              "zh": "查"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "c",
+              "zh": "o"
+            },
+            {
+              "text": "确",
+              "zh": "认"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-030",
+      "category": "请求与许可",
+      "level": "B1",
+      "pattern": "I would appreciate it if you could + 动词",
+      "template": "I would appreciate it if you could {0}.",
+      "translationTemplate": "如果你能{0}，我将非常感激。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "通",
+              "zh": "过"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "k",
+              "zh": "e"
+            },
+            {
+              "text": "随",
+              "zh": "时"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "e"
+            },
+            {
+              "text": "发",
+              "zh": "送"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-031",
+      "category": "计划与时间",
+      "level": "A1",
+      "pattern": "I'm going to + 动词",
+      "template": "I'm going to {0} this weekend.",
+      "translationTemplate": "这个周末我打算{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "v",
+              "zh": "i"
+            },
+            {
+              "text": "拜",
+              "zh": "访"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "l"
+            },
+            {
+              "text": "打",
+              "zh": "扫"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "学",
+              "zh": "习"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-032",
+      "category": "计划与时间",
+      "level": "A1",
+      "pattern": "Do you want to + 动词",
+      "template": "Do you want to {0} later?",
+      "translationTemplate": "你晚点想{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "喝",
+              "zh": "点"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "a"
+            },
+            {
+              "text": "看",
+              "zh": "电"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "g",
+              "zh": "o"
+            },
+            {
+              "text": "散",
+              "zh": "步"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-033",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "I'm thinking of + 动名词",
+      "template": "I'm thinking of {0}.",
+      "translationTemplate": "我正在考虑{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "换",
+              "zh": "工"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "m",
+              "zh": "o"
+            },
+            {
+              "text": "搬",
+              "zh": "到"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "a"
+            },
+            {
+              "text": "短",
+              "zh": "途"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-034",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "Are you free + 时间",
+      "template": "Are you free {0}?",
+      "translationTemplate": "你{0}有空吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "o"
+            },
+            {
+              "text": "明",
+              "zh": "天"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": "f"
+            },
+            {
+              "text": "下",
+              "zh": "班"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-035",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "Does + 时间 + work for you?",
+      "template": "Does {0} work for you?",
+      "translationTemplate": "{0}这个时间你方便吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "F",
+              "zh": "r"
+            },
+            {
+              "text": "星",
+              "zh": "期"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "i"
+            },
+            {
+              "text": "六",
+              "zh": "点"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "n",
+              "zh": "e"
+            },
+            {
+              "text": "下",
+              "zh": "星"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-036",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "How about + 动名词",
+      "template": "How about {0}?",
+      "translationTemplate": "{0}怎么样？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "m",
+              "zh": "e"
+            },
+            {
+              "text": "在",
+              "zh": "车"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "o",
+              "zh": "r"
+            },
+            {
+              "text": "点",
+              "zh": "披"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "a"
+            },
+            {
+              "text": "休",
+              "zh": "息"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-037",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "Why don't we + 动词",
+      "template": "Why don't we {0}?",
+      "translationTemplate": "我们为什么不{0}呢？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "r"
+            },
+            {
+              "text": "试",
+              "zh": "试"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "早",
+              "zh": "点"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": "s"
+            },
+            {
+              "text": "寻",
+              "zh": "求"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-038",
+      "category": "计划与时间",
+      "level": "A2",
+      "pattern": "Let's make sure + 从句",
+      "template": "Let's make sure {0} before we leave.",
+      "translationTemplate": "我们出发前确认一下{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "e",
+              "zh": "v"
+            },
+            {
+              "text": "一",
+              "zh": "切"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "门",
+              "zh": "锁"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-039",
+      "category": "计划与时间",
+      "level": "B1",
+      "pattern": "I'm planning to + 动词",
+      "template": "I'm planning to {0} next year.",
+      "translationTemplate": "我计划明年{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "考",
+              "zh": "取"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "m",
+              "zh": "o"
+            },
+            {
+              "text": "搬",
+              "zh": "到"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "开",
+              "zh": "始"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-040",
+      "category": "计划与时间",
+      "level": "B1",
+      "pattern": "As soon as + 从句",
+      "template": "As soon as {0}, I'll let you know.",
+      "translationTemplate": "一旦{0}，我就告诉你。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "有"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "文",
+              "zh": "件"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "会",
+              "zh": "议"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-041",
+      "category": "需求与问题",
+      "level": "A1",
+      "pattern": "I need to + 动词",
+      "template": "I need to {0} today.",
+      "translationTemplate": "我今天需要{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "b",
+              "zh": "u"
+            },
+            {
+              "text": "买",
+              "zh": "食"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "a"
+            },
+            {
+              "text": "给",
+              "zh": "银"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "f",
+              "zh": "i"
+            },
+            {
+              "text": "完",
+              "zh": "成"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-042",
+      "category": "需求与问题",
+      "level": "A1",
+      "pattern": "I'm looking for + 名词",
+      "template": "I'm looking for {0}.",
+      "translationTemplate": "我正在找{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "火",
+              "zh": "车"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "兼",
+              "zh": "职"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "更",
+              "zh": "便"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-043",
+      "category": "需求与问题",
+      "level": "A2",
+      "pattern": "I'm having trouble + 动名词",
+      "template": "I'm having trouble {0}.",
+      "translationTemplate": "我在{0}方面遇到了困难。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "u",
+              "zh": "n"
+            },
+            {
+              "text": "理",
+              "zh": "解"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "o"
+            },
+            {
+              "text": "连",
+              "zh": "接"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "o",
+              "zh": "p"
+            },
+            {
+              "text": "打",
+              "zh": "开"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-044",
+      "category": "需求与问题",
+      "level": "A2",
+      "pattern": "I can't seem to + 动词",
+      "template": "I can't seem to {0}.",
+      "translationTemplate": "我好像无法{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "f",
+              "zh": "i"
+            },
+            {
+              "text": "找",
+              "zh": "到"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "l",
+              "zh": "o"
+            },
+            {
+              "text": "登",
+              "zh": "录"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "g",
+              "zh": "e"
+            },
+            {
+              "text": "让",
+              "zh": "这"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-045",
+      "category": "需求与问题",
+      "level": "A2",
+      "pattern": "The problem is that + 从句",
+      "template": "The problem is that {0}.",
+      "translationTemplate": "问题在于{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "没"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "系",
+              "zh": "统"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "忘"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-046",
+      "category": "需求与问题",
+      "level": "A2",
+      "pattern": "It looks like + 从句",
+      "template": "It looks like {0}.",
+      "translationTemplate": "看起来{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "i",
+              "zh": "t"
+            },
+            {
+              "text": "要",
+              "zh": "下"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "商",
+              "zh": "店"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-047",
+      "category": "需求与问题",
+      "level": "B1",
+      "pattern": "I'm not sure whether + 从句",
+      "template": "I'm not sure whether {0}.",
+      "translationTemplate": "我不确定是否{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "能"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "是"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-048",
+      "category": "需求与问题",
+      "level": "B1",
+      "pattern": "What I need is + 名词",
+      "template": "What I need is {0}.",
+      "translationTemplate": "我需要的是{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "更",
+              "zh": "多"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "l"
+            },
+            {
+              "text": "清",
+              "zh": "晰"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "稳",
+              "zh": "定"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-049",
+      "category": "需求与问题",
+      "level": "B1",
+      "pattern": "I've run out of + 名词",
+      "template": "I've run out of {0}.",
+      "translationTemplate": "我的{0}用完了。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "i"
+            },
+            {
+              "text": "时",
+              "zh": "间"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "m",
+              "zh": "i"
+            },
+            {
+              "text": "牛",
+              "zh": "奶"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "存",
+              "zh": "储"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-050",
+      "category": "需求与问题",
+      "level": "B1",
+      "pattern": "I need someone to + 动词",
+      "template": "I need someone to {0}.",
+      "translationTemplate": "我需要有人来{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "h"
+            },
+            {
+              "text": "检",
+              "zh": "查"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "r"
+            },
+            {
+              "text": "翻",
+              "zh": "译"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "p",
+              "zh": "i"
+            },
+            {
+              "text": "取",
+              "zh": "一"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-051",
+      "category": "观点与回应",
+      "level": "A1",
+      "pattern": "I think + 从句",
+      "template": "I think {0}.",
+      "translationTemplate": "我觉得{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "i",
+              "zh": "t"
+            },
+            {
+              "text": "这",
+              "zh": "是"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "已"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-052",
+      "category": "观点与回应",
+      "level": "A2",
+      "pattern": "In my opinion, + 从句",
+      "template": "In my opinion, {0}.",
+      "translationTemplate": "在我看来，{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "p",
+              "zh": "u"
+            },
+            {
+              "text": "公",
+              "zh": "共"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "p",
+              "zh": "r"
+            },
+            {
+              "text": "练",
+              "zh": "习"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "第",
+              "zh": "二"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-053",
+      "category": "观点与回应",
+      "level": "A2",
+      "pattern": "I agree with you about + 名词",
+      "template": "I agree with you about {0}.",
+      "translationTemplate": "关于{0}，我同意你的看法。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "日",
+              "zh": "程"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "主",
+              "zh": "要"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "预",
+              "zh": "算"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-054",
+      "category": "观点与回应",
+      "level": "A2",
+      "pattern": "I see what you mean, but + 从句",
+      "template": "I see what you mean, but {0}.",
+      "translationTemplate": "我明白你的意思，但是{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "可",
+              "zh": "能"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "时",
+              "zh": "机"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-055",
+      "category": "观点与回应",
+      "level": "A2",
+      "pattern": "That makes sense because + 从句",
+      "template": "That makes sense because {0}.",
+      "translationTemplate": "这有道理，因为{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "成",
+              "zh": "本"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "数",
+              "zh": "据"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-056",
+      "category": "观点与回应",
+      "level": "B1",
+      "pattern": "From my point of view, + 从句",
+      "template": "From my point of view, {0}.",
+      "translationTemplate": "从我的角度来看，{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "收",
+              "zh": "益"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "项"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-057",
+      "category": "观点与回应",
+      "level": "B1",
+      "pattern": "I partly agree, although + 从句",
+      "template": "I partly agree, although {0}.",
+      "translationTemplate": "我部分同意，尽管{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "它",
+              "zh": "也"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "证",
+              "zh": "据"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "情",
+              "zh": "况"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-058",
+      "category": "观点与回应",
+      "level": "B1",
+      "pattern": "What matters most is + 名词",
+      "template": "What matters most is {0}.",
+      "translationTemplate": "最重要的是{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "b",
+              "zh": "e"
+            },
+            {
+              "text": "保",
+              "zh": "持"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "l"
+            },
+            {
+              "text": "清",
+              "zh": "晰"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "工",
+              "zh": "作"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-059",
+      "category": "观点与回应",
+      "level": "B1",
+      "pattern": "I would argue that + 从句",
+      "template": "I would argue that {0}.",
+      "translationTemplate": "我认为{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "e",
+              "zh": "d"
+            },
+            {
+              "text": "教",
+              "zh": "育"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "e"
+            },
+            {
+              "text": "安",
+              "zh": "全"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "e",
+              "zh": "x"
+            },
+            {
+              "text": "经",
+              "zh": "验"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-060",
+      "category": "观点与回应",
+      "level": "B1",
+      "pattern": "As far as I know, + 从句",
+      "template": "As far as I know, {0}.",
+      "translationTemplate": "据我所知，{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "办",
+              "zh": "公"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "次"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "项"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-061",
+      "category": "经历与过去",
+      "level": "A2",
+      "pattern": "Have you ever + 过去分词",
+      "template": "Have you ever {0}?",
+      "translationTemplate": "你曾经{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "v",
+              "zh": "i"
+            },
+            {
+              "text": "去",
+              "zh": "过"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "o"
+            },
+            {
+              "text": "在",
+              "zh": "国"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "r"
+            },
+            {
+              "text": "吃",
+              "zh": "过"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-062",
+      "category": "经历与过去",
+      "level": "A2",
+      "pattern": "I've never + 过去分词",
+      "template": "I've never {0}.",
+      "translationTemplate": "我从来没有{0}过。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "d",
+              "zh": "r"
+            },
+            {
+              "text": "靠",
+              "zh": "左"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "b",
+              "zh": "e"
+            },
+            {
+              "text": "去",
+              "zh": "过"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "u",
+              "zh": "s"
+            },
+            {
+              "text": "使",
+              "zh": "用"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-063",
+      "category": "经历与过去",
+      "level": "A2",
+      "pattern": "I used to + 动词",
+      "template": "I used to {0} when I was younger.",
+      "translationTemplate": "我年轻时以前常常{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "p",
+              "zh": "l"
+            },
+            {
+              "text": "踢",
+              "zh": "足"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "l",
+              "zh": "i"
+            },
+            {
+              "text": "和",
+              "zh": "父"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "看",
+              "zh": "漫"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-064",
+      "category": "经历与过去",
+      "level": "A2",
+      "pattern": "I was about to + 动词",
+      "template": "I was about to {0} when you called.",
+      "translationTemplate": "你打电话时，我正要{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "出",
+              "zh": "门"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "g",
+              "zh": "o"
+            },
+            {
+              "text": "睡",
+              "zh": "觉"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "e"
+            },
+            {
+              "text": "发",
+              "zh": "送"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-065",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "I ended up + 动名词",
+      "template": "I ended up {0}.",
+      "translationTemplate": "结果我{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "a"
+            },
+            {
+              "text": "坐",
+              "zh": "了"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "待",
+              "zh": "在"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "o"
+            },
+            {
+              "text": "工",
+              "zh": "作"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-066",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "I've been to + 地点",
+      "template": "I've been to {0} before.",
+      "translationTemplate": "我以前去过{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "O",
+              "zh": "s"
+            },
+            {
+              "text": "大",
+              "zh": "阪"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "N",
+              "zh": "e"
+            },
+            {
+              "text": "纽",
+              "zh": "约"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "那",
+              "zh": "家"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-067",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "It was the first time I had + 过去分词",
+      "template": "It was the first time I had {0}.",
+      "translationTemplate": "那是我第一次{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "s",
+              "zh": "e"
+            },
+            {
+              "text": "看",
+              "zh": "到"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "u",
+              "zh": "s"
+            },
+            {
+              "text": "使",
+              "zh": "用"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "p"
+            },
+            {
+              "text": "公",
+              "zh": "开"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-068",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "I wish I had + 过去分词",
+      "template": "I wish I had {0}.",
+      "translationTemplate": "我真希望当时{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "l",
+              "zh": "e"
+            },
+            {
+              "text": "早",
+              "zh": "点"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": "s"
+            },
+            {
+              "text": "寻",
+              "zh": "求"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "a"
+            },
+            {
+              "text": "保",
+              "zh": "存"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-069",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "I remember + 动名词",
+      "template": "I remember {0} with my friends.",
+      "translationTemplate": "我记得和朋友一起{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "r"
+            },
+            {
+              "text": "旅",
+              "zh": "行"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "s",
+              "zh": "t"
+            },
+            {
+              "text": "学",
+              "zh": "习"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "o"
+            },
+            {
+              "text": "工",
+              "zh": "作"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-070",
+      "category": "经历与过去",
+      "level": "B1",
+      "pattern": "I haven't had a chance to + 动词",
+      "template": "I haven't had a chance to {0} yet.",
+      "translationTemplate": "我还没有机会{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "阅",
+              "zh": "读"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "v",
+              "zh": "i"
+            },
+            {
+              "text": "去",
+              "zh": "市"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "回",
+              "zh": "复"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-071",
+      "category": "条件与结果",
+      "level": "A2",
+      "pattern": "If + 现在时, will + 动词",
+      "template": "If {0}, I'll call you.",
+      "translationTemplate": "如果{0}，我就给你打电话。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "早"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": "n"
+            },
+            {
+              "text": "有",
+              "zh": "任"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "需"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-072",
+      "category": "条件与结果",
+      "level": "A2",
+      "pattern": "If you need…, just + 动词",
+      "template": "If you need {0}, just let me know.",
+      "translationTemplate": "如果你需要{0}，告诉我就好。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": "n"
+            },
+            {
+              "text": "任",
+              "zh": "何"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "搭",
+              "zh": "车"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "m",
+              "zh": "o"
+            },
+            {
+              "text": "更",
+              "zh": "多"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-073",
+      "category": "条件与结果",
+      "level": "A2",
+      "pattern": "Unless + 从句",
+      "template": "Unless {0}, we should be fine.",
+      "translationTemplate": "除非{0}，否则我们应该没问题。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "天",
+              "zh": "气"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "火",
+              "zh": "车"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "o"
+            },
+            {
+              "text": "发",
+              "zh": "生"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-074",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "As long as + 从句",
+      "template": "As long as {0}, you can use this room.",
+      "translationTemplate": "只要{0}，你就可以使用这个房间。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "保"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "有"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "遵"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-075",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "Even if + 从句",
+      "template": "Even if {0}, I'll keep trying.",
+      "translationTemplate": "即使{0}，我也会继续努力。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "i",
+              "zh": "t"
+            },
+            {
+              "text": "这",
+              "zh": "需"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "犯"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "第",
+              "zh": "一"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-076",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "The more…, the more…",
+      "template": "The more {0}, the more confident you become.",
+      "translationTemplate": "你越{0}，就会越有信心。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "练",
+              "zh": "习"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "听"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "使",
+              "zh": "用"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-077",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "In case + 从句",
+      "template": "Take {0} in case it rains.",
+      "translationTemplate": "带上{0}，以防下雨。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": "n"
+            },
+            {
+              "text": "一",
+              "zh": "把"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "件"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "件"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-078",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "So that + 从句",
+      "template": "I'll speak slowly so that {0}.",
+      "translationTemplate": "我会说慢一点，以便{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "e",
+              "zh": "v"
+            },
+            {
+              "text": "大",
+              "zh": "家"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "y",
+              "zh": "o"
+            },
+            {
+              "text": "你",
+              "zh": "可"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-079",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "The reason is that + 从句",
+      "template": "The reason is that {0}.",
+      "translationTemplate": "原因是{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "系",
+              "zh": "统"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "还"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "信",
+              "zh": "息"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-080",
+      "category": "条件与结果",
+      "level": "B1",
+      "pattern": "That's why + 从句",
+      "template": "That's why {0}.",
+      "translationTemplate": "这就是为什么{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "来"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "w",
+              "zh": "e"
+            },
+            {
+              "text": "我",
+              "zh": "们"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "服",
+              "zh": "务"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-081",
+      "category": "购物与服务",
+      "level": "A1",
+      "pattern": "I'm looking for + 商品",
+      "template": "I'm looking for {0}.",
+      "translationTemplate": "我想找{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "手",
+              "zh": "机"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "冬",
+              "zh": "季"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "瓶"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-082",
+      "category": "购物与服务",
+      "level": "A1",
+      "pattern": "Do you have + 商品",
+      "template": "Do you have {0}?",
+      "translationTemplate": "你们有{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "素",
+              "zh": "食"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "更",
+              "zh": "便"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-083",
+      "category": "购物与服务",
+      "level": "A1",
+      "pattern": "How much is + 商品",
+      "template": "How much is {0}?",
+      "translationTemplate": "{0}多少钱？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "个"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "配",
+              "zh": "送"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "往",
+              "zh": "返"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-084",
+      "category": "购物与服务",
+      "level": "A2",
+      "pattern": "I'd like to + 动词",
+      "template": "I'd like to {0}, please.",
+      "translationTemplate": "我想{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "m",
+              "zh": "a"
+            },
+            {
+              "text": "预",
+              "zh": "订"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "退",
+              "zh": "回"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "o",
+              "zh": "p"
+            },
+            {
+              "text": "开",
+              "zh": "设"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-085",
+      "category": "购物与服务",
+      "level": "A2",
+      "pattern": "Could I get + 名词",
+      "template": "Could I get {0}, please?",
+      "translationTemplate": "麻烦给我{0}好吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "张"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "杯"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "一",
+              "zh": "张"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-086",
+      "category": "购物与服务",
+      "level": "A2",
+      "pattern": "Can I pay by + 支付方式",
+      "template": "Can I pay by {0}?",
+      "translationTemplate": "我可以用{0}付款吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "c",
+              "zh": "r"
+            },
+            {
+              "text": "信",
+              "zh": "用"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "c",
+              "zh": "a"
+            },
+            {
+              "text": "现",
+              "zh": "金"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "m",
+              "zh": "o"
+            },
+            {
+              "text": "手",
+              "zh": "机"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-087",
+      "category": "购物与服务",
+      "level": "A2",
+      "pattern": "Is this included in + 名词",
+      "template": "Is this included in {0}?",
+      "translationTemplate": "这个包含在{0}里面吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "价",
+              "zh": "格"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "服",
+              "zh": "务"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "套",
+              "zh": "餐"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-088",
+      "category": "购物与服务",
+      "level": "B1",
+      "pattern": "I'd like to know whether + 从句",
+      "template": "I'd like to know whether {0}.",
+      "translationTemplate": "我想知道是否{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "d",
+              "zh": "e"
+            },
+            {
+              "text": "可",
+              "zh": "以"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "I",
+              "zh": " "
+            },
+            {
+              "text": "我",
+              "zh": "可"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "有",
+              "zh": "取"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-089",
+      "category": "购物与服务",
+      "level": "B1",
+      "pattern": "What is your return policy for + 名词",
+      "template": "What is your return policy for {0}?",
+      "translationTemplate": "你们对{0}的退货政策是什么？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "e",
+              "zh": "l"
+            },
+            {
+              "text": "电",
+              "zh": "子"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "o",
+              "zh": "n"
+            },
+            {
+              "text": "网",
+              "zh": "上"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "s",
+              "zh": "a"
+            },
+            {
+              "text": "促",
+              "zh": "销"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-090",
+      "category": "购物与服务",
+      "level": "B1",
+      "pattern": "Would it be possible to get a refund?",
+      "template": "Would it be possible to get a refund for {0}?",
+      "translationTemplate": "{0}可以退款吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "这",
+              "zh": "笔"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "损",
+              "zh": "坏"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "未",
+              "zh": "使"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-091",
+      "category": "工作与IT",
+      "level": "A2",
+      "pattern": "I'm working on + 名词",
+      "template": "I'm working on {0} right now.",
+      "translationTemplate": "我现在正在处理{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "报",
+              "zh": "告"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "新",
+              "zh": "功"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "网",
+              "zh": "络"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-092",
+      "category": "工作与IT",
+      "level": "A2",
+      "pattern": "I'll take care of + 名词",
+      "template": "I'll take care of {0}.",
+      "translationTemplate": "我会负责处理{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "客",
+              "zh": "户"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "文",
+              "zh": "档"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "备",
+              "zh": "份"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-093",
+      "category": "工作与IT",
+      "level": "A2",
+      "pattern": "Could you check whether + 从句",
+      "template": "Could you check whether {0}?",
+      "translationTemplate": "你能检查一下是否{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "服",
+              "zh": "务"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "文",
+              "zh": "件"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "设",
+              "zh": "置"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-094",
+      "category": "工作与IT",
+      "level": "A2",
+      "pattern": "I've finished + 名词／动名词",
+      "template": "I've finished {0}.",
+      "translationTemplate": "我已经完成{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "初",
+              "zh": "稿"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "e"
+            },
+            {
+              "text": "测",
+              "zh": "试"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "安",
+              "zh": "装"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-095",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "The issue seems to be + 名词",
+      "template": "The issue seems to be {0}.",
+      "translationTemplate": "问题似乎是{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "D",
+              "zh": "N"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "权",
+              "zh": "限"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "a",
+              "zh": " "
+            },
+            {
+              "text": "网",
+              "zh": "络"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-096",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "I'm looking into + 名词",
+      "template": "I'm looking into {0}.",
+      "translationTemplate": "我正在调查{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "登",
+              "zh": "录"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "异",
+              "zh": "常"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "错",
+              "zh": "误"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-097",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "I'll keep you posted on + 名词",
+      "template": "I'll keep you posted on {0}.",
+      "translationTemplate": "我会随时向你通报{0}的进展。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "调",
+              "zh": "查"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "部",
+              "zh": "署"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "恢",
+              "zh": "复"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-098",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "Once + 从句, I'll + 动词",
+      "template": "Once {0}, I'll let you know.",
+      "translationTemplate": "一旦{0}，我就通知你。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "测",
+              "zh": "试"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "服",
+              "zh": "务"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "经",
+              "zh": "理"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-099",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "We may need to + 动词",
+      "template": "We may need to {0}.",
+      "translationTemplate": "我们可能需要{0}。",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "重",
+              "zh": "启"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "u",
+              "zh": "p"
+            },
+            {
+              "text": "更",
+              "zh": "新"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "r",
+              "zh": "e"
+            },
+            {
+              "text": "检",
+              "zh": "查"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    },
+    {
+      "id": "en-100",
+      "category": "工作与IT",
+      "level": "B1",
+      "pattern": "Could you walk me through + 名词",
+      "template": "Could you walk me through {0}?",
+      "translationTemplate": "你能带我一步步了解{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分 1",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "设",
+              "zh": "置"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 2",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "部",
+              "zh": "署"
+            }
+          ]
+        },
+        {
+          "name": "替换部分 3",
+          "options": [
+            {
+              "text": "t",
+              "zh": "h"
+            },
+            {
+              "text": "安",
+              "zh": "全"
+            }
+          ]
+        }
+      ],
+      "note": "先根据中文提示自己说一遍，再选择词块组合句子。"
+    }
+  ]
+}
