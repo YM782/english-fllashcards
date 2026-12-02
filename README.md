@@ -14,8 +14,8 @@
 ## 词库
 
 - `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
-- `cefr-vocabulary.json`：499 个 A1–B1 词汇，其中 A1 78 个、A2 107 个、B1 314 个。
-- 全站分级词库合计：615 个词条（Pre-A1 116 + A1–B1 499）。
+- `cefr-vocabulary.json`：514 个 A1–B1 词汇，其中 A1 78 个、A2 111 个、B1 325 个。
+- 全站分级词库合计：630 个词条（Pre-A1 116 + A1–B1 514）。
 - 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
 - 词库含单词与常用短语；包含“超市购物与数量单位”主题，如 bottle of、carton、loaf of、dozen、pound、aisle、supermarket、grocery、shopping cart、basket、checkout、cashier、receipt、discount、bargain、dairy、frozen、fresh、ingredients 和 total。
 
@@ -52,4 +52,4 @@ B1 词汇主题参考 Cambridge English《B1 Preliminary and Preliminary for Sch
 - 答错后 10 分钟进入到期复习；到期前马上改对不会推迟该题的复习时间。独立答对后间隔逐步增加，最长 30 天。
 - 语法记录使用独立浏览器存储键，保留既有词汇、闯关与阅读进度。无法写入浏览器存储时页面会提示。
 - 2026-12-02 新增 10 个高频交流语法主题：礼貌请求、表达想要与需要、近期计划、义务、频率提问、委婉征求许可、耗时表达、表达期待和提出建议。每个主题含原创例句、中文翻译、易错点与练习题。
-- 当前新增 15 个去重的高频日常词汇与短语，包含 by the way、sounds good、make sure、pick up、figure out 等；保留美式 IPA 和双语例句。词库等级用于学习安排，不是官方完整词表。
+- 累计新增 48 个去重的高频日常词汇与短语，包含 by the way、sounds good、to be honest、it depends、on my way、keep someone posted、look into 等；保留美式 IPA 和双语例句。词库等级用于学习安排，不是官方完整词表。
