@@ -5250,6 +5250,271 @@
         }
       ],
       "note": "先根据中文提示独立表达，再选择词块组合句子。注意逻辑关系、语气和正式程度。"
+    },
+    {
+      "id": "en-c2-frame-110",
+      "category": "提出审慎结论",
+      "level": "C1",
+      "pattern": "The evidence points to…",
+      "template": "Taken together, the findings point to {0}.",
+      "translationTemplate": "综合来看，这些发现指向{0}。",
+      "slots": [
+        {
+          "name": "结论",
+          "options": [
+            {
+              "text": "a need for stronger oversight",
+              "zh": "加强监督的必要性"
+            },
+            {
+              "text": "a gradual change in public attitudes",
+              "zh": "公众态度的逐渐变化"
+            },
+            {
+              "text": "several possible explanations",
+              "zh": "几种可能的解释"
+            }
+          ]
+        }
+      ],
+      "note": "point to 表示证据指向某个结论，不等于已经完全证明。"
+    },
+    {
+      "id": "en-c2-frame-111",
+      "category": "承认局限",
+      "level": "C1",
+      "pattern": "This is not to suggest that…",
+      "template": "This is not to suggest that {0}; rather, it highlights {1}.",
+      "translationTemplate": "这并不是说{0}；相反，它强调了{1}。",
+      "slots": [
+        {
+          "name": "避免误解",
+          "options": [
+            {
+              "text": "the policy has no benefits",
+              "zh": "这项政策毫无益处"
+            },
+            {
+              "text": "the issue is easy to resolve",
+              "zh": "这个问题很容易解决"
+            }
+          ]
+        },
+        {
+          "name": "真正重点",
+          "options": [
+            {
+              "text": "the need for careful implementation",
+              "zh": "谨慎实施的必要性"
+            },
+            {
+              "text": "the importance of independent evaluation",
+              "zh": "独立评估的重要性"
+            }
+          ]
+        }
+      ],
+      "note": "用于澄清自己的观点，避免读者把论点理解得过于绝对。"
+    },
+    {
+      "id": "en-c2-frame-112",
+      "category": "比较与限定",
+      "level": "C1",
+      "pattern": "A is less about… than about…",
+      "template": "The challenge is less about {0} than about {1}.",
+      "translationTemplate": "挑战与其说在于{0}，不如说在于{1}。",
+      "slots": [
+        {
+          "name": "较次要方面",
+          "options": [
+            {
+              "text": "acquiring new technology",
+              "zh": "获取新技术"
+            },
+            {
+              "text": "increasing the budget",
+              "zh": "增加预算"
+            }
+          ]
+        },
+        {
+          "name": "核心方面",
+          "options": [
+            {
+              "text": "using it responsibly",
+              "zh": "负责任地使用它"
+            },
+            {
+              "text": "building the skills to maintain it",
+              "zh": "培养维护它所需的技能"
+            }
+          ]
+        }
+      ],
+      "note": "less A than B 将焦点从表面问题转向更关键的问题。"
+    },
+    {
+      "id": "en-c2-frame-113",
+      "category": "强调条件",
+      "level": "C1",
+      "pattern": "Only if… can…",
+      "template": "Only if {0} can the system {1}.",
+      "translationTemplate": "只有在{0}的情况下，系统才能{1}。",
+      "slots": [
+        {
+          "name": "条件",
+          "options": [
+            {
+              "text": "the data is independently verified",
+              "zh": "数据经过独立核实"
+            },
+            {
+              "text": "all parties follow the same standards",
+              "zh": "所有参与方遵守相同标准"
+            }
+          ]
+        },
+        {
+          "name": "结果",
+          "options": [
+            {
+              "text": "be considered reliable",
+              "zh": "被认为可靠"
+            },
+            {
+              "text": "operate as intended",
+              "zh": "按预期运行"
+            }
+          ]
+        }
+      ],
+      "note": "Only if 置于句首时，主句使用部分倒装：can the system。"
+    },
+    {
+      "id": "en-c2-frame-114",
+      "category": "处理反方观点",
+      "level": "C2",
+      "pattern": "Admittedly…, but…",
+      "template": "Admittedly, {0}; nevertheless, {1}.",
+      "translationTemplate": "诚然，{0}；然而，{1}。",
+      "slots": [
+        {
+          "name": "承认的事实",
+          "options": [
+            {
+              "text": "the transition will be costly",
+              "zh": "转型会带来成本"
+            },
+            {
+              "text": "the evidence is not yet conclusive",
+              "zh": "证据尚无定论"
+            }
+          ]
+        },
+        {
+          "name": "回应观点",
+          "options": [
+            {
+              "text": "the long-term risks of inaction are greater",
+              "zh": "长期不采取行动的风险更大"
+            },
+            {
+              "text": "further investigation is still warranted",
+              "zh": "仍有必要进一步调查"
+            }
+          ]
+        }
+      ],
+      "note": "先公平承认对方理由，再提出自己的重点。"
+    },
+    {
+      "id": "en-c2-frame-115",
+      "category": "法律与责任",
+      "level": "C2",
+      "pattern": "There is a compelling case for…",
+      "template": "There is a compelling case for {0}, particularly when {1}.",
+      "translationTemplate": "有充分理由支持{0}，尤其是在{1}的情况下。",
+      "slots": [
+        {
+          "name": "建议",
+          "options": [
+            {
+              "text": "independent external review",
+              "zh": "独立的外部审查"
+            },
+            {
+              "text": "clearer reporting requirements",
+              "zh": "更明确的报告要求"
+            }
+          ]
+        },
+        {
+          "name": "背景",
+          "options": [
+            {
+              "text": "public trust is at stake",
+              "zh": "公众信任受到影响"
+            },
+            {
+              "text": "the potential harm is difficult to reverse",
+              "zh": "潜在损害难以逆转"
+            }
+          ]
+        }
+      ],
+      "note": "case for 表示支持某项主张的理由，不是“案件”。"
+    },
+    {
+      "id": "en-c2-frame-116",
+      "category": "因果分析",
+      "level": "C2",
+      "pattern": "This is compounded by…",
+      "template": "The problem is already serious, and it is compounded by {0}.",
+      "translationTemplate": "问题本已严重，又因{0}而进一步加剧。",
+      "slots": [
+        {
+          "name": "加剧因素",
+          "options": [
+            {
+              "text": "a shortage of qualified staff",
+              "zh": "合格人员短缺"
+            },
+            {
+              "text": "the lack of transparent procedures",
+              "zh": "缺乏透明程序"
+            },
+            {
+              "text": "conflicting incentives",
+              "zh": "相互冲突的激励机制"
+            }
+          ]
+        }
+      ],
+      "note": "compound 在这里表示使问题进一步恶化。"
+    },
+    {
+      "id": "en-c2-frame-117",
+      "category": "区分相关与因果",
+      "level": "C2",
+      "pattern": "Correlation does not establish…",
+      "template": "Although the two trends coincide, correlation alone does not establish {0}.",
+      "translationTemplate": "尽管这两种趋势同时出现，但仅凭相关性并不能证明{0}。",
+      "slots": [
+        {
+          "name": "需要证明的关系",
+          "options": [
+            {
+              "text": "a causal relationship",
+              "zh": "因果关系"
+            },
+            {
+              "text": "which factor came first",
+              "zh": "哪个因素先发生"
+            }
+          ]
+        }
+      ],
+      "note": "用于数据分析，提醒不能把相关性直接当作因果关系。"
     }
   ]
 }
