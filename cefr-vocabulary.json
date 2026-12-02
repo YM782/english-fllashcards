@@ -3,10 +3,10 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 456,
+    "count": 466,
     "levels": {
-      "A1": 70,
-      "A2": 86,
+      "A1": 74,
+      "A2": 92,
       "B1": 300
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
@@ -4116,6 +4116,96 @@
       "ex": "Excuse me, which aisle is the bread in?",
       "tr": "打扰一下，请问面包在哪条货架通道？",
       "level": "A2"
+    },
+    {
+      "w": "grocery",
+      "ipa": "/ˈɡroʊsəri/",
+      "zh": "食品杂货；（grocery store 中）食品杂货店的",
+      "cat": "超市购物与数量单位",
+      "ex": "I need to stop at the grocery store after work.",
+      "tr": "我下班后需要去一趟食品杂货店。",
+      "level": "A2"
+    },
+    {
+      "w": "shopping cart",
+      "ipa": "/ˈʃɑːpɪŋ kɑːrt/",
+      "zh": "购物车",
+      "cat": "超市购物与数量单位",
+      "ex": "Please put the groceries in the shopping cart.",
+      "tr": "请把这些食品杂货放进购物车。",
+      "level": "A1"
+    },
+    {
+      "w": "basket",
+      "ipa": "/ˈbæskɪt/",
+      "zh": "购物篮；篮子",
+      "cat": "超市购物与数量单位",
+      "ex": "I'll take a basket because I only need a few things.",
+      "tr": "我只拿一个购物篮，因为我只需要买几样东西。",
+      "level": "A1"
+    },
+    {
+      "w": "checkout",
+      "ipa": "/ˈtʃekˌaʊt/",
+      "zh": "收银台；结账处",
+      "cat": "超市购物与数量单位",
+      "ex": "You can pay at the checkout.",
+      "tr": "你可以在收银台付款。",
+      "level": "A2"
+    },
+    {
+      "w": "cashier",
+      "ipa": "/kæˈʃɪr/",
+      "zh": "收银员",
+      "cat": "超市购物与数量单位",
+      "ex": "The cashier asked if I needed a bag.",
+      "tr": "收银员问我是否需要一个袋子。",
+      "level": "A2"
+    },
+    {
+      "w": "dairy",
+      "ipa": "/ˈderi/",
+      "zh": "乳制品；乳制品区",
+      "cat": "超市购物与数量单位",
+      "ex": "You'll find milk and cheese in the dairy section.",
+      "tr": "你可以在乳制品区找到牛奶和奶酪。",
+      "level": "A2"
+    },
+    {
+      "w": "frozen",
+      "ipa": "/ˈfroʊzən/",
+      "zh": "冷冻的；冷冻食品的",
+      "cat": "超市购物与数量单位",
+      "ex": "The frozen vegetables are in the freezer aisle.",
+      "tr": "冷冻蔬菜在冷冻食品通道。",
+      "level": "A2"
+    },
+    {
+      "w": "fresh",
+      "ipa": "/freʃ/",
+      "zh": "新鲜的",
+      "cat": "超市购物与数量单位",
+      "ex": "I always buy fresh fruit for breakfast.",
+      "tr": "我早餐总是买新鲜水果。",
+      "level": "A1"
+    },
+    {
+      "w": "ingredients",
+      "ipa": "/ɪnˈɡriːdiənts/",
+      "zh": "食材；配料；成分",
+      "cat": "超市购物与数量单位",
+      "ex": "Check the ingredients before you buy it.",
+      "tr": "购买之前先查看配料表。",
+      "level": "A2"
+    },
+    {
+      "w": "total",
+      "ipa": "/ˈtoʊtəl/",
+      "zh": "总额；总金额",
+      "cat": "超市购物与数量单位",
+      "ex": "The total comes to fifteen dollars.",
+      "tr": "总金额是15美元。",
+      "level": "A1"
     }
   ]
 }
