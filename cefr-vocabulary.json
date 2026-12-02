@@ -3,14 +3,14 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 618,
+    "count": 625,
     "levels": {
       "A1": 78,
       "A2": 118,
       "B1": 339,
-      "B2": 26,
-      "C1": 29,
-      "C2": 28
+      "B2": 27,
+      "C1": 34,
+      "C2": 29
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
     "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
@@ -5577,6 +5577,69 @@
       "ex": "Keep in mind that the store closes early on Sundays.",
       "tr": "记住，这家店星期天关门比较早。",
       "level": "B1"
+    },
+    {
+      "w": "clarify",
+      "ipa": "/ˈklærəˌfaɪ/",
+      "zh": "澄清；阐明",
+      "cat": "沟通与工作",
+      "ex": "Could you clarify what you mean by the final requirement?",
+      "tr": "你能澄清一下你所说的最终要求是什么意思吗？",
+      "level": "B2"
+    },
+    {
+      "w": "compelling",
+      "ipa": "/kəmˈpelɪŋ/",
+      "zh": "令人信服的；引人注目的",
+      "cat": "论证与表达",
+      "ex": "The report makes a compelling case for improving security.",
+      "tr": "这份报告有力地说明了加强安全的必要性。",
+      "level": "C1"
+    },
+    {
+      "w": "feasible",
+      "ipa": "/ˈfiːzəbəl/",
+      "zh": "可行的",
+      "cat": "工作与项目",
+      "ex": "We need to decide whether the proposed schedule is feasible.",
+      "tr": "我们需要判断拟定的时间表是否可行。",
+      "level": "C1"
+    },
+    {
+      "w": "undermine",
+      "ipa": "/ˌʌndɚˈmaɪn/",
+      "zh": "削弱；损害",
+      "cat": "社会与分析",
+      "ex": "A lack of transparency can undermine public trust.",
+      "tr": "缺乏透明度会损害公众信任。",
+      "level": "C1"
+    },
+    {
+      "w": "scrutinize",
+      "ipa": "/ˈskruːtəˌnaɪz/",
+      "zh": "仔细审查；细查",
+      "cat": "分析与工作",
+      "ex": "The team will scrutinize the logs for unusual activity.",
+      "tr": "团队将仔细检查日志中的异常活动。",
+      "level": "C1"
+    },
+    {
+      "w": "notwithstanding",
+      "ipa": "/ˌnɑːtwɪðˈstændɪŋ/",
+      "zh": "尽管；虽然",
+      "cat": "正式写作",
+      "ex": "Notwithstanding these challenges, the project remains viable.",
+      "tr": "尽管存在这些挑战，该项目仍然可行。",
+      "level": "C2"
+    },
+    {
+      "w": "inconclusive",
+      "ipa": "/ˌɪnkənˈkluːsɪv/",
+      "zh": "无定论的；不能得出明确结论的",
+      "cat": "研究与分析",
+      "ex": "The available evidence is inconclusive.",
+      "tr": "现有证据尚不足以得出明确结论。",
+      "level": "C1"
     }
   ]
 }
