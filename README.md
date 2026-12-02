@@ -10,6 +10,7 @@
 | 英语闯关游戏 | <https://ym782.github.io/english-fllashcards/game.html> | 中文提示拼英文、听音辨词、角色对话、自由表达、错题复习 |
 | 分级学习学院 | <https://ym782.github.io/english-fllashcards/academy.html> | Pre-A1、A1、A2、B1；学习、听力、拼写、句子组装、间隔复习 |
 | B1 阅读训练 | <https://ym782.github.io/english-fllashcards/reading.html> | 原创短文、阅读理解、核心词汇、中文参考、美式语音朗读 |
+| 高频句型组合 | <https://ym782.github.io/english-fllashcards/sentence-practice.html> | 100 个交流框架、词块替换、句子生成、美式设备语音 |
 
 ## 词库
 
