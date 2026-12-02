@@ -801,6 +801,216 @@
           "explanation": "They agree to meet outside the train station at noon."
         }
       ]
+    },
+    {
+      "id": "en-b2-project-risk",
+      "title": "Discussing a Project Risk",
+      "category": "Work",
+      "level": "B2",
+      "goal": "Explain a project risk, compare options, and agree on a practical response.",
+      "roles": {
+        "A": "Michael",
+        "B": "Jordan"
+      },
+      "phrases": [
+        "The main concern is…",
+        "One possible alternative would be…",
+        "Let's weigh the risks before deciding."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The main concern is that the new release may not be ready by Friday.",
+          "zh": "主要担忧是，新版本可能无法在星期五前准备好。"
+        },
+        {
+          "speaker": "B",
+          "text": "What is causing the delay? Is it a technical issue or a lack of testing time?",
+          "zh": "延迟的原因是什么？是技术问题，还是测试时间不足？"
+        },
+        {
+          "speaker": "A",
+          "text": "A little of both. We found two defects, and the security review is not finished.",
+          "zh": "两方面都有一点。我们发现了两个缺陷，而且安全审查还没有完成。"
+        },
+        {
+          "speaker": "B",
+          "text": "Could we postpone the release by a few days without affecting the client?",
+          "zh": "我们能否把发布推迟几天，同时不影响客户？"
+        },
+        {
+          "speaker": "A",
+          "text": "That is possible, provided that we explain the reason and offer a revised schedule.",
+          "zh": "可以，前提是我们解释原因并提供修订后的时间表。"
+        },
+        {
+          "speaker": "B",
+          "text": "I would rather delay it than release something we have not properly tested.",
+          "zh": "我宁愿推迟，也不愿发布未经充分测试的产品。"
+        },
+        {
+          "speaker": "A",
+          "text": "Agreed. I'll prepare the risk summary and contact the client this afternoon.",
+          "zh": "同意。我今天下午准备风险摘要并联系客户。"
+        },
+        {
+          "speaker": "B",
+          "text": "Please include the remaining issues, their impact, and the steps we are taking to address them.",
+          "zh": "请列出剩余问题、它们的影响，以及我们正在采取的解决措施。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why are they considering delaying the release?",
+          "options": [
+            "The client requested a new design.",
+            "Some defects remain and the security review is unfinished.",
+            "The team has no project manager."
+          ],
+          "answerIndex": 1,
+          "explanation": "They found two defects, and the security review is not finished."
+        }
+      ]
+    },
+    {
+      "id": "en-c1-critical-feedback",
+      "title": "Responding to Critical Feedback",
+      "category": "Communication",
+      "level": "C1",
+      "goal": "Respond constructively to criticism, distinguish evidence from assumptions, and clarify next steps.",
+      "roles": {
+        "A": "Alex",
+        "B": "Taylor"
+      },
+      "phrases": [
+        "I take that point.",
+        "Could you be more specific?",
+        "Let's distinguish the evidence from our interpretation."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The review suggests that our report draws conclusions that go beyond the available evidence.",
+          "zh": "审查指出，我们报告中的一些结论超出了现有证据所能支持的范围。"
+        },
+        {
+          "speaker": "B",
+          "text": "I take that point, although I think the underlying trend is still worth discussing.",
+          "zh": "我接受这个意见，不过我认为，背后的趋势仍然值得讨论。"
+        },
+        {
+          "speaker": "A",
+          "text": "It is worth discussing, but we should distinguish what the data demonstrates from what it merely suggests.",
+          "zh": "确实值得讨论，但我们应该区分数据明确证明了什么，以及它仅仅暗示了什么。"
+        },
+        {
+          "speaker": "B",
+          "text": "Could you identify the sections where the wording is too definitive?",
+          "zh": "你能指出哪些部分的措辞过于绝对吗？"
+        },
+        {
+          "speaker": "A",
+          "text": "The section on employment effects is the clearest example. The sample is too small to support a general claim.",
+          "zh": "关于就业影响的部分最明显。样本太小，不足以支持普遍性结论。"
+        },
+        {
+          "speaker": "B",
+          "text": "Then we can qualify the conclusion, explain the limitations, and recommend further research.",
+          "zh": "那么我们可以限定结论的适用范围，解释局限性，并建议进一步研究。"
+        },
+        {
+          "speaker": "A",
+          "text": "That would make the report more credible without removing the findings that are genuinely supported.",
+          "zh": "这样既能提高报告的可信度，也不会删掉那些确实有依据的发现。"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll revise the relevant sections and make the distinction explicit.",
+          "zh": "我会修改相关部分，并明确写出这种区别。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the central criticism of the report?",
+          "options": [
+            "It contains too many charts.",
+            "Some conclusions are stronger than the evidence allows.",
+            "It does not discuss employment."
+          ],
+          "answerIndex": 1,
+          "explanation": "The reviewer says the conclusions go beyond the available evidence."
+        }
+      ]
+    },
+    {
+      "id": "en-c2-public-accountability",
+      "title": "Evaluating Public Accountability",
+      "category": "Society",
+      "level": "C2",
+      "goal": "Conduct a nuanced discussion about formal rights, practical enforcement, evidence quality, and institutional accountability.",
+      "roles": {
+        "A": "Researcher",
+        "B": "Policy Adviser"
+      },
+      "phrases": [
+        "The distinction is not merely semantic.",
+        "That conclusion would be premature.",
+        "We need to examine the implementation gap."
+      ],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The existence of a formal safeguard tells us relatively little unless we examine whether people can invoke it without fear of retaliation.",
+          "zh": "正式保障的存在本身说明不了太多，除非我们进一步考察人们能否在不担心遭到报复的情况下援引它。"
+        },
+        {
+          "speaker": "B",
+          "text": "I agree, although the absence of reported complaints should not automatically be interpreted as evidence of systemic failure.",
+          "zh": "我同意，不过，没有投诉记录也不应自动被解读为制度性失灵的证据。"
+        },
+        {
+          "speaker": "A",
+          "text": "Certainly. It may reflect effective prevention, but it may also indicate barriers to reporting or a lack of confidence in the remedy.",
+          "zh": "当然。它可能意味着预防措施有效，也可能意味着举报存在障碍，或人们不信任救济机制。"
+        },
+        {
+          "speaker": "B",
+          "text": "So we should triangulate complaint data with audit findings, court decisions, independent investigations, and interviews.",
+          "zh": "因此，我们应该把投诉数据与审计结果、法院判决、独立调查和访谈材料相互印证。"
+        },
+        {
+          "speaker": "A",
+          "text": "Precisely. We also need to distinguish the number of cases from their outcomes, including compensation, disciplinary action, and policy changes.",
+          "zh": "正是如此。我们还需要区分案件数量与处理结果，包括赔偿、纪律处分和政策变化。"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you say that a low rate of successful claims necessarily means the legal framework is ineffective?",
+          "zh": "你是否认为，成功申诉比例低就必然意味着法律框架无效？"
+        },
+        {
+          "speaker": "A",
+          "text": "Not necessarily. The figure is meaningful only when we know who could access the process, what cases were excluded, and how the data was collected.",
+          "zh": "不一定。只有了解哪些人能够进入救济程序、哪些案件被排除，以及数据如何收集，这个数字才有意义。"
+        },
+        {
+          "speaker": "B",
+          "text": "Then our assessment should state what the evidence establishes, what remains uncertain, and what additional information is needed.",
+          "zh": "那么，我们的评估应该明确说明证据能够证明什么、哪些问题仍不确定，以及还需要哪些补充信息。"
+        }
+      ],
+      "questions": [
+        {
+          "question": "Why does the researcher caution against relying on complaint numbers alone?",
+          "options": [
+            "They are always inaccurate.",
+            "They cannot show access barriers or the quality of remedies by themselves.",
+            "They are unrelated to legal institutions."
+          ],
+          "answerIndex": 1,
+          "explanation": "Complaint numbers need context, including access, excluded cases, data collection, and outcomes."
+        }
+      ]
     }
   ]
 }
