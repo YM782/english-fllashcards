@@ -793,6 +793,336 @@
           "explanation": "间接问句使用 where + 主语 I + 动词 lived。"
         }
       ]
+    },
+    {
+      "id": "en-daily-ask-ability",
+      "level": "A1",
+      "title": "礼貌请求：Could you…?",
+      "formation": "Could you + 动词原形…?",
+      "explanation": "用 Could you…? 礼貌地请别人做事，语气比 Can you…? 更委婉。",
+      "mistake": "Could 后面必须接动词原形，不加 to，也不加 -s。",
+      "example": "Could you speak a little more slowly, please?",
+      "reading": "",
+      "translation": "你能说得稍微慢一点吗？",
+      "questions": [
+        {
+          "prompt": "Could you ___ me with this bag?",
+          "options": [
+            "help",
+            "helps",
+            "to help"
+          ],
+          "answer": 0,
+          "explanation": "Could 后接动词原形 help。"
+        },
+        {
+          "prompt": "选择礼貌请求：",
+          "options": [
+            "Could you to wait?",
+            "Could you wait a moment?",
+            "Could you waits?"
+          ],
+          "answer": 1,
+          "explanation": "Could you + 动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-would-like",
+      "level": "A1",
+      "title": "表达想要：I'd like…",
+      "formation": "I'd like + 名词；I'd like to + 动词原形",
+      "explanation": "I'd like 是 I would like 的缩写，常用于点餐、购物和表达愿望，比 I want 更礼貌。",
+      "mistake": "后接动作时要用 to：I'd like to order；后接名词时不加 to。",
+      "example": "I'd like a coffee and a sandwich, please.",
+      "reading": "",
+      "translation": "我想要一杯咖啡和一个三明治。",
+      "questions": [
+        {
+          "prompt": "I'd like ___ a table for two.",
+          "options": [
+            "book",
+            "to book",
+            "booking"
+          ],
+          "answer": 1,
+          "explanation": "表达想做某事用 would like to + 动词原形。"
+        },
+        {
+          "prompt": "I'd like ___ glass of water.",
+          "options": [
+            "a",
+            "to",
+            "an"
+          ],
+          "answer": 0,
+          "explanation": "glass 是可数名词单数，此处用 a。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-need-to",
+      "level": "A1",
+      "title": "表达需要：need to…",
+      "formation": "主语 + need(s) to + 动词原形",
+      "explanation": "表示有必要做某事；第三人称单数用 needs to，其他主语用 need to。",
+      "mistake": "don't need to 表示“不必”，不是“禁止”。",
+      "example": "I need to buy some groceries after work.",
+      "reading": "",
+      "translation": "我下班后需要买些食品杂货。",
+      "questions": [
+        {
+          "prompt": "She ___ to call the doctor.",
+          "options": [
+            "need",
+            "needs",
+            "needing"
+          ],
+          "answer": 1,
+          "explanation": "She 是第三人称单数，用 needs。"
+        },
+        {
+          "prompt": "You don't need to ___ early tomorrow.",
+          "options": [
+            "get up",
+            "gets up",
+            "getting up"
+          ],
+          "answer": 0,
+          "explanation": "to 后接动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-going-to",
+      "level": "A1",
+      "title": "近期计划：be going to…",
+      "formation": "am / is / are + going to + 动词原形",
+      "explanation": "表达已经有计划的未来行动，也可表达有迹象的预测。",
+      "mistake": "be 动词要随主语变化；going to 后用动词原形。",
+      "example": "I'm going to meet a friend this weekend.",
+      "reading": "",
+      "translation": "这个周末我打算和朋友见面。",
+      "questions": [
+        {
+          "prompt": "They ___ going to travel next month.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": 2,
+          "explanation": "They 搭配 are。"
+        },
+        {
+          "prompt": "I'm going to ___ dinner tonight.",
+          "options": [
+            "cooked",
+            "cook",
+            "cooking"
+          ],
+          "answer": 1,
+          "explanation": "going to 后接动词原形。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-have-to",
+      "level": "A2",
+      "title": "表达必须：have to…",
+      "formation": "have / has to + 动词原形；don't / doesn't have to + 动词原形",
+      "explanation": "表示外部规定或现实情况带来的必要性；否定形式表示“不必”。",
+      "mistake": "mustn't 是“禁止”，don't have to 是“不必”，意思不同。",
+      "example": "I have to be at work by nine.",
+      "reading": "",
+      "translation": "我必须在九点前到单位。",
+      "questions": [
+        {
+          "prompt": "He ___ wear a uniform at work.",
+          "options": [
+            "have to",
+            "has to",
+            "having to"
+          ],
+          "answer": 1,
+          "explanation": "He 搭配 has to。"
+        },
+        {
+          "prompt": "You don't have to come early. 意思是：",
+          "options": [
+            "你禁止早来。",
+            "你不必早来。",
+            "你必须早来。"
+          ],
+          "answer": 1,
+          "explanation": "don't have to 表示没有必要。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-how-often",
+      "level": "A2",
+      "title": "询问频率：How often…?",
+      "formation": "How often + do / does + 主语 + 动词原形?",
+      "explanation": "询问某事发生的频率，常用 every day、once a week、twice a month 等回答。",
+      "mistake": "does 后面的动词用原形，不加 -s。",
+      "example": "How often do you go grocery shopping?",
+      "reading": "",
+      "translation": "你多久去买一次食品杂货？",
+      "questions": [
+        {
+          "prompt": "How often ___ she exercise?",
+          "options": [
+            "do",
+            "does",
+            "is"
+          ],
+          "answer": 1,
+          "explanation": "主语 she 用 does。"
+        },
+        {
+          "prompt": "How often does he ___ his parents?",
+          "options": [
+            "visits",
+            "visit",
+            "visiting"
+          ],
+          "answer": 1,
+          "explanation": "does 后用动词原形 visit。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-do-you-mind",
+      "level": "B1",
+      "title": "委婉征求许可：Do you mind if…?",
+      "formation": "Do you mind if + 主语 + 动词现在式…?",
+      "explanation": "用于礼貌询问对方是否介意某事。常见回答 No, not at all 表示“不介意”。",
+      "mistake": "回答时注意 mind 的逻辑：No 表示不介意、可以。",
+      "example": "Do you mind if I open the window?",
+      "reading": "",
+      "translation": "你介意我打开窗户吗？",
+      "questions": [
+        {
+          "prompt": "对方问 Do you mind if I sit here? 你想表示不介意，应答：",
+          "options": [
+            "No, not at all.",
+            "Yes, please do.",
+            "I don't mind it not."
+          ],
+          "answer": 0,
+          "explanation": "No, not at all 表示完全不介意。"
+        },
+        {
+          "prompt": "Do you mind if I ___ a question?",
+          "options": [
+            "ask",
+            "asks",
+            "asking"
+          ],
+          "answer": 0,
+          "explanation": "if 从句中主语 I 搭配动词原形 ask。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-it-takes",
+      "level": "A2",
+      "title": "表达耗时：It takes…",
+      "formation": "It takes + 时间 + to + 动词原形",
+      "explanation": "表示完成某事需要多长时间。也可用 It took 表示过去耗时。",
+      "mistake": "to 后接动词原形；不要说 It takes me 20 minutes go。",
+      "example": "It takes me twenty minutes to get to work.",
+      "reading": "",
+      "translation": "我上班路上要花二十分钟。",
+      "questions": [
+        {
+          "prompt": "It takes about an hour ___ there.",
+          "options": [
+            "get",
+            "to get",
+            "getting"
+          ],
+          "answer": 1,
+          "explanation": "固定结构 takes + 时间 + to do。"
+        },
+        {
+          "prompt": "It ___ me ten minutes yesterday.",
+          "options": [
+            "takes",
+            "took",
+            "taking"
+          ],
+          "answer": 1,
+          "explanation": "yesterday 表示过去，用 took。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-look-forward",
+      "level": "B1",
+      "title": "表达期待：look forward to…",
+      "formation": "look forward to + 名词 / 动名词（-ing）",
+      "explanation": "表示期待某事。这里的 to 是介词，后接名词或动名词。",
+      "mistake": "不能说 look forward to see you；应说 look forward to seeing you。",
+      "example": "I'm looking forward to seeing you again.",
+      "reading": "",
+      "translation": "我很期待再次见到你。",
+      "questions": [
+        {
+          "prompt": "I look forward to ___ from you.",
+          "options": [
+            "hear",
+            "hearing",
+            "heard"
+          ],
+          "answer": 1,
+          "explanation": "to 是介词，后接动名词 hearing。"
+        },
+        {
+          "prompt": "选择正确句子：",
+          "options": [
+            "We look forward to meet you.",
+            "We look forward meeting you.",
+            "We look forward to meeting you."
+          ],
+          "answer": 2,
+          "explanation": "look forward to 后接动名词。"
+        }
+      ]
+    },
+    {
+      "id": "en-daily-what-about",
+      "level": "A2",
+      "title": "提出建议：How about…? / What about…?",
+      "formation": "How about / What about + 名词或动名词（-ing）?",
+      "explanation": "用于提出建议、征求意见或转换话题，语气自然、常见。",
+      "mistake": "about 是介词，后接名词或 -ing，不接动词原形。",
+      "example": "How about getting something to eat?",
+      "reading": "",
+      "translation": "我们去吃点东西怎么样？",
+      "questions": [
+        {
+          "prompt": "What about ___ a movie tonight?",
+          "options": [
+            "watch",
+            "watching",
+            "to watch"
+          ],
+          "answer": 1,
+          "explanation": "about 后接动名词 watching。"
+        },
+        {
+          "prompt": "提出建议“我们喝杯咖啡怎么样？”",
+          "options": [
+            "How about have coffee?",
+            "How about having coffee?",
+            "How about to have coffee?"
+          ],
+          "answer": 1,
+          "explanation": "How about 后接动名词。"
+        }
+      ]
     }
   ]
 }
