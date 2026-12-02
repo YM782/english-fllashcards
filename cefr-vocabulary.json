@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 481,
+    "count": 499,
     "levels": {
       "A1": 78,
-      "A2": 100,
-      "B1": 303
+      "A2": 107,
+      "B1": 314
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
     "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
@@ -4340,6 +4340,168 @@
       "cat": "日常交流",
       "ex": "Please call me as soon as possible.",
       "tr": "请尽快给我打电话。",
+      "level": "B1"
+    },
+    {
+      "w": "I guess",
+      "ipa": "/aɪ ɡes/",
+      "zh": "我想；我猜",
+      "cat": "表达观点",
+      "ex": "I guess we can try again tomorrow.",
+      "tr": "我想我们明天可以再试一次。",
+      "level": "A2"
+    },
+    {
+      "w": "it depends",
+      "ipa": "/ɪt dɪˈpendz/",
+      "zh": "视情况而定",
+      "cat": "表达观点",
+      "ex": "It depends on the weather.",
+      "tr": "这取决于天气。",
+      "level": "A2"
+    },
+    {
+      "w": "as far as I know",
+      "ipa": "/əz ˈfɑːr əz aɪ noʊ/",
+      "zh": "据我所知",
+      "cat": "表达观点",
+      "ex": "As far as I know, the store closes at nine.",
+      "tr": "据我所知，这家店九点关门。",
+      "level": "B1"
+    },
+    {
+      "w": "to be honest",
+      "ipa": "/tə bi ˈɑː.nɪst/",
+      "zh": "老实说",
+      "cat": "表达观点",
+      "ex": "To be honest, I'm a little tired.",
+      "tr": "老实说，我有点累。",
+      "level": "B1"
+    },
+    {
+      "w": "that makes sense",
+      "ipa": "/ðæt meɪks sens/",
+      "zh": "这说得通；有道理",
+      "cat": "回应交流",
+      "ex": "That makes sense. Thanks for explaining.",
+      "tr": "有道理，谢谢你解释。",
+      "level": "B1"
+    },
+    {
+      "w": "I'm afraid…",
+      "ipa": "/aɪm əˈfreɪd/",
+      "zh": "恐怕……；很遗憾……",
+      "cat": "礼貌表达",
+      "ex": "I'm afraid I can't make it tonight.",
+      "tr": "恐怕我今晚去不了了。",
+      "level": "B1"
+    },
+    {
+      "w": "not really",
+      "ipa": "/nɑːt ˈrɪə.li/",
+      "zh": "不太；其实不是",
+      "cat": "回应交流",
+      "ex": "Not really. I usually take the train.",
+      "tr": "不太是。我通常坐火车。",
+      "level": "A2"
+    },
+    {
+      "w": "at least",
+      "ipa": "/ət ˈliːst/",
+      "zh": "至少",
+      "cat": "日常交流",
+      "ex": "Let's leave at least ten minutes early.",
+      "tr": "我们至少提前十分钟出发吧。",
+      "level": "A2"
+    },
+    {
+      "w": "in case",
+      "ipa": "/ɪn keɪs/",
+      "zh": "以防；万一",
+      "cat": "日常交流",
+      "ex": "Take an umbrella in case it rains.",
+      "tr": "带把伞，以防下雨。",
+      "level": "B1"
+    },
+    {
+      "w": "on my way",
+      "ipa": "/ɑːn maɪ weɪ/",
+      "zh": "在路上；正在过去",
+      "cat": "出行",
+      "ex": "I'm on my way. I'll be there in ten minutes.",
+      "tr": "我正在路上，十分钟后到。",
+      "level": "A2"
+    },
+    {
+      "w": "be used to",
+      "ipa": "/bi ˈjuːst tuː/",
+      "zh": "习惯于",
+      "cat": "日常交流",
+      "ex": "I'm used to getting up early.",
+      "tr": "我习惯早起。",
+      "level": "B1"
+    },
+    {
+      "w": "take your time",
+      "ipa": "/teɪk jʊr taɪm/",
+      "zh": "慢慢来；不用着急",
+      "cat": "礼貌交流",
+      "ex": "Take your time. There's no rush.",
+      "tr": "慢慢来，不着急。",
+      "level": "A2"
+    },
+    {
+      "w": "keep in touch",
+      "ipa": "/kiːp ɪn tʌtʃ/",
+      "zh": "保持联系",
+      "cat": "社交",
+      "ex": "Let's keep in touch after you move.",
+      "tr": "你搬家后我们保持联系。",
+      "level": "B1"
+    },
+    {
+      "w": "make it",
+      "ipa": "/meɪk ɪt/",
+      "zh": "赶上；做到；能够参加",
+      "cat": "日常交流",
+      "ex": "Can you make it to the meeting tomorrow?",
+      "tr": "你明天能参加会议吗？",
+      "level": "B1"
+    },
+    {
+      "w": "be supposed to",
+      "ipa": "/bi səˈpoʊzd tuː/",
+      "zh": "按理应该；被要求",
+      "cat": "工作生活",
+      "ex": "I'm supposed to finish this today.",
+      "tr": "我应该今天完成这件事。",
+      "level": "B1"
+    },
+    {
+      "w": "have a look",
+      "ipa": "/hæv ə lʊk/",
+      "zh": "看一下",
+      "cat": "日常交流",
+      "ex": "Could you have a look at this email?",
+      "tr": "你能看一下这封邮件吗？",
+      "level": "A2"
+    },
+    {
+      "w": "come up with",
+      "ipa": "/kʌm ʌp wɪð/",
+      "zh": "想出；提出",
+      "cat": "工作学习",
+      "ex": "We need to come up with a better plan.",
+      "tr": "我们需要想出一个更好的计划。",
+      "level": "B1"
+    },
+    {
+      "w": "deal with",
+      "ipa": "/diːl wɪð/",
+      "zh": "处理；应对",
+      "cat": "工作生活",
+      "ex": "I'll deal with the problem this afternoon.",
+      "tr": "我今天下午会处理这个问题。",
       "level": "B1"
     }
   ]
