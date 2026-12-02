@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 499,
+    "count": 514,
     "levels": {
       "A1": 78,
-      "A2": 107,
-      "B1": 314
+      "A2": 111,
+      "B1": 325
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
     "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
@@ -4502,6 +4502,141 @@
       "cat": "工作生活",
       "ex": "I'll deal with the problem this afternoon.",
       "tr": "我今天下午会处理这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "by any chance",
+      "ipa": "/baɪ ˌen.i ˈtʃæns/",
+      "zh": "碰巧；不知道是否",
+      "cat": "日常交流",
+      "ex": "Are you free tomorrow, by any chance?",
+      "tr": "不知道你明天碰巧有空吗？",
+      "level": "B1"
+    },
+    {
+      "w": "as usual",
+      "ipa": "/əz ˈjuː.ʒu.əl/",
+      "zh": "像往常一样",
+      "cat": "日常交流",
+      "ex": "He arrived early, as usual.",
+      "tr": "他像往常一样早早就到了。",
+      "level": "A2"
+    },
+    {
+      "w": "for now",
+      "ipa": "/fɔːr naʊ/",
+      "zh": "暂时；目前",
+      "cat": "日常交流",
+      "ex": "That's all I need for now.",
+      "tr": "目前我只需要这些。",
+      "level": "A2"
+    },
+    {
+      "w": "so far",
+      "ipa": "/soʊ fɑːr/",
+      "zh": "到目前为止",
+      "cat": "日常交流",
+      "ex": "So far, everything is going well.",
+      "tr": "到目前为止，一切顺利。",
+      "level": "B1"
+    },
+    {
+      "w": "in a minute",
+      "ipa": "/ɪn ə ˈmɪn.ɪt/",
+      "zh": "马上；一会儿",
+      "cat": "日常交流",
+      "ex": "I'll be ready in a minute.",
+      "tr": "我马上就准备好。",
+      "level": "A2"
+    },
+    {
+      "w": "no wonder",
+      "ipa": "/noʊ ˈwʌn.dɚ/",
+      "zh": "难怪；怪不得",
+      "cat": "日常交流",
+      "ex": "No wonder you're tired. You worked all night.",
+      "tr": "难怪你这么累，你工作了一整晚。",
+      "level": "B1"
+    },
+    {
+      "w": "in advance",
+      "ipa": "/ɪn ədˈvæns/",
+      "zh": "提前；预先",
+      "cat": "日常交流",
+      "ex": "Please let me know in advance.",
+      "tr": "请提前告诉我。",
+      "level": "B1"
+    },
+    {
+      "w": "on purpose",
+      "ipa": "/ɑːn ˈpɝː.pəs/",
+      "zh": "故意地",
+      "cat": "日常交流",
+      "ex": "I didn't do it on purpose.",
+      "tr": "我不是故意这么做的。",
+      "level": "B1"
+    },
+    {
+      "w": "at the moment",
+      "ipa": "/ət ðə ˈmoʊ.mənt/",
+      "zh": "此刻；目前",
+      "cat": "日常交流",
+      "ex": "I'm busy at the moment.",
+      "tr": "我现在正忙。",
+      "level": "A2"
+    },
+    {
+      "w": "in the middle of",
+      "ipa": "/ɪn ðə ˈmɪd.əl əv/",
+      "zh": "正在……过程中",
+      "cat": "日常交流",
+      "ex": "I'm in the middle of a meeting.",
+      "tr": "我正在开会。",
+      "level": "B1"
+    },
+    {
+      "w": "be in charge of",
+      "ipa": "/bi ɪn ˈtʃɑːrdʒ əv/",
+      "zh": "负责；主管",
+      "cat": "工作生活",
+      "ex": "She's in charge of the project.",
+      "tr": "她负责这个项目。",
+      "level": "B1"
+    },
+    {
+      "w": "keep someone posted",
+      "ipa": "/kiːp ˈsʌm.wʌn ˈpoʊ.stɪd/",
+      "zh": "随时向某人通报进展",
+      "cat": "工作生活",
+      "ex": "I'll keep you posted on the results.",
+      "tr": "我会随时向你通报结果。",
+      "level": "B1"
+    },
+    {
+      "w": "look into",
+      "ipa": "/lʊk ˈɪn.tuː/",
+      "zh": "调查；研究",
+      "cat": "工作生活",
+      "ex": "I'll look into the issue this afternoon.",
+      "tr": "我今天下午会调查这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "sort out",
+      "ipa": "/sɔːrt aʊt/",
+      "zh": "解决；整理好",
+      "cat": "工作生活",
+      "ex": "We need to sort out this problem.",
+      "tr": "我们需要解决这个问题。",
+      "level": "B1"
+    },
+    {
+      "w": "run into",
+      "ipa": "/rʌn ˈɪn.tuː/",
+      "zh": "偶然遇到；碰到问题",
+      "cat": "日常交流",
+      "ex": "I ran into an old friend yesterday.",
+      "tr": "我昨天偶然遇到一位老朋友。",
       "level": "B1"
     }
   ]
