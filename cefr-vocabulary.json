@@ -1,13 +1,16 @@
 {
   "meta": {
     "title": "Curated CEFR English Vocabulary",
-    "description": "Curated American English learning vocabulary for A1, A2 and B1, with IPA, Chinese meanings, original examples and translations.",
+    "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 514,
+    "count": 605,
     "levels": {
       "A1": 78,
-      "A2": 111,
-      "B1": 325
+      "A2": 112,
+      "B1": 332,
+      "B2": 26,
+      "C1": 29,
+      "C2": 28
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
     "leveling_note": "CEFR levels are practical learning labels, not an official exhaustive inventory. Individual senses and phrases can vary in difficulty; original everyday-life examples support the selected learning track."
@@ -5385,6 +5388,78 @@
       "ex": "The ostensible purpose of the measure was efficiency, although its effects were broader.",
       "tr": "这项措施表面上的目的是提高效率，尽管其影响范围更广。",
       "level": "C2"
+    },
+    {
+      "w": "depend on",
+      "ipa": "/dɪˈpend ɑːn/",
+      "zh": "取决于；依靠",
+      "cat": "日常交流",
+      "ex": "It depends on how much time we have.",
+      "tr": "这取决于我们有多少时间。",
+      "level": "B1"
+    },
+    {
+      "w": "get along",
+      "ipa": "/ɡet əˈlɔːŋ/",
+      "zh": "相处融洽",
+      "cat": "人际关系",
+      "ex": "I get along well with my coworkers.",
+      "tr": "我和同事相处得很好。",
+      "level": "B1"
+    },
+    {
+      "w": "get used to",
+      "ipa": "/ɡet ˈjuːst tuː/",
+      "zh": "逐渐习惯",
+      "cat": "日常生活",
+      "ex": "It took me a while to get used to the new schedule.",
+      "tr": "我花了一段时间才适应新的日程。",
+      "level": "B1"
+    },
+    {
+      "w": "take care of",
+      "ipa": "/teɪk ˈker əv/",
+      "zh": "照顾；处理",
+      "cat": "生活",
+      "ex": "I'll take care of the paperwork tomorrow.",
+      "tr": "我明天会处理这些文件。",
+      "level": "B1"
+    },
+    {
+      "w": "no longer",
+      "ipa": "/noʊ ˈlɔːŋɡɚ/",
+      "zh": "不再",
+      "cat": "日常交流",
+      "ex": "I no longer work at that company.",
+      "tr": "我已经不在那家公司工作了。",
+      "level": "B1"
+    },
+    {
+      "w": "as soon as",
+      "ipa": "/æz suːn æz/",
+      "zh": "一……就……",
+      "cat": "日常交流",
+      "ex": "I'll call you as soon as I get home.",
+      "tr": "我一到家就给你打电话。",
+      "level": "B1"
+    },
+    {
+      "w": "either",
+      "ipa": "/ˈiːðɚ/",
+      "zh": "（两者中）任一；也（用于否定句）",
+      "cat": "日常交流",
+      "ex": "I don't like either of these options.",
+      "tr": "这两个选项我都不喜欢。",
+      "level": "A2"
+    },
+    {
+      "w": "neither",
+      "ipa": "/ˈniːðɚ/",
+      "zh": "两者都不；也不",
+      "cat": "日常交流",
+      "ex": "Neither answer is correct.",
+      "tr": "两个答案都不正确。",
+      "level": "B1"
     }
   ]
 }
