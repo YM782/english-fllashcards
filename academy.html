@@ -114,13 +114,13 @@ a{color:inherit}
 @media(max-width:850px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.app{padding:13px 12px 35px}.hero{padding:20px 17px;border-radius:19px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.topic-grid{grid-template-columns:1fr}.mode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.search-results{grid-template-columns:1fr}.options{grid-template-columns:1fr}.review-panel{align-items:flex-start;flex-direction:column}.controls{width:100%}.field.search{min-width:100%}.question{min-height:0;padding:18px}}
 </style>
-</head>
+<link rel="stylesheet" href="./daily-preview.css"><script defer src="./daily-preview.js"></script></head>
 <body>
 <div class="app">
 <header class="hero">
  <div class="topline">
   <div class="eyebrow">ENGLISH LEARNING ACADEMY · PRE-A1 TO C2</div>
-  <nav class="links"><a href="./index.html">← 发音卡片</a><a href="./game.html">🎮 闯关游戏</a><a href="./grammar.html">语法练习</a></nav>
+  <nav class="links"><a href="./index.html">← 发音卡片</a><a href="./game.html">🎮 闯关游戏</a><a href="./grammar.html">语法练习</a><a href="./daily.html">日常交流</a></nav>
  </div>
  <h1>英语学习学院</h1>
  <p>每天学一点：听发音、拼单词、组句子，把认识的词变成真正会用的英语。</p>
@@ -134,7 +134,7 @@ a{color:inherit}
  <div class="goal-label"><span>每日目标：20 XP</span><span id="goalText">0 / 20 XP</span></div>
 </header>
 
-<main id="homeView">
+<main id="homeView"><section data-daily-preview aria-label="日常交流练习"><p>正在准备日常交流常用语…</p></section>
  <section class="section">
   <div class="section-head">
    <div><h2>选择学习等级</h2><div class="section-sub">建议按 Pre-A1 → A1 → A2 → B1 → B2 → C1 → C2 学习。课程与复习记录保存在当前浏览器。</div></div>

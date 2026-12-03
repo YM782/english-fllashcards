@@ -1,0 +1,1368 @@
+{
+  "language": "en-US",
+  "title": "英语日常交流",
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "问候与认识"
+    },
+    {
+      "id": "clarification",
+      "title": "听不清与确认"
+    },
+    {
+      "id": "help",
+      "title": "礼貌请求与帮助"
+    },
+    {
+      "id": "shopping",
+      "title": "购物与付款"
+    },
+    {
+      "id": "dining",
+      "title": "餐厅与咖啡"
+    },
+    {
+      "id": "transport",
+      "title": "问路与交通"
+    },
+    {
+      "id": "appointments",
+      "title": "预约与改期"
+    },
+    {
+      "id": "friends",
+      "title": "朋友邀约"
+    },
+    {
+      "id": "feelings",
+      "title": "感受与近况"
+    },
+    {
+      "id": "goodbye",
+      "title": "告别与联系"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "en-daily-greetings-1",
+      "category": "greetings",
+      "text": "Hi, I'm Alex.",
+      "reading": "",
+      "translation": "你好，我叫亚历克斯。",
+      "usage": "初次见面介绍自己，可以把 Alex 换成你的名字。",
+      "register": "通用礼貌",
+      "reply": "Nice to meet you. I'm Sam.",
+      "replyReading": "",
+      "replyTranslation": "很高兴认识你，我叫萨姆。",
+      "practice": {
+        "prompt": "初次见面介绍自己，可以把 Alex 换成你的名字。 你希望表达“你好，我叫亚历克斯。”。请选择对应的说法。",
+        "options": [
+          "Hi, I'm Alex.",
+          "Could you speak a little more slowly?",
+          "How much is this?"
+        ],
+        "answer": 0,
+        "explanation": "Hi, I'm Alex. 表达“你好，我叫亚历克斯。”。初次见面介绍自己，可以把 Alex 换成你的名字。"
+      }
+    },
+    {
+      "id": "en-daily-greetings-2",
+      "category": "greetings",
+      "text": "How's your day going?",
+      "reading": "",
+      "translation": "今天过得怎么样？",
+      "usage": "白天和熟人轻松寒暄，询问今天的情况。",
+      "register": "朋友间",
+      "reply": "Pretty well, thanks. How about you?",
+      "replyReading": "",
+      "replyTranslation": "挺好的，谢谢。你呢？",
+      "practice": {
+        "prompt": "白天和熟人轻松寒暄，询问今天的情况。 你希望表达“今天过得怎么样？”。请选择对应的说法。",
+        "options": [
+          "What does that mean?",
+          "Do you have this in a larger size?",
+          "How's your day going?"
+        ],
+        "answer": 2,
+        "explanation": "How's your day going? 表达“今天过得怎么样？”。白天和熟人轻松寒暄，询问今天的情况。"
+      }
+    },
+    {
+      "id": "en-daily-greetings-3",
+      "category": "greetings",
+      "text": "Nice to meet you.",
+      "reading": "",
+      "translation": "很高兴认识你。",
+      "usage": "第一次认识对方时使用；再次见面通常说 Nice to see you。",
+      "register": "通用礼貌",
+      "reply": "Nice to meet you, too.",
+      "replyReading": "",
+      "replyTranslation": "我也很高兴认识你。",
+      "practice": {
+        "prompt": "第一次认识对方时使用；再次见面通常说 Nice to see you。 你希望表达“很高兴认识你。”。请选择对应的说法。",
+        "options": [
+          "Can I try this on?",
+          "Nice to meet you.",
+          "How do you spell that?"
+        ],
+        "answer": 1,
+        "explanation": "Nice to meet you. 表达“很高兴认识你。”。第一次认识对方时使用；再次见面通常说 Nice to see you。"
+      }
+    },
+    {
+      "id": "en-daily-greetings-4",
+      "category": "greetings",
+      "text": "Have we met before?",
+      "reading": "",
+      "translation": "我们以前见过吗？",
+      "usage": "觉得对方眼熟但不确定是否见过时，礼貌确认。",
+      "register": "通用礼貌",
+      "reply": "Yes, we met at Mia's party.",
+      "replyReading": "",
+      "replyTranslation": "见过，我们在米娅的聚会上见过。",
+      "practice": {
+        "prompt": "觉得对方眼熟但不确定是否见过时，礼貌确认。 你希望表达“我们以前见过吗？”。请选择对应的说法。",
+        "options": [
+          "Have we met before?",
+          "Do you mean tomorrow morning?",
+          "Can I pay by card?"
+        ],
+        "answer": 0,
+        "explanation": "Have we met before? 表达“我们以前见过吗？”。觉得对方眼熟但不确定是否见过时，礼貌确认。"
+      }
+    },
+    {
+      "id": "en-daily-greetings-5",
+      "category": "greetings",
+      "text": "What do you do for work?",
+      "reading": "",
+      "translation": "你是做什么工作的？",
+      "usage": "聊天聊到职业时使用；对方不想谈工作时可以换话题。",
+      "register": "通用礼貌",
+      "reply": "I work in IT.",
+      "replyReading": "",
+      "replyTranslation": "我从事信息技术工作。",
+      "practice": {
+        "prompt": "聊天聊到职业时使用；对方不想谈工作时可以换话题。 你希望表达“你是做什么工作的？”。请选择对应的说法。",
+        "options": [
+          "Let me make sure I understand.",
+          "Could I get a receipt, please?",
+          "What do you do for work?"
+        ],
+        "answer": 2,
+        "explanation": "What do you do for work? 表达“你是做什么工作的？”。聊天聊到职业时使用；对方不想谈工作时可以换话题。"
+      }
+    },
+    {
+      "id": "en-daily-greetings-6",
+      "category": "greetings",
+      "text": "Is this your first time here?",
+      "reading": "",
+      "translation": "你是第一次来这里吗？",
+      "usage": "在活动、餐馆或某个地方与人聊天时询问经历。",
+      "register": "通用礼貌",
+      "reply": "Yes, it is. What do you recommend?",
+      "replyReading": "",
+      "replyTranslation": "是的。你有什么推荐吗？",
+      "practice": {
+        "prompt": "在活动、餐馆或某个地方与人聊天时询问经历。 你希望表达“你是第一次来这里吗？”。请选择对应的说法。",
+        "options": [
+          "Could we have a table for two, please?",
+          "Is this your first time here?",
+          "Could you help me with this?"
+        ],
+        "answer": 1,
+        "explanation": "Is this your first time here? 表达“你是第一次来这里吗？”。在活动、餐馆或某个地方与人聊天时询问经历。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-1",
+      "category": "clarification",
+      "text": "Could you say that again, please?",
+      "reading": "",
+      "translation": "可以请你再说一遍吗？",
+      "usage": "没听清对方刚才说的话时，礼貌请求重复。",
+      "register": "通用礼貌",
+      "reply": "Of course. The meeting starts at ten.",
+      "replyReading": "",
+      "replyTranslation": "当然。会议十点开始。",
+      "practice": {
+        "prompt": "没听清对方刚才说的话时，礼貌请求重复。 你希望表达“可以请你再说一遍吗？”。请选择对应的说法。",
+        "options": [
+          "Could you say that again, please?",
+          "Would you mind opening the window?",
+          "Could I see the menu, please?"
+        ],
+        "answer": 0,
+        "explanation": "Could you say that again, please? 表达“可以请你再说一遍吗？”。没听清对方刚才说的话时，礼貌请求重复。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-2",
+      "category": "clarification",
+      "text": "Could you speak a little more slowly?",
+      "reading": "",
+      "translation": "可以请你说慢一点吗？",
+      "usage": "对方语速太快时使用，不要求对方提高音量。",
+      "register": "通用礼貌",
+      "reply": "Sure. I'll slow down.",
+      "replyReading": "",
+      "replyTranslation": "当然，我会说慢一点。",
+      "practice": {
+        "prompt": "对方语速太快时使用，不要求对方提高音量。 你希望表达“可以请你说慢一点吗？”。请选择对应的说法。",
+        "options": [
+          "Could I borrow your pen for a moment?",
+          "What would you recommend?",
+          "Could you speak a little more slowly?"
+        ],
+        "answer": 2,
+        "explanation": "Could you speak a little more slowly? 表达“可以请你说慢一点吗？”。对方语速太快时使用，不要求对方提高音量。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-3",
+      "category": "clarification",
+      "text": "What does that mean?",
+      "reading": "",
+      "translation": "那是什么意思？",
+      "usage": "听见不理解的词或说法时，询问含义。",
+      "register": "通用礼貌",
+      "reply": "It means you don't have to pay.",
+      "replyReading": "",
+      "replyTranslation": "意思是你不需要付钱。",
+      "practice": {
+        "prompt": "听见不理解的词或说法时，询问含义。 你希望表达“那是什么意思？”。请选择对应的说法。",
+        "options": [
+          "Could I have this without onions?",
+          "What does that mean?",
+          "Could you give me a minute?"
+        ],
+        "answer": 1,
+        "explanation": "What does that mean? 表达“那是什么意思？”。听见不理解的词或说法时，询问含义。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-4",
+      "category": "clarification",
+      "text": "How do you spell that?",
+      "reading": "",
+      "translation": "那个词怎么拼写？",
+      "usage": "记录姓名、单词时询问拼写。",
+      "register": "通用礼貌",
+      "reply": "It's S-A-M.",
+      "replyReading": "",
+      "replyTranslation": "拼写是 S-A-M。",
+      "practice": {
+        "prompt": "记录姓名、单词时询问拼写。 你希望表达“那个词怎么拼写？”。请选择对应的说法。",
+        "options": [
+          "How do you spell that?",
+          "Would you like a hand?",
+          "Could I get this to go?"
+        ],
+        "answer": 0,
+        "explanation": "How do you spell that? 表达“那个词怎么拼写？”。记录姓名、单词时询问拼写。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-5",
+      "category": "clarification",
+      "text": "Do you mean tomorrow morning?",
+      "reading": "",
+      "translation": "你是说明天上午吗？",
+      "usage": "时间信息不明确时核对自己的理解，不是重新发出邀请。",
+      "register": "通用礼貌",
+      "reply": "Yes, tomorrow at nine.",
+      "replyReading": "",
+      "replyTranslation": "对，明天九点。",
+      "practice": {
+        "prompt": "时间信息不明确时核对自己的理解，不是重新发出邀请。 你希望表达“你是说明天上午吗？”。请选择对应的说法。",
+        "options": [
+          "Thanks for your help.",
+          "Could we get the check, please?",
+          "Do you mean tomorrow morning?"
+        ],
+        "answer": 2,
+        "explanation": "Do you mean tomorrow morning? 表达“你是说明天上午吗？”。时间信息不明确时核对自己的理解，不是重新发出邀请。"
+      }
+    },
+    {
+      "id": "en-daily-clarification-6",
+      "category": "clarification",
+      "text": "Let me make sure I understand.",
+      "reading": "",
+      "translation": "让我确认一下我是否理解正确。",
+      "usage": "在复述安排或说明前使用，后面接你理解的内容。",
+      "register": "通用礼貌",
+      "reply": "Sure. What would you like to check?",
+      "replyReading": "",
+      "replyTranslation": "当然。你想确认哪一点？",
+      "practice": {
+        "prompt": "在复述安排或说明前使用，后面接你理解的内容。 你希望表达“让我确认一下我是否理解正确。”。请选择对应的说法。",
+        "options": [
+          "Excuse me, where's the nearest bus stop?",
+          "Let me make sure I understand.",
+          "I'm just looking, thanks."
+        ],
+        "answer": 1,
+        "explanation": "Let me make sure I understand. 表达“让我确认一下我是否理解正确。”。在复述安排或说明前使用，后面接你理解的内容。"
+      }
+    },
+    {
+      "id": "en-daily-help-1",
+      "category": "help",
+      "text": "Could you help me with this?",
+      "reading": "",
+      "translation": "可以帮我处理一下这个吗？",
+      "usage": "遇到困难时礼貌求助，并指明需要帮助的事情。",
+      "register": "通用礼貌",
+      "reply": "Sure. What do you need?",
+      "replyReading": "",
+      "replyTranslation": "当然。你需要什么帮助？",
+      "practice": {
+        "prompt": "遇到困难时礼貌求助，并指明需要帮助的事情。 你希望表达“可以帮我处理一下这个吗？”。请选择对应的说法。",
+        "options": [
+          "Could you help me with this?",
+          "How much is this?",
+          "Does this bus go downtown?"
+        ],
+        "answer": 0,
+        "explanation": "Could you help me with this? 表达“可以帮我处理一下这个吗？”。遇到困难时礼貌求助，并指明需要帮助的事情。"
+      }
+    },
+    {
+      "id": "en-daily-help-2",
+      "category": "help",
+      "text": "Would you mind opening the window?",
+      "reading": "",
+      "translation": "你介意把窗户打开吗？",
+      "usage": "礼貌请求别人开窗。对方回答 Not at all 表示愿意帮忙。",
+      "register": "通用礼貌",
+      "reply": "Not at all. I'll open it now.",
+      "replyReading": "",
+      "replyTranslation": "不介意，我现在就打开。",
+      "practice": {
+        "prompt": "礼貌请求别人开窗。对方回答 Not at all 表示愿意帮忙。 你希望表达“你介意把窗户打开吗？”。请选择对应的说法。",
+        "options": [
+          "Do you have this in a larger size?",
+          "Which platform does the train leave from?",
+          "Would you mind opening the window?"
+        ],
+        "answer": 2,
+        "explanation": "Would you mind opening the window? 表达“你介意把窗户打开吗？”。礼貌请求别人开窗。对方回答 Not at all 表示愿意帮忙。"
+      }
+    },
+    {
+      "id": "en-daily-help-3",
+      "category": "help",
+      "text": "Could I borrow your pen for a moment?",
+      "reading": "",
+      "translation": "我可以借用一下你的笔吗？",
+      "usage": "临时借用小物件时使用，借完记得归还。",
+      "register": "通用礼貌",
+      "reply": "Sure. Here you go.",
+      "replyReading": "",
+      "replyTranslation": "当然，给你。",
+      "practice": {
+        "prompt": "临时借用小物件时使用，借完记得归还。 你希望表达“我可以借用一下你的笔吗？”。请选择对应的说法。",
+        "options": [
+          "How long does it take to get there?",
+          "Could I borrow your pen for a moment?",
+          "Can I try this on?"
+        ],
+        "answer": 1,
+        "explanation": "Could I borrow your pen for a moment? 表达“我可以借用一下你的笔吗？”。临时借用小物件时使用，借完记得归还。"
+      }
+    },
+    {
+      "id": "en-daily-help-4",
+      "category": "help",
+      "text": "Could you give me a minute?",
+      "reading": "",
+      "translation": "可以给我一分钟吗？",
+      "usage": "需要一点时间完成手头的事或思考时使用。",
+      "register": "通用礼貌",
+      "reply": "Of course. Take your time.",
+      "replyReading": "",
+      "replyTranslation": "当然，慢慢来。",
+      "practice": {
+        "prompt": "需要一点时间完成手头的事或思考时使用。 你希望表达“可以给我一分钟吗？”。请选择对应的说法。",
+        "options": [
+          "Could you give me a minute?",
+          "Can I pay by card?",
+          "Could you let me know when we get there?"
+        ],
+        "answer": 0,
+        "explanation": "Could you give me a minute? 表达“可以给我一分钟吗？”。需要一点时间完成手头的事或思考时使用。"
+      }
+    },
+    {
+      "id": "en-daily-help-5",
+      "category": "help",
+      "text": "Would you like a hand?",
+      "reading": "",
+      "translation": "需要帮忙吗？",
+      "usage": "主动帮别人搬东西或做事情；a hand 在这里指帮助。",
+      "register": "通用礼貌",
+      "reply": "Yes, please. This bag is heavy.",
+      "replyReading": "",
+      "replyTranslation": "需要，谢谢。这个包很重。",
+      "practice": {
+        "prompt": "主动帮别人搬东西或做事情；a hand 在这里指帮助。 你希望表达“需要帮忙吗？”。请选择对应的说法。",
+        "options": [
+          "Could I get a receipt, please?",
+          "Is it within walking distance?",
+          "Would you like a hand?"
+        ],
+        "answer": 2,
+        "explanation": "Would you like a hand? 表达“需要帮忙吗？”。主动帮别人搬东西或做事情；a hand 在这里指帮助。"
+      }
+    },
+    {
+      "id": "en-daily-help-6",
+      "category": "help",
+      "text": "Thanks for your help.",
+      "reading": "",
+      "translation": "谢谢你的帮助。",
+      "usage": "得到帮助后向对方表达感谢。",
+      "register": "通用礼貌",
+      "reply": "You're welcome. Glad I could help.",
+      "replyReading": "",
+      "replyTranslation": "不客气，很高兴能帮上忙。",
+      "practice": {
+        "prompt": "得到帮助后向对方表达感谢。 你希望表达“谢谢你的帮助。”。请选择对应的说法。",
+        "options": [
+          "I'd like to make an appointment.",
+          "Thanks for your help.",
+          "Could we have a table for two, please?"
+        ],
+        "answer": 1,
+        "explanation": "Thanks for your help. 表达“谢谢你的帮助。”。得到帮助后向对方表达感谢。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-1",
+      "category": "shopping",
+      "text": "I'm just looking, thanks.",
+      "reading": "",
+      "translation": "我先随便看看，谢谢。",
+      "usage": "店员询问是否需要帮助，但你暂时只想浏览时使用。",
+      "register": "服务场景",
+      "reply": "No problem. Let me know if you need anything.",
+      "replyReading": "",
+      "replyTranslation": "没问题，有需要随时告诉我。",
+      "practice": {
+        "prompt": "店员询问是否需要帮助，但你暂时只想浏览时使用。 你希望表达“我先随便看看，谢谢。”。请选择对应的说法。",
+        "options": [
+          "I'm just looking, thanks.",
+          "Could I see the menu, please?",
+          "Do you have anything available on Friday?"
+        ],
+        "answer": 0,
+        "explanation": "I'm just looking, thanks. 表达“我先随便看看，谢谢。”。店员询问是否需要帮助，但你暂时只想浏览时使用。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-2",
+      "category": "shopping",
+      "text": "How much is this?",
+      "reading": "",
+      "translation": "这个多少钱？",
+      "usage": "购物时询问某件商品的价格。",
+      "register": "服务场景",
+      "reply": "It's fifteen dollars.",
+      "replyReading": "",
+      "replyTranslation": "十五美元。",
+      "practice": {
+        "prompt": "购物时询问某件商品的价格。 你希望表达“这个多少钱？”。请选择对应的说法。",
+        "options": [
+          "What would you recommend?",
+          "Does three o'clock work for you?",
+          "How much is this?"
+        ],
+        "answer": 2,
+        "explanation": "How much is this? 表达“这个多少钱？”。购物时询问某件商品的价格。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-3",
+      "category": "shopping",
+      "text": "Do you have this in a larger size?",
+      "reading": "",
+      "translation": "这款有大一号的吗？",
+      "usage": "试穿后想要更大的尺码；问颜色时可改为 in blue。",
+      "register": "服务场景",
+      "reply": "Yes. Let me get one for you.",
+      "replyReading": "",
+      "replyTranslation": "有的，我拿一件给你。",
+      "practice": {
+        "prompt": "试穿后想要更大的尺码；问颜色时可改为 in blue。 你希望表达“这款有大一号的吗？”。请选择对应的说法。",
+        "options": [
+          "Could we reschedule for next week?",
+          "Do you have this in a larger size?",
+          "Could I have this without onions?"
+        ],
+        "answer": 1,
+        "explanation": "Do you have this in a larger size? 表达“这款有大一号的吗？”。试穿后想要更大的尺码；问颜色时可改为 in blue。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-4",
+      "category": "shopping",
+      "text": "Can I try this on?",
+      "reading": "",
+      "translation": "我可以试穿一下这个吗？",
+      "usage": "在服装店试穿衣服前询问。",
+      "register": "服务场景",
+      "reply": "Of course. The fitting rooms are over there.",
+      "replyReading": "",
+      "replyTranslation": "当然，试衣间在那边。",
+      "practice": {
+        "prompt": "在服装店试穿衣服前询问。 你希望表达“我可以试穿一下这个吗？”。请选择对应的说法。",
+        "options": [
+          "Can I try this on?",
+          "Could I get this to go?",
+          "I'm running about ten minutes late."
+        ],
+        "answer": 0,
+        "explanation": "Can I try this on? 表达“我可以试穿一下这个吗？”。在服装店试穿衣服前询问。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-5",
+      "category": "shopping",
+      "text": "Can I pay by card?",
+      "reading": "",
+      "translation": "我可以刷卡付款吗？",
+      "usage": "结账时确认是否接受银行卡付款。",
+      "register": "服务场景",
+      "reply": "Yes, we accept cards.",
+      "replyReading": "",
+      "replyTranslation": "可以，我们支持刷卡。",
+      "practice": {
+        "prompt": "结账时确认是否接受银行卡付款。 你希望表达“我可以刷卡付款吗？”。请选择对应的说法。",
+        "options": [
+          "Could we get the check, please?",
+          "Could you confirm the address?",
+          "Can I pay by card?"
+        ],
+        "answer": 2,
+        "explanation": "Can I pay by card? 表达“我可以刷卡付款吗？”。结账时确认是否接受银行卡付款。"
+      }
+    },
+    {
+      "id": "en-daily-shopping-6",
+      "category": "shopping",
+      "text": "Could I get a receipt, please?",
+      "reading": "",
+      "translation": "可以给我一张收据吗？",
+      "usage": "付款后需要收据时提出请求。",
+      "register": "服务场景",
+      "reply": "Certainly. Here you are.",
+      "replyReading": "",
+      "replyTranslation": "当然，给您。",
+      "practice": {
+        "prompt": "付款后需要收据时提出请求。 你希望表达“可以给我一张收据吗？”。请选择对应的说法。",
+        "options": [
+          "Do you want to grab a coffee?",
+          "Could I get a receipt, please?",
+          "Excuse me, where's the nearest bus stop?"
+        ],
+        "answer": 1,
+        "explanation": "Could I get a receipt, please? 表达“可以给我一张收据吗？”。付款后需要收据时提出请求。"
+      }
+    },
+    {
+      "id": "en-daily-dining-1",
+      "category": "dining",
+      "text": "Could we have a table for two, please?",
+      "reading": "",
+      "translation": "请问有两个人的桌位吗？",
+      "usage": "两个人到餐厅用餐时向接待人员询问座位。",
+      "register": "服务场景",
+      "reply": "Yes. Please follow me.",
+      "replyReading": "",
+      "replyTranslation": "有的，请跟我来。",
+      "practice": {
+        "prompt": "两个人到餐厅用餐时向接待人员询问座位。 你希望表达“请问有两个人的桌位吗？”。请选择对应的说法。",
+        "options": [
+          "Could we have a table for two, please?",
+          "Does this bus go downtown?",
+          "Are you free this weekend?"
+        ],
+        "answer": 0,
+        "explanation": "Could we have a table for two, please? 表达“请问有两个人的桌位吗？”。两个人到餐厅用餐时向接待人员询问座位。"
+      }
+    },
+    {
+      "id": "en-daily-dining-2",
+      "category": "dining",
+      "text": "Could I see the menu, please?",
+      "reading": "",
+      "translation": "可以给我看一下菜单吗？",
+      "usage": "坐下后需要菜单时礼貌请求。",
+      "register": "服务场景",
+      "reply": "Of course. Here it is.",
+      "replyReading": "",
+      "replyTranslation": "当然，给您。",
+      "practice": {
+        "prompt": "坐下后需要菜单时礼貌请求。 你希望表达“可以给我看一下菜单吗？”。请选择对应的说法。",
+        "options": [
+          "Which platform does the train leave from?",
+          "How about going for a walk?",
+          "Could I see the menu, please?"
+        ],
+        "answer": 2,
+        "explanation": "Could I see the menu, please? 表达“可以给我看一下菜单吗？”。坐下后需要菜单时礼貌请求。"
+      }
+    },
+    {
+      "id": "en-daily-dining-3",
+      "category": "dining",
+      "text": "What would you recommend?",
+      "reading": "",
+      "translation": "您推荐点什么？",
+      "usage": "拿不定主意点什么时，向服务员询问推荐。",
+      "register": "服务场景",
+      "reply": "The grilled fish is very popular.",
+      "replyReading": "",
+      "replyTranslation": "烤鱼很受欢迎。",
+      "practice": {
+        "prompt": "拿不定主意点什么时，向服务员询问推荐。 你希望表达“您推荐点什么？”。请选择对应的说法。",
+        "options": [
+          "That sounds great. Count me in.",
+          "What would you recommend?",
+          "How long does it take to get there?"
+        ],
+        "answer": 1,
+        "explanation": "What would you recommend? 表达“您推荐点什么？”。拿不定主意点什么时，向服务员询问推荐。"
+      }
+    },
+    {
+      "id": "en-daily-dining-4",
+      "category": "dining",
+      "text": "Could I have this without onions?",
+      "reading": "",
+      "translation": "这道菜可以不放洋葱吗？",
+      "usage": "点餐时提出口味要求；不等同于向店员说明食物过敏。",
+      "register": "服务场景",
+      "reply": "Yes, we can leave them out.",
+      "replyReading": "",
+      "replyTranslation": "可以，我们可以不放。",
+      "practice": {
+        "prompt": "点餐时提出口味要求；不等同于向店员说明食物过敏。 你希望表达“这道菜可以不放洋葱吗？”。请选择对应的说法。",
+        "options": [
+          "Could I have this without onions?",
+          "Could you let me know when we get there?",
+          "I'd love to, but I already have plans."
+        ],
+        "answer": 0,
+        "explanation": "Could I have this without onions? 表达“这道菜可以不放洋葱吗？”。点餐时提出口味要求；不等同于向店员说明食物过敏。"
+      }
+    },
+    {
+      "id": "en-daily-dining-5",
+      "category": "dining",
+      "text": "Could I get this to go?",
+      "reading": "",
+      "translation": "这个可以打包带走吗？",
+      "usage": "美式英语常用 to go 表示外带，吃不完时也可用。",
+      "register": "服务场景",
+      "reply": "Sure. I'll put it in a takeout container.",
+      "replyReading": "",
+      "replyTranslation": "当然，我把它装进外带盒。",
+      "practice": {
+        "prompt": "美式英语常用 to go 表示外带，吃不完时也可用。 你希望表达“这个可以打包带走吗？”。请选择对应的说法。",
+        "options": [
+          "Is it within walking distance?",
+          "Maybe another time?",
+          "Could I get this to go?"
+        ],
+        "answer": 2,
+        "explanation": "Could I get this to go? 表达“这个可以打包带走吗？”。美式英语常用 to go 表示外带，吃不完时也可用。"
+      }
+    },
+    {
+      "id": "en-daily-dining-6",
+      "category": "dining",
+      "text": "Could we get the check, please?",
+      "reading": "",
+      "translation": "可以请您给我们结账单吗？",
+      "usage": "在美国餐厅准备结账时使用；check 在这里是账单。",
+      "register": "服务场景",
+      "reply": "Of course. I'll bring it right over.",
+      "replyReading": "",
+      "replyTranslation": "当然，我马上拿来。",
+      "practice": {
+        "prompt": "在美国餐厅准备结账时使用；check 在这里是账单。 你希望表达“可以请您给我们结账单吗？”。请选择对应的说法。",
+        "options": [
+          "I'm a little tired today.",
+          "Could we get the check, please?",
+          "I'd like to make an appointment."
+        ],
+        "answer": 1,
+        "explanation": "Could we get the check, please? 表达“可以请您给我们结账单吗？”。在美国餐厅准备结账时使用；check 在这里是账单。"
+      }
+    },
+    {
+      "id": "en-daily-transport-1",
+      "category": "transport",
+      "text": "Excuse me, where's the nearest bus stop?",
+      "reading": "",
+      "translation": "打扰一下，最近的公交站在哪里？",
+      "usage": "在街上向陌生人问路，先用 Excuse me 引起注意。",
+      "register": "通用礼貌",
+      "reply": "It's just around the corner.",
+      "replyReading": "",
+      "replyTranslation": "就在拐角附近。",
+      "practice": {
+        "prompt": "在街上向陌生人问路，先用 Excuse me 引起注意。 你希望表达“打扰一下，最近的公交站在哪里？”。请选择对应的说法。",
+        "options": [
+          "Excuse me, where's the nearest bus stop?",
+          "Do you have anything available on Friday?",
+          "I've had a busy week."
+        ],
+        "answer": 0,
+        "explanation": "Excuse me, where's the nearest bus stop? 表达“打扰一下，最近的公交站在哪里？”。在街上向陌生人问路，先用 Excuse me 引起注意。"
+      }
+    },
+    {
+      "id": "en-daily-transport-2",
+      "category": "transport",
+      "text": "Does this bus go downtown?",
+      "reading": "",
+      "translation": "这辆公交车去市中心吗？",
+      "usage": "上公交车前向司机或乘客确认方向。",
+      "register": "服务场景",
+      "reply": "Yes, it does.",
+      "replyReading": "",
+      "replyTranslation": "去的。",
+      "practice": {
+        "prompt": "上公交车前向司机或乘客确认方向。 你希望表达“这辆公交车去市中心吗？”。请选择对应的说法。",
+        "options": [
+          "Does three o'clock work for you?",
+          "I'm feeling much better now.",
+          "Does this bus go downtown?"
+        ],
+        "answer": 2,
+        "explanation": "Does this bus go downtown? 表达“这辆公交车去市中心吗？”。上公交车前向司机或乘客确认方向。"
+      }
+    },
+    {
+      "id": "en-daily-transport-3",
+      "category": "transport",
+      "text": "Which platform does the train leave from?",
+      "reading": "",
+      "translation": "这趟火车从哪个站台出发？",
+      "usage": "在车站已确认车次后，询问出发站台。",
+      "register": "服务场景",
+      "reply": "It leaves from platform four.",
+      "replyReading": "",
+      "replyTranslation": "从四号站台出发。",
+      "practice": {
+        "prompt": "在车站已确认车次后，询问出发站台。 你希望表达“这趟火车从哪个站台出发？”。请选择对应的说法。",
+        "options": [
+          "I'm a bit worried about tomorrow.",
+          "Which platform does the train leave from?",
+          "Could we reschedule for next week?"
+        ],
+        "answer": 1,
+        "explanation": "Which platform does the train leave from? 表达“这趟火车从哪个站台出发？”。在车站已确认车次后，询问出发站台。"
+      }
+    },
+    {
+      "id": "en-daily-transport-4",
+      "category": "transport",
+      "text": "How long does it take to get there?",
+      "reading": "",
+      "translation": "到那里需要多长时间？",
+      "usage": "目的地已明确时，询问路程所需时间。",
+      "register": "通用礼貌",
+      "reply": "About twenty minutes by bus.",
+      "replyReading": "",
+      "replyTranslation": "坐公交车大约二十分钟。",
+      "practice": {
+        "prompt": "目的地已明确时，询问路程所需时间。 你希望表达“到那里需要多长时间？”。请选择对应的说法。",
+        "options": [
+          "How long does it take to get there?",
+          "I'm running about ten minutes late.",
+          "That's good to hear."
+        ],
+        "answer": 0,
+        "explanation": "How long does it take to get there? 表达“到那里需要多长时间？”。目的地已明确时，询问路程所需时间。"
+      }
+    },
+    {
+      "id": "en-daily-transport-5",
+      "category": "transport",
+      "text": "Could you let me know when we get there?",
+      "reading": "",
+      "translation": "到站时可以提醒我一下吗？",
+      "usage": "不熟悉路线时，请同路人或司机在到达目的地时提醒。",
+      "register": "通用礼貌",
+      "reply": "Sure. I'll let you know.",
+      "replyReading": "",
+      "replyTranslation": "当然，我会提醒你。",
+      "practice": {
+        "prompt": "不熟悉路线时，请同路人或司机在到达目的地时提醒。 你希望表达“到站时可以提醒我一下吗？”。请选择对应的说法。",
+        "options": [
+          "Could you confirm the address?",
+          "I'm sorry to hear that.",
+          "Could you let me know when we get there?"
+        ],
+        "answer": 2,
+        "explanation": "Could you let me know when we get there? 表达“到站时可以提醒我一下吗？”。不熟悉路线时，请同路人或司机在到达目的地时提醒。"
+      }
+    },
+    {
+      "id": "en-daily-transport-6",
+      "category": "transport",
+      "text": "Is it within walking distance?",
+      "reading": "",
+      "translation": "那里可以步行到达吗？",
+      "usage": "判断是否需要坐车时，询问距离是否适合步行。",
+      "register": "通用礼貌",
+      "reply": "Yes, it's about a ten-minute walk.",
+      "replyReading": "",
+      "replyTranslation": "可以，走路大约十分钟。",
+      "practice": {
+        "prompt": "判断是否需要坐车时，询问距离是否适合步行。 你希望表达“那里可以步行到达吗？”。请选择对应的说法。",
+        "options": [
+          "I should get going.",
+          "Is it within walking distance?",
+          "Do you want to grab a coffee?"
+        ],
+        "answer": 1,
+        "explanation": "Is it within walking distance? 表达“那里可以步行到达吗？”。判断是否需要坐车时，询问距离是否适合步行。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-1",
+      "category": "appointments",
+      "text": "I'd like to make an appointment.",
+      "reading": "",
+      "translation": "我想预约一下。",
+      "usage": "给服务机构打电话或在前台预约时使用，随后说明事项。",
+      "register": "服务场景",
+      "reply": "Sure. What day works for you?",
+      "replyReading": "",
+      "replyTranslation": "好的。您哪天方便？",
+      "practice": {
+        "prompt": "给服务机构打电话或在前台预约时使用，随后说明事项。 你希望表达“我想预约一下。”。请选择对应的说法。",
+        "options": [
+          "I'd like to make an appointment.",
+          "Are you free this weekend?",
+          "It was nice talking with you."
+        ],
+        "answer": 0,
+        "explanation": "I'd like to make an appointment. 表达“我想预约一下。”。给服务机构打电话或在前台预约时使用，随后说明事项。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-2",
+      "category": "appointments",
+      "text": "Do you have anything available on Friday?",
+      "reading": "",
+      "translation": "周五还有空档吗？",
+      "usage": "前文已说明预约事项，接着询问周五是否有可约时间。",
+      "register": "服务场景",
+      "reply": "Yes, we have an opening at two.",
+      "replyReading": "",
+      "replyTranslation": "有的，下午两点还有一个空档。",
+      "practice": {
+        "prompt": "前文已说明预约事项，接着询问周五是否有可约时间。 你希望表达“周五还有空档吗？”。请选择对应的说法。",
+        "options": [
+          "How about going for a walk?",
+          "Let's keep in touch.",
+          "Do you have anything available on Friday?"
+        ],
+        "answer": 2,
+        "explanation": "Do you have anything available on Friday? 表达“周五还有空档吗？”。前文已说明预约事项，接着询问周五是否有可约时间。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-3",
+      "category": "appointments",
+      "text": "Does three o'clock work for you?",
+      "reading": "",
+      "translation": "三点你方便吗？",
+      "usage": "协商见面或办事的时间；work for you 指时间是否合适。",
+      "register": "通用礼貌",
+      "reply": "Yes, three works for me.",
+      "replyReading": "",
+      "replyTranslation": "方便，三点我可以。",
+      "practice": {
+        "prompt": "协商见面或办事的时间；work for you 指时间是否合适。 你希望表达“三点你方便吗？”。请选择对应的说法。",
+        "options": [
+          "Text me when you get home.",
+          "Does three o'clock work for you?",
+          "That sounds great. Count me in."
+        ],
+        "answer": 1,
+        "explanation": "Does three o'clock work for you? 表达“三点你方便吗？”。协商见面或办事的时间；work for you 指时间是否合适。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-4",
+      "category": "appointments",
+      "text": "Could we reschedule for next week?",
+      "reading": "",
+      "translation": "我们可以改到下周吗？",
+      "usage": "已经约好，但需要改期时使用。",
+      "register": "通用礼貌",
+      "reply": "Sure. How about Tuesday?",
+      "replyReading": "",
+      "replyTranslation": "可以，周二怎么样？",
+      "practice": {
+        "prompt": "已经约好，但需要改期时使用。 你希望表达“我们可以改到下周吗？”。请选择对应的说法。",
+        "options": [
+          "Could we reschedule for next week?",
+          "I'd love to, but I already have plans.",
+          "Have a good weekend!"
+        ],
+        "answer": 0,
+        "explanation": "Could we reschedule for next week? 表达“我们可以改到下周吗？”。已经约好，但需要改期时使用。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-5",
+      "category": "appointments",
+      "text": "I'm running about ten minutes late.",
+      "reading": "",
+      "translation": "我大概要迟到十分钟。",
+      "usage": "发现会迟到时及时告知对方，比只说 I'm late 更具体。",
+      "register": "通用礼貌",
+      "reply": "Thanks for letting me know.",
+      "replyReading": "",
+      "replyTranslation": "谢谢你提前告诉我。",
+      "practice": {
+        "prompt": "发现会迟到时及时告知对方，比只说 I'm late 更具体。 你希望表达“我大概要迟到十分钟。”。请选择对应的说法。",
+        "options": [
+          "Maybe another time?",
+          "See you tomorrow!",
+          "I'm running about ten minutes late."
+        ],
+        "answer": 2,
+        "explanation": "I'm running about ten minutes late. 表达“我大概要迟到十分钟。”。发现会迟到时及时告知对方，比只说 I'm late 更具体。"
+      }
+    },
+    {
+      "id": "en-daily-appointments-6",
+      "category": "appointments",
+      "text": "Could you confirm the address?",
+      "reading": "",
+      "translation": "可以请你确认一下地址吗？",
+      "usage": "赴约前核对地点，避免走错。",
+      "register": "通用礼貌",
+      "reply": "Yes. It's 25 Oak Street.",
+      "replyReading": "",
+      "replyTranslation": "可以，地址是橡树街25号。",
+      "practice": {
+        "prompt": "赴约前核对地点，避免走错。 你希望表达“可以请你确认一下地址吗？”。请选择对应的说法。",
+        "options": [
+          "Hi, I'm Alex.",
+          "Could you confirm the address?",
+          "I'm a little tired today."
+        ],
+        "answer": 1,
+        "explanation": "Could you confirm the address? 表达“可以请你确认一下地址吗？”。赴约前核对地点，避免走错。"
+      }
+    },
+    {
+      "id": "en-daily-friends-1",
+      "category": "friends",
+      "text": "Do you want to grab a coffee?",
+      "reading": "",
+      "translation": "想一起喝杯咖啡吗？",
+      "usage": "邀请朋友或熟悉的同事喝咖啡，语气轻松。",
+      "register": "朋友间",
+      "reply": "Sure. When are you free?",
+      "replyReading": "",
+      "replyTranslation": "好啊，你什么时候有空？",
+      "practice": {
+        "prompt": "邀请朋友或熟悉的同事喝咖啡，语气轻松。 你希望表达“想一起喝杯咖啡吗？”。请选择对应的说法。",
+        "options": [
+          "Do you want to grab a coffee?",
+          "I've had a busy week.",
+          "How's your day going?"
+        ],
+        "answer": 0,
+        "explanation": "Do you want to grab a coffee? 表达“想一起喝杯咖啡吗？”。邀请朋友或熟悉的同事喝咖啡，语气轻松。"
+      }
+    },
+    {
+      "id": "en-daily-friends-2",
+      "category": "friends",
+      "text": "Are you free this weekend?",
+      "reading": "",
+      "translation": "你这周末有空吗？",
+      "usage": "邀约前先询问朋友是否有时间。",
+      "register": "朋友间",
+      "reply": "I'm free on Saturday afternoon.",
+      "replyReading": "",
+      "replyTranslation": "我周六下午有空。",
+      "practice": {
+        "prompt": "邀约前先询问朋友是否有时间。 你希望表达“你这周末有空吗？”。请选择对应的说法。",
+        "options": [
+          "I'm feeling much better now.",
+          "Nice to meet you.",
+          "Are you free this weekend?"
+        ],
+        "answer": 2,
+        "explanation": "Are you free this weekend? 表达“你这周末有空吗？”。邀约前先询问朋友是否有时间。"
+      }
+    },
+    {
+      "id": "en-daily-friends-3",
+      "category": "friends",
+      "text": "How about going for a walk?",
+      "reading": "",
+      "translation": "一起出去散步怎么样？",
+      "usage": "向朋友提出一起散步的建议。",
+      "register": "朋友间",
+      "reply": "That sounds nice.",
+      "replyReading": "",
+      "replyTranslation": "听起来不错。",
+      "practice": {
+        "prompt": "向朋友提出一起散步的建议。 你希望表达“一起出去散步怎么样？”。请选择对应的说法。",
+        "options": [
+          "Have we met before?",
+          "How about going for a walk?",
+          "I'm a bit worried about tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "How about going for a walk? 表达“一起出去散步怎么样？”。向朋友提出一起散步的建议。"
+      }
+    },
+    {
+      "id": "en-daily-friends-4",
+      "category": "friends",
+      "text": "That sounds great. Count me in.",
+      "reading": "",
+      "translation": "听起来很棒，算我一个。",
+      "usage": "表示愿意参加对方刚提议的活动。",
+      "register": "朋友间",
+      "reply": "Great! I'll send you the details.",
+      "replyReading": "",
+      "replyTranslation": "太好了，我把详情发给你。",
+      "practice": {
+        "prompt": "表示愿意参加对方刚提议的活动。 你希望表达“听起来很棒，算我一个。”。请选择对应的说法。",
+        "options": [
+          "That sounds great. Count me in.",
+          "That's good to hear.",
+          "What do you do for work?"
+        ],
+        "answer": 0,
+        "explanation": "That sounds great. Count me in. 表达“听起来很棒，算我一个。”。表示愿意参加对方刚提议的活动。"
+      }
+    },
+    {
+      "id": "en-daily-friends-5",
+      "category": "friends",
+      "text": "I'd love to, but I already have plans.",
+      "reading": "",
+      "translation": "我很想去，不过我已经有安排了。",
+      "usage": "婉拒朋友的邀请，同时表达善意。",
+      "register": "朋友间",
+      "reply": "No worries. Maybe next time.",
+      "replyReading": "",
+      "replyTranslation": "没关系，下次吧。",
+      "practice": {
+        "prompt": "婉拒朋友的邀请，同时表达善意。 你希望表达“我很想去，不过我已经有安排了。”。请选择对应的说法。",
+        "options": [
+          "I'm sorry to hear that.",
+          "Is this your first time here?",
+          "I'd love to, but I already have plans."
+        ],
+        "answer": 2,
+        "explanation": "I'd love to, but I already have plans. 表达“我很想去，不过我已经有安排了。”。婉拒朋友的邀请，同时表达善意。"
+      }
+    },
+    {
+      "id": "en-daily-friends-6",
+      "category": "friends",
+      "text": "Maybe another time?",
+      "reading": "",
+      "translation": "改天再约可以吗？",
+      "usage": "这次无法参加时，提出以后再约；可接在简短说明之后。",
+      "register": "朋友间",
+      "reply": "Sure. Let me know when you're free.",
+      "replyReading": "",
+      "replyTranslation": "当然，你有空时告诉我。",
+      "practice": {
+        "prompt": "这次无法参加时，提出以后再约；可接在简短说明之后。 你希望表达“改天再约可以吗？”。请选择对应的说法。",
+        "options": [
+          "Could you say that again, please?",
+          "Maybe another time?",
+          "I should get going."
+        ],
+        "answer": 1,
+        "explanation": "Maybe another time? 表达“改天再约可以吗？”。这次无法参加时，提出以后再约；可接在简短说明之后。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-1",
+      "category": "feelings",
+      "text": "I'm a little tired today.",
+      "reading": "",
+      "translation": "我今天有点累。",
+      "usage": "和朋友或同事说自己的当前状态，语气平常。",
+      "register": "朋友间",
+      "reply": "Then take it easy tonight.",
+      "replyReading": "",
+      "replyTranslation": "那今晚就好好休息吧。",
+      "practice": {
+        "prompt": "和朋友或同事说自己的当前状态，语气平常。 你希望表达“我今天有点累。”。请选择对应的说法。",
+        "options": [
+          "I'm a little tired today.",
+          "It was nice talking with you.",
+          "Could you speak a little more slowly?"
+        ],
+        "answer": 0,
+        "explanation": "I'm a little tired today. 表达“我今天有点累。”。和朋友或同事说自己的当前状态，语气平常。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-2",
+      "category": "feelings",
+      "text": "I've had a busy week.",
+      "reading": "",
+      "translation": "我这周一直很忙。",
+      "usage": "聊天聊到近况时概括最近一周的情况。",
+      "register": "朋友间",
+      "reply": "I hope you get some rest this weekend.",
+      "replyReading": "",
+      "replyTranslation": "希望你周末能休息一下。",
+      "practice": {
+        "prompt": "聊天聊到近况时概括最近一周的情况。 你希望表达“我这周一直很忙。”。请选择对应的说法。",
+        "options": [
+          "Let's keep in touch.",
+          "What does that mean?",
+          "I've had a busy week."
+        ],
+        "answer": 2,
+        "explanation": "I've had a busy week. 表达“我这周一直很忙。”。聊天聊到近况时概括最近一周的情况。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-3",
+      "category": "feelings",
+      "text": "I'm feeling much better now.",
+      "reading": "",
+      "translation": "我现在感觉好多了。",
+      "usage": "之前不舒服或心情不好，现在好转时使用。",
+      "register": "通用礼貌",
+      "reply": "I'm glad to hear that.",
+      "replyReading": "",
+      "replyTranslation": "听到这个我很高兴。",
+      "practice": {
+        "prompt": "之前不舒服或心情不好，现在好转时使用。 你希望表达“我现在感觉好多了。”。请选择对应的说法。",
+        "options": [
+          "How do you spell that?",
+          "I'm feeling much better now.",
+          "Text me when you get home."
+        ],
+        "answer": 1,
+        "explanation": "I'm feeling much better now. 表达“我现在感觉好多了。”。之前不舒服或心情不好，现在好转时使用。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-4",
+      "category": "feelings",
+      "text": "I'm a bit worried about tomorrow.",
+      "reading": "",
+      "translation": "我有点担心明天。",
+      "usage": "向熟人表达对明天的某件事情有点担忧。",
+      "register": "朋友间",
+      "reply": "Do you want to talk about it?",
+      "replyReading": "",
+      "replyTranslation": "你想聊聊吗？",
+      "practice": {
+        "prompt": "向熟人表达对明天的某件事情有点担忧。 你希望表达“我有点担心明天。”。请选择对应的说法。",
+        "options": [
+          "I'm a bit worried about tomorrow.",
+          "Have a good weekend!",
+          "Do you mean tomorrow morning?"
+        ],
+        "answer": 0,
+        "explanation": "I'm a bit worried about tomorrow. 表达“我有点担心明天。”。向熟人表达对明天的某件事情有点担忧。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-5",
+      "category": "feelings",
+      "text": "That's good to hear.",
+      "reading": "",
+      "translation": "听到这个真好。",
+      "usage": "对方分享好消息时给予积极回应。",
+      "register": "通用礼貌",
+      "reply": "Thanks. I'm really happy about it.",
+      "replyReading": "",
+      "replyTranslation": "谢谢，我对此真的很高兴。",
+      "practice": {
+        "prompt": "对方分享好消息时给予积极回应。 你希望表达“听到这个真好。”。请选择对应的说法。",
+        "options": [
+          "See you tomorrow!",
+          "Let me make sure I understand.",
+          "That's good to hear."
+        ],
+        "answer": 2,
+        "explanation": "That's good to hear. 表达“听到这个真好。”。对方分享好消息时给予积极回应。"
+      }
+    },
+    {
+      "id": "en-daily-feelings-6",
+      "category": "feelings",
+      "text": "I'm sorry to hear that.",
+      "reading": "",
+      "translation": "听到这个我很难过。",
+      "usage": "对方说起不顺心的事时表达同情，不是承认自己做错了事。",
+      "register": "通用礼貌",
+      "reply": "Thanks. I appreciate it.",
+      "replyReading": "",
+      "replyTranslation": "谢谢你的关心。",
+      "practice": {
+        "prompt": "对方说起不顺心的事时表达同情，不是承认自己做错了事。 你希望表达“听到这个我很难过。”。请选择对应的说法。",
+        "options": [
+          "Could you help me with this?",
+          "I'm sorry to hear that.",
+          "Hi, I'm Alex."
+        ],
+        "answer": 1,
+        "explanation": "I'm sorry to hear that. 表达“听到这个我很难过。”。对方说起不顺心的事时表达同情，不是承认自己做错了事。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-1",
+      "category": "goodbye",
+      "text": "I should get going.",
+      "reading": "",
+      "translation": "我该走了。",
+      "usage": "准备结束聊天离开时，温和地发出告别信号。",
+      "register": "朋友间",
+      "reply": "Okay. It was nice seeing you.",
+      "replyReading": "",
+      "replyTranslation": "好的，见到你很开心。",
+      "practice": {
+        "prompt": "准备结束聊天离开时，温和地发出告别信号。 你希望表达“我该走了。”。请选择对应的说法。",
+        "options": [
+          "I should get going.",
+          "How's your day going?",
+          "Would you mind opening the window?"
+        ],
+        "answer": 0,
+        "explanation": "I should get going. 表达“我该走了。”。准备结束聊天离开时，温和地发出告别信号。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-2",
+      "category": "goodbye",
+      "text": "It was nice talking with you.",
+      "reading": "",
+      "translation": "和你聊天很愉快。",
+      "usage": "结束一段愉快的谈话时使用。",
+      "register": "通用礼貌",
+      "reply": "You too. Have a good day!",
+      "replyReading": "",
+      "replyTranslation": "我也是，祝你今天愉快！",
+      "practice": {
+        "prompt": "结束一段愉快的谈话时使用。 你希望表达“和你聊天很愉快。”。请选择对应的说法。",
+        "options": [
+          "Nice to meet you.",
+          "Could I borrow your pen for a moment?",
+          "It was nice talking with you."
+        ],
+        "answer": 2,
+        "explanation": "It was nice talking with you. 表达“和你聊天很愉快。”。结束一段愉快的谈话时使用。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-3",
+      "category": "goodbye",
+      "text": "Let's keep in touch.",
+      "reading": "",
+      "translation": "我们保持联系吧。",
+      "usage": "与新认识或久未见面的朋友告别时表达继续联系的意愿。",
+      "register": "通用礼貌",
+      "reply": "Definitely. Send me a message sometime.",
+      "replyReading": "",
+      "replyTranslation": "当然，有空给我发消息。",
+      "practice": {
+        "prompt": "与新认识或久未见面的朋友告别时表达继续联系的意愿。 你希望表达“我们保持联系吧。”。请选择对应的说法。",
+        "options": [
+          "Could you give me a minute?",
+          "Let's keep in touch.",
+          "Have we met before?"
+        ],
+        "answer": 1,
+        "explanation": "Let's keep in touch. 表达“我们保持联系吧。”。与新认识或久未见面的朋友告别时表达继续联系的意愿。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-4",
+      "category": "goodbye",
+      "text": "Text me when you get home.",
+      "reading": "",
+      "translation": "到家后给我发个消息。",
+      "usage": "朋友离开前，请对方到家后报平安。",
+      "register": "朋友间",
+      "reply": "Will do. Thanks for checking.",
+      "replyReading": "",
+      "replyTranslation": "好的，谢谢关心。",
+      "practice": {
+        "prompt": "朋友离开前，请对方到家后报平安。 你希望表达“到家后给我发个消息。”。请选择对应的说法。",
+        "options": [
+          "Text me when you get home.",
+          "What do you do for work?",
+          "Would you like a hand?"
+        ],
+        "answer": 0,
+        "explanation": "Text me when you get home. 表达“到家后给我发个消息。”。朋友离开前，请对方到家后报平安。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-5",
+      "category": "goodbye",
+      "text": "Have a good weekend!",
+      "reading": "",
+      "translation": "周末愉快！",
+      "usage": "周末前与朋友、同事告别时使用。",
+      "register": "通用礼貌",
+      "reply": "Thanks, you too!",
+      "replyReading": "",
+      "replyTranslation": "谢谢，你也是！",
+      "practice": {
+        "prompt": "周末前与朋友、同事告别时使用。 你希望表达“周末愉快！”。请选择对应的说法。",
+        "options": [
+          "Is this your first time here?",
+          "Thanks for your help.",
+          "Have a good weekend!"
+        ],
+        "answer": 2,
+        "explanation": "Have a good weekend! 表达“周末愉快！”。周末前与朋友、同事告别时使用。"
+      }
+    },
+    {
+      "id": "en-daily-goodbye-6",
+      "category": "goodbye",
+      "text": "See you tomorrow!",
+      "reading": "",
+      "translation": "明天见！",
+      "usage": "已经知道明天还会见面时使用。",
+      "register": "通用礼貌",
+      "reply": "See you then!",
+      "replyReading": "",
+      "replyTranslation": "到时见！",
+      "practice": {
+        "prompt": "已经知道明天还会见面时使用。 你希望表达“明天见！”。请选择对应的说法。",
+        "options": [
+          "I'm just looking, thanks.",
+          "See you tomorrow!",
+          "Could you say that again, please?"
+        ],
+        "answer": 1,
+        "explanation": "See you tomorrow! 表达“明天见！”。已经知道明天还会见面时使用。"
+      }
+    }
+  ]
+}
