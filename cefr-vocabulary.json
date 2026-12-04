@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 625,
+    "count": 638,
     "levels": {
-      "A1": 78,
-      "A2": 118,
-      "B1": 339,
+      "A1": 79,
+      "A2": 127,
+      "B1": 342,
       "B2": 27,
       "C1": 34,
       "C2": 29
@@ -5640,6 +5640,123 @@
       "ex": "The available evidence is inconclusive.",
       "tr": "现有证据尚不足以得出明确结论。",
       "level": "C1"
+    },
+    {
+      "w": "tap",
+      "ipa": "/tæp/",
+      "zh": "轻触；轻拍；（付款时）轻触卡片",
+      "cat": "购物",
+      "ex": "Tap your card here to pay.",
+      "tr": "在这里轻触你的卡片付款。",
+      "level": "A2"
+    },
+    {
+      "w": "bakery section",
+      "ipa": "/ˈbeɪkəri ˈsekʃən/",
+      "zh": "面包烘焙区；面包区",
+      "cat": "超市购物与数量单位",
+      "ex": "The bakery section is near the entrance.",
+      "tr": "面包区在入口附近。",
+      "level": "A2"
+    },
+    {
+      "w": "rewards card",
+      "ipa": "/rɪˈwɔrdz kɑrd/",
+      "zh": "会员积分卡；购物奖励卡",
+      "cat": "购物",
+      "ex": "Do you have a rewards card?",
+      "tr": "你有会员积分卡吗？",
+      "level": "A2"
+    },
+    {
+      "w": "beef",
+      "ipa": "/biːf/",
+      "zh": "牛肉",
+      "cat": "餐饮",
+      "ex": "I'd like a pound of beef, please.",
+      "tr": "我想买一磅牛肉。",
+      "level": "A1"
+    },
+    {
+      "w": "ground",
+      "ipa": "/ɡraʊnd/",
+      "zh": "磨碎的；绞碎的；地面；土地",
+      "cat": "餐饮",
+      "ex": "I usually buy ground beef for tacos.",
+      "tr": "我通常买牛肉末做塔可。",
+      "level": "A2"
+    },
+    {
+      "w": "sales assistant",
+      "ipa": "/ˈseɪlz əˌsɪstənt/",
+      "zh": "销售助理；店员；销售人员（美式零售业也常说 sales associate）",
+      "cat": "职场",
+      "ex": "The sales assistant helped me find the right size.",
+      "tr": "店员帮我找到了合适的尺码。",
+      "level": "A2"
+    },
+    {
+      "w": "technology",
+      "ipa": "/tekˈnɑlədʒi/",
+      "zh": "技术；科技",
+      "cat": "科技",
+      "ex": "Technology makes it easier to stay in touch with friends.",
+      "tr": "科技让我们更容易与朋友保持联系。",
+      "level": "B1"
+    },
+    {
+      "w": "photography",
+      "ipa": "/fəˈtɑɡrəfi/",
+      "zh": "摄影；摄影活动",
+      "cat": "艺术",
+      "ex": "I enjoy photography, especially when I travel.",
+      "tr": "我喜欢摄影，尤其是在旅行时。",
+      "level": "A2"
+    },
+    {
+      "w": "vegetarian",
+      "ipa": "/ˌvedʒəˈteriən/",
+      "zh": "素食者；素食的",
+      "cat": "餐饮",
+      "ex": "I'm a vegetarian, so I don't eat meat.",
+      "tr": "我是素食者，所以我不吃肉。",
+      "level": "A2"
+    },
+    {
+      "w": "nearby",
+      "ipa": "/ˌnɪrˈbaɪ/",
+      "zh": "附近；附近的",
+      "cat": "城市",
+      "ex": "Is there a pharmacy nearby?",
+      "tr": "附近有药店吗？",
+      "level": "A2"
+    },
+    {
+      "w": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "zh": "方便；便利",
+      "cat": "生活",
+      "ex": "Online shopping offers a lot of convenience.",
+      "tr": "网上购物提供了很多便利。",
+      "level": "B1"
+    },
+    {
+      "w": "license",
+      "ipa": "/ˈlaɪsəns/",
+      "zh": "执照；许可证；批准",
+      "cat": "生活手续",
+      "ex": "You need a driver's license to rent a car.",
+      "tr": "租车需要驾驶执照。",
+      "level": "B1"
+    },
+    {
+      "w": "nearest",
+      "ipa": "/ˈnɪrɪst/",
+      "zh": "最近的；距离最近的；最接近的",
+      "cat": "城市",
+      "ex": "Where is the nearest pharmacy?",
+      "tr": "最近的药店在哪里？",
+      "level": "A2"
     }
   ]
 }
