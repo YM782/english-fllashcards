@@ -3,12 +3,12 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 638,
+    "count": 652,
     "levels": {
-      "A1": 79,
-      "A2": 127,
-      "B1": 342,
-      "B2": 27,
+      "A1": 84,
+      "A2": 133,
+      "B1": 344,
+      "B2": 28,
       "C1": 34,
       "C2": 29
     },
@@ -5757,6 +5757,132 @@
       "ex": "Where is the nearest pharmacy?",
       "tr": "最近的药店在哪里？",
       "level": "A2"
+    },
+    {
+      "w": "butter",
+      "ipa": "/ˈbʌt̬ɚ/",
+      "zh": "黄油",
+      "cat": "餐饮",
+      "ex": "Could I have some butter for my toast?",
+      "tr": "可以给我一些黄油涂吐司吗？",
+      "level": "A1"
+    },
+    {
+      "w": "latte",
+      "ipa": "/ˈlɑː.teɪ/",
+      "zh": "拿铁咖啡",
+      "cat": "餐饮",
+      "ex": "I'd like a small latte, please.",
+      "tr": "请给我一杯小杯拿铁。",
+      "level": "A1"
+    },
+    {
+      "w": "headache",
+      "ipa": "/ˈhed.eɪk/",
+      "zh": "头痛；令人头疼的难题",
+      "cat": "健康",
+      "ex": "I have a headache, so I'm going to lie down.",
+      "tr": "我头痛，所以打算躺一会儿。",
+      "level": "A2"
+    },
+    {
+      "w": "utilities",
+      "ipa": "/juːˈtɪl.ə.t̬iz/",
+      "zh": "水电燃气等公共事业服务及费用",
+      "cat": "居家生活",
+      "ex": "Utilities are included in the rent.",
+      "tr": "水电燃气等费用包含在租金里。",
+      "level": "B1"
+    },
+    {
+      "w": "sink",
+      "ipa": "/sɪŋk/",
+      "zh": "水槽；洗涤槽；洗手池",
+      "cat": "居家生活",
+      "ex": "The kitchen sink is full of dishes.",
+      "tr": "厨房水槽里堆满了碗碟。",
+      "level": "A1"
+    },
+    {
+      "w": "gain experience",
+      "ipa": "/ɡeɪn ɪkˈspɪriəns/",
+      "zh": "积累经验；获得经验",
+      "cat": "职场",
+      "ex": "I want to gain experience in cybersecurity.",
+      "tr": "我想积累网络安全方面的经验。",
+      "level": "B1"
+    },
+    {
+      "w": "signal",
+      "ipa": "/ˈsɪɡ.nəl/",
+      "zh": "信号；手机信号；交通信号",
+      "cat": "沟通",
+      "ex": "I can't get a signal on my phone.",
+      "tr": "我的手机收不到信号。",
+      "level": "B2"
+    },
+    {
+      "w": "calendar",
+      "ipa": "/ˈkæl.ən.dɚ/",
+      "zh": "日历；行事历",
+      "cat": "日常生活",
+      "ex": "I put the appointment on my calendar.",
+      "tr": "我把预约记在日历上。",
+      "level": "A1"
+    },
+    {
+      "w": "cellphone",
+      "ipa": "/ˈsel.foʊn/",
+      "zh": "手机；移动电话",
+      "cat": "日常交流",
+      "ex": "I left my cellphone at home.",
+      "tr": "我把手机落在家里了。",
+      "level": "A2"
+    },
+    {
+      "w": "ceiling",
+      "ipa": "/ˈsiː.lɪŋ/",
+      "zh": "天花板；顶棚",
+      "cat": "居家生活",
+      "ex": "There's a light on the ceiling.",
+      "tr": "天花板上有一盏灯。",
+      "level": "A2"
+    },
+    {
+      "w": "clerk",
+      "ipa": "/klɝːk/",
+      "zh": "店员；职员；办事员",
+      "cat": "购物",
+      "ex": "The clerk helped me find the right size.",
+      "tr": "店员帮我找到了合适的尺码。",
+      "level": "A2"
+    },
+    {
+      "w": "fever",
+      "ipa": "/ˈfiː.vɚ/",
+      "zh": "发烧；发热",
+      "cat": "健康",
+      "ex": "I have a fever and need to rest.",
+      "tr": "我发烧了，需要休息。",
+      "level": "A2"
+    },
+    {
+      "w": "gas",
+      "ipa": "/ɡæs/",
+      "zh": "汽油；气体；燃气",
+      "cat": "交通出行",
+      "ex": "I need to get gas before the trip.",
+      "tr": "出发旅行前我需要去加油。",
+      "level": "A2"
+    },
+    {
+      "w": "gym",
+      "ipa": "/dʒɪm/",
+      "zh": "健身房；体育馆",
+      "cat": "运动",
+      "ex": "I go to the gym three times a week.",
+      "tr": "我每周去健身房三次。",
+      "level": "A1"
     }
   ]
 }
