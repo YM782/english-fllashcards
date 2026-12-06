@@ -3,12 +3,12 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 652,
+    "count": 658,
     "levels": {
       "A1": 84,
       "A2": 133,
-      "B1": 344,
-      "B2": 28,
+      "B1": 348,
+      "B2": 30,
       "C1": 34,
       "C2": 29
     },
@@ -5883,6 +5883,60 @@
       "ex": "I go to the gym three times a week.",
       "tr": "我每周去健身房三次。",
       "level": "A1"
+    },
+    {
+      "w": "isolating",
+      "ipa": "/ˈaɪ.səˌleɪ.t̬ɪŋ/",
+      "zh": "使人感到孤立的；令人孤独的；隔离的；隔绝的",
+      "cat": "日常生活",
+      "ex": "Working from home can be isolating.",
+      "tr": "在家工作有时会让人感到孤立。",
+      "level": "B2"
+    },
+    {
+      "w": "delayed",
+      "ipa": "/dɪˈleɪd/",
+      "zh": "延误的；晚点的；被推迟的；耽搁的",
+      "cat": "交通出行",
+      "ex": "My flight is delayed.",
+      "tr": "我的航班延误了。",
+      "level": "B1"
+    },
+    {
+      "w": "make sense",
+      "ipa": "/ˌmeɪk ˈsens/",
+      "zh": "有道理；讲得通；合乎逻辑；理解得通",
+      "cat": "日常交流",
+      "ex": "That makes sense.",
+      "tr": "这有道理；我明白了。",
+      "level": "B1"
+    },
+    {
+      "w": "transportation",
+      "ipa": "/ˌtræn.spɚˈteɪ.ʃən/",
+      "zh": "交通运输；交通方式；交通系统",
+      "cat": "交通出行",
+      "ex": "Public transportation is convenient in this city.",
+      "tr": "这座城市的公共交通很方便。",
+      "level": "B1"
+    },
+    {
+      "w": "beneficial",
+      "ipa": "/ˌben.əˈfɪʃ.əl/",
+      "zh": "有益的；有好处的；有利的",
+      "cat": "思维表达",
+      "ex": "Exercise is beneficial to your health.",
+      "tr": "运动对你的健康有益。",
+      "level": "B2"
+    },
+    {
+      "w": "effective",
+      "ipa": "/ɪˈfek.tɪv/",
+      "zh": "有效的；起作用的；产生预期效果的",
+      "cat": "思维表达",
+      "ex": "This is an effective way to learn English.",
+      "tr": "这是学习英语的一种有效方法。",
+      "level": "B1"
     }
   ]
 }
