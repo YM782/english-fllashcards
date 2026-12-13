@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 658,
+    "count": 663,
     "levels": {
-      "A1": 84,
+      "A1": 85,
       "A2": 133,
-      "B1": 348,
+      "B1": 352,
       "B2": 30,
       "C1": 34,
       "C2": 29
@@ -5936,6 +5936,51 @@
       "cat": "思维表达",
       "ex": "This is an effective way to learn English.",
       "tr": "这是学习英语的一种有效方法。",
+      "level": "B1"
+    },
+    {
+      "w": "travel",
+      "ipa": "/ˈtræv.əl/",
+      "zh": "旅行；旅游；出行",
+      "cat": "旅游出行",
+      "ex": "I love to travel with my family.",
+      "tr": "我喜欢和家人一起旅行。",
+      "level": "A1"
+    },
+    {
+      "w": "insurance",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "zh": "保险；保险保障；保险业务",
+      "cat": "社会生活",
+      "ex": "My health insurance covers basic medical care.",
+      "tr": "我的医疗保险涵盖基本医疗服务。",
+      "level": "B1"
+    },
+    {
+      "w": "employment",
+      "ipa": "/ɪmˈplɔɪ.mənt/",
+      "zh": "就业；受雇；雇用",
+      "cat": "职场",
+      "ex": "The company offers stable employment.",
+      "tr": "这家公司提供稳定的就业机会。",
+      "level": "B1"
+    },
+    {
+      "w": "opportunities",
+      "ipa": "/ˌɑpɚˈtunətiz/",
+      "zh": "机会；机遇（复数）",
+      "cat": "职场",
+      "ex": "There are many job opportunities in this city.",
+      "tr": "这座城市有很多工作机会。",
+      "level": "B1"
+    },
+    {
+      "w": "organizing",
+      "ipa": "/ˈɔrɡəˌnaɪzɪŋ/",
+      "zh": "组织；安排；整理（organize 的现在分词或动名词）",
+      "cat": "日常生活",
+      "ex": "I'm organizing my notes for the exam.",
+      "tr": "我正在整理考试笔记。",
       "level": "B1"
     }
   ]
