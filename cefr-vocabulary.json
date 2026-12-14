@@ -3,9 +3,9 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 663,
+    "count": 666,
     "levels": {
-      "A1": 85,
+      "A1": 88,
       "A2": 133,
       "B1": 352,
       "B2": 30,
@@ -5982,6 +5982,33 @@
       "ex": "I'm organizing my notes for the exam.",
       "tr": "我正在整理考试笔记。",
       "level": "B1"
+    },
+    {
+      "w": "tooth",
+      "ipa": "/tuːθ/",
+      "zh": "牙齿（单数；复数 teeth）",
+      "cat": "身体健康",
+      "ex": "My tooth hurts.",
+      "tr": "我的牙齿疼。",
+      "level": "A1"
+    },
+    {
+      "w": "make",
+      "ipa": "/meɪk/",
+      "zh": "制作；做；使得（过去式和过去分词 made）",
+      "cat": "日常生活",
+      "ex": "I make breakfast every morning.",
+      "tr": "我每天早上做早餐。",
+      "level": "A1"
+    },
+    {
+      "w": "take",
+      "ipa": "/teɪk/",
+      "zh": "拿；带；乘坐；花费（过去式 took，过去分词 taken）",
+      "cat": "日常生活",
+      "ex": "I take the bus to work.",
+      "tr": "我乘公交车上班。",
+      "level": "A1"
     }
   ]
 }
