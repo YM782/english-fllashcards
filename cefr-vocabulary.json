@@ -3,10 +3,10 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 666,
+    "count": 673,
     "levels": {
-      "A1": 88,
-      "A2": 133,
+      "A1": 91,
+      "A2": 137,
       "B1": 352,
       "B2": 30,
       "C1": 34,
@@ -6009,6 +6009,69 @@
       "ex": "I take the bus to work.",
       "tr": "我乘公交车上班。",
       "level": "A1"
+    },
+    {
+      "w": "come by",
+      "ipa": "/kʌm baɪ/",
+      "zh": "顺道来访；过来一趟",
+      "cat": "日常交流",
+      "ex": "Can you come by after work?",
+      "tr": "你下班后能顺道过来吗？",
+      "level": "A2"
+    },
+    {
+      "w": "this afternoon",
+      "ipa": "/ðɪs ˌæftɚˈnuːn/",
+      "zh": "今天下午",
+      "cat": "日常生活",
+      "ex": "I'll call you this afternoon.",
+      "tr": "我今天下午给你打电话。",
+      "level": "A1"
+    },
+    {
+      "w": "Come by this afternoon.",
+      "ipa": "/kʌm baɪ ðɪs ˌæftɚˈnuːn/",
+      "zh": "今天下午过来一趟。",
+      "cat": "日常交流",
+      "ex": "Come by this afternoon if you have time.",
+      "tr": "如果你有时间，今天下午过来一趟。",
+      "level": "A2"
+    },
+    {
+      "w": "Let's go upstairs.",
+      "ipa": "/lɛts ɡoʊ ˌʌpˈstɛrz/",
+      "zh": "我们上楼吧。",
+      "cat": "日常交流",
+      "ex": "Let's go upstairs and see the room.",
+      "tr": "我们上楼看看房间吧。",
+      "level": "A1"
+    },
+    {
+      "w": "Can I read again?",
+      "ipa": "/kæn aɪ riːd əˈɡɛn/",
+      "zh": "我可以再读一遍吗？",
+      "cat": "日常交流",
+      "ex": "Can I read again before we move on?",
+      "tr": "继续之前，我可以再读一遍吗？",
+      "level": "A1"
+    },
+    {
+      "w": "May I see the studio?",
+      "ipa": "/meɪ aɪ siː ðə ˈstuːdiˌoʊ/",
+      "zh": "我可以看看这个工作室吗？",
+      "cat": "日常交流",
+      "ex": "May I see the studio before I rent it?",
+      "tr": "租下之前，我可以看看这个工作室吗？",
+      "level": "A2"
+    },
+    {
+      "w": "studio",
+      "ipa": "/ˈstuːdiˌoʊ/",
+      "zh": "工作室；录音室；摄影棚；单间公寓",
+      "cat": "居家生活",
+      "ex": "She rents a small studio downtown.",
+      "tr": "她在市中心租了一间小型单间公寓。",
+      "level": "A2"
     }
   ]
 }
