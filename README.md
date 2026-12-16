@@ -15,8 +15,8 @@
 ## 词库
 
 - `pre-a1-vocabulary.json`：116 个 Pre-A1 入门词汇。
-- `cefr-vocabulary.json`：584 个 A1–C2 词汇，其中 A1 78 个、A2 111 个、B1 325 个、B2 25 个、C1 22 个、C2 23 个。
-- 全站分级词库合计：700 个词条（Pre-A1 116 + A1–C2 584）。
+- `cefr-vocabulary.json`：721 个 A1–C2 词汇，其中 A1 99 个、A2 169 个、B1 360 个、B2 30 个、C1 34 个、C2 29 个。
+- 全站分级词库合计：837 个词条（Pre-A1 116 + A1–C2 721）。
 - 每个核心词条包含英文、American IPA、中文释义、主题、英文例句、中文翻译和等级。
 - 词库含单词与常用短语；包含“超市购物与数量单位”主题，如 bottle of、carton、loaf of、dozen、pound、aisle、supermarket、grocery、shopping cart、basket、checkout、cashier、receipt、discount、bargain、dairy、frozen、fresh、ingredients 和 total。
 
@@ -54,6 +54,7 @@ B1 及以上词汇等级为本站学习难度参考；不代表官方穷尽词�
 - 语法记录使用独立浏览器存储键，保留既有词汇、闯关与阅读进度。无法写入浏览器存储时页面会提示。
 - 2026-12-02 新增 10 个高频交流语法主题：礼貌请求、表达想要与需要、近期计划、义务、频率提问、委婉征求许可、耗时表达、表达期待和提出建议。每个主题含原创例句、中文翻译、易错点与练习题。
 - 累计新增 48 个去重的高频日常词汇与短语，包含 by the way、sounds good、to be honest、it depends、on my way、keep someone posted、look into 等；保留美式 IPA 和双语例句。词库等级用于学习安排，不是官方完整词表。
+- 2026-12-16 新增 48 个去重的日常生活生词，覆盖家居清洁、厨房食材、衣物护理、购物和医疗；本批目标 56 词中有 8 个原已存在，因此保留原条目、不重复添加。
 
 ## 高频句型组合训练（2026-12-02）
 
