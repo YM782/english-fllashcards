@@ -3,11 +3,11 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 673,
+    "count": 721,
     "levels": {
-      "A1": 91,
-      "A2": 137,
-      "B1": 352,
+      "A1": 99,
+      "A2": 169,
+      "B1": 360,
       "B2": 30,
       "C1": 34,
       "C2": 29
@@ -6071,6 +6071,438 @@
       "cat": "居家生活",
       "ex": "She rents a small studio downtown.",
       "tr": "她在市中心租了一间小型单间公寓。",
+      "level": "A2"
+    },
+    {
+      "w": "cushion",
+      "ipa": "/ˈkʊʃən/",
+      "zh": "靠垫；坐垫",
+      "cat": "日常生活",
+      "ex": "The couch needs a few more cushions.",
+      "tr": "这张沙发还需要几个靠垫。",
+      "level": "A2"
+    },
+    {
+      "w": "furniture",
+      "ipa": "/ˈfɝnɪtʃɚ/",
+      "zh": "家具",
+      "cat": "日常生活",
+      "ex": "We need some new furniture for the living room.",
+      "tr": "我们需要给客厅添一些新家具。",
+      "level": "A2"
+    },
+    {
+      "w": "fence",
+      "ipa": "/fɛns/",
+      "zh": "围栏；栅栏",
+      "cat": "日常生活",
+      "ex": "The dog is waiting by the garden fence.",
+      "tr": "那只狗正在花园围栏旁边等着。",
+      "level": "A2"
+    },
+    {
+      "w": "apron",
+      "ipa": "/ˈeɪprən/",
+      "zh": "围裙",
+      "cat": "日常生活",
+      "ex": "Please wear an apron when you cook.",
+      "tr": "做饭时请穿上围裙。",
+      "level": "A2"
+    },
+    {
+      "w": "blouse",
+      "ipa": "/blaʊs/",
+      "zh": "女式衬衫",
+      "cat": "日常生活",
+      "ex": "She wore a white blouse to work.",
+      "tr": "她穿着一件白色女式衬衫去上班。",
+      "level": "A2"
+    },
+    {
+      "w": "wrist",
+      "ipa": "/rɪst/",
+      "zh": "手腕",
+      "cat": "健康",
+      "ex": "My wrist hurts after typing all day.",
+      "tr": "打了一整天字后，我的手腕疼。",
+      "level": "A2"
+    },
+    {
+      "w": "allergy",
+      "ipa": "/ˈælərdʒi/",
+      "zh": "过敏；过敏症",
+      "cat": "健康",
+      "ex": "I have an allergy to peanuts.",
+      "tr": "我对花生过敏。",
+      "level": "A2"
+    },
+    {
+      "w": "delivery",
+      "ipa": "/dɪˈlɪvəri/",
+      "zh": "送货；配送",
+      "cat": "购物",
+      "ex": "Your order is out for delivery.",
+      "tr": "你的订单正在派送途中。",
+      "level": "A2"
+    },
+    {
+      "w": "generous",
+      "ipa": "/ˈdʒɛnərəs/",
+      "zh": "慷慨的；大方的",
+      "cat": "情绪与情感",
+      "ex": "He's generous with his time and advice.",
+      "tr": "他很乐意花时间，也很愿意给别人建议。",
+      "level": "B1"
+    },
+    {
+      "w": "curious",
+      "ipa": "/ˈkjʊriəs/",
+      "zh": "好奇的",
+      "cat": "情绪与情感",
+      "ex": "My daughter is curious about how things work.",
+      "tr": "我女儿对事物的运作方式很好奇。",
+      "level": "A2"
+    },
+    {
+      "w": "kettle",
+      "ipa": "/ˈkɛtəl/",
+      "zh": "水壶；烧水壶",
+      "cat": "日常生活",
+      "ex": "I'll fill the kettle and boil some water.",
+      "tr": "我来把水壶装满，然后烧些水。",
+      "level": "A1"
+    },
+    {
+      "w": "drawer",
+      "ipa": "/drɔr/",
+      "zh": "抽屉",
+      "cat": "日常生活",
+      "ex": "I keep the forks in this drawer.",
+      "tr": "我把叉子放在这个抽屉里。",
+      "level": "A2"
+    },
+    {
+      "w": "carpet",
+      "ipa": "/ˈkɑrpɪt/",
+      "zh": "地毯",
+      "cat": "日常生活",
+      "ex": "Please take off your shoes before walking on the carpet.",
+      "tr": "在地毯上走之前，请脱掉鞋子。",
+      "level": "A2"
+    },
+    {
+      "w": "hallway",
+      "ipa": "/ˈhɔlweɪ/",
+      "zh": "走廊；门厅",
+      "cat": "日常生活",
+      "ex": "The bathroom is at the end of the hallway.",
+      "tr": "浴室在走廊尽头。",
+      "level": "A2"
+    },
+    {
+      "w": "detergent",
+      "ipa": "/dɪˈtɝdʒənt/",
+      "zh": "洗涤剂；清洁剂",
+      "cat": "日常生活",
+      "ex": "Use a little detergent to wash the towels.",
+      "tr": "用一点洗涤剂洗这些毛巾。",
+      "level": "B1"
+    },
+    {
+      "w": "broom",
+      "ipa": "/bruːm/",
+      "zh": "扫帚",
+      "cat": "日常生活",
+      "ex": "I need a broom to sweep the kitchen floor.",
+      "tr": "我需要一把扫帚来清扫厨房地面。",
+      "level": "A2"
+    },
+    {
+      "w": "mop",
+      "ipa": "/mɑp/",
+      "zh": "拖把",
+      "cat": "日常生活",
+      "ex": "I use a mop to clean the kitchen floor.",
+      "tr": "我用拖把清洁厨房地面。",
+      "level": "A2"
+    },
+    {
+      "w": "sponge",
+      "ipa": "/spʌndʒ/",
+      "zh": "海绵；清洁海绵",
+      "cat": "日常生活",
+      "ex": "Wipe the table with a clean sponge.",
+      "tr": "用干净的海绵擦桌子。",
+      "level": "A2"
+    },
+    {
+      "w": "hanger",
+      "ipa": "/ˈhæŋɚ/",
+      "zh": "衣架",
+      "cat": "日常生活",
+      "ex": "Hang your coat on a hanger.",
+      "tr": "把你的外套挂在衣架上。",
+      "level": "A2"
+    },
+    {
+      "w": "spatula",
+      "ipa": "/ˈspætʃələ/",
+      "zh": "锅铲；抹刀",
+      "cat": "餐饮",
+      "ex": "Use a spatula to flip the pancakes.",
+      "tr": "用锅铲把煎饼翻面。",
+      "level": "B1"
+    },
+    {
+      "w": "whisk",
+      "ipa": "/wɪsk/",
+      "zh": "打蛋器；搅拌器",
+      "cat": "餐饮",
+      "ex": "Beat the eggs with a whisk.",
+      "tr": "用打蛋器把鸡蛋搅打均匀。",
+      "level": "A2"
+    },
+    {
+      "w": "ladle",
+      "ipa": "/ˈleɪdəl/",
+      "zh": "长柄汤勺；汤勺",
+      "cat": "餐饮",
+      "ex": "She served the soup with a ladle.",
+      "tr": "她用长柄汤勺盛汤。",
+      "level": "A2"
+    },
+    {
+      "w": "chopping board",
+      "ipa": "/ˈtʃɑpɪŋ ˌbɔrd/",
+      "zh": "砧板；切菜板（美式英语更常说 cutting board）",
+      "cat": "餐饮",
+      "ex": "Put the vegetables on the chopping board before you cut them.",
+      "tr": "切蔬菜之前，先把它们放在砧板上。",
+      "level": "A2"
+    },
+    {
+      "w": "frying pan",
+      "ipa": "/ˈfraɪɪŋ ˌpæn/",
+      "zh": "煎锅；平底锅",
+      "cat": "餐饮",
+      "ex": "Heat a little oil in the frying pan.",
+      "tr": "在煎锅里加热少量油。",
+      "level": "A2"
+    },
+    {
+      "w": "saucepan",
+      "ipa": "/ˈsɔsˌpæn/",
+      "zh": "长柄锅；炖锅",
+      "cat": "餐饮",
+      "ex": "Cook the sauce in a small saucepan.",
+      "tr": "用一个小长柄锅煮酱汁。",
+      "level": "B1"
+    },
+    {
+      "w": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "zh": "餐巾；餐巾纸",
+      "cat": "餐饮",
+      "ex": "Could I have another napkin, please?",
+      "tr": "请问可以再给我一张餐巾纸吗？",
+      "level": "A2"
+    },
+    {
+      "w": "tray",
+      "ipa": "/treɪ/",
+      "zh": "托盘",
+      "cat": "餐饮",
+      "ex": "Put the clean dishes on the tray.",
+      "tr": "把干净的餐具放在托盘上。",
+      "level": "A2"
+    },
+    {
+      "w": "flour",
+      "ipa": "/ˈflaʊɚ/",
+      "zh": "面粉",
+      "cat": "餐饮",
+      "ex": "We need flour to make pancakes.",
+      "tr": "我们需要面粉来做煎饼。",
+      "level": "A1"
+    },
+    {
+      "w": "vinegar",
+      "ipa": "/ˈvɪnɪɡɚ/",
+      "zh": "醋",
+      "cat": "餐饮",
+      "ex": "Add a little vinegar to the salad dressing.",
+      "tr": "在沙拉酱里加一点醋。",
+      "level": "A2"
+    },
+    {
+      "w": "pepper",
+      "ipa": "/ˈpɛpɚ/",
+      "zh": "胡椒；胡椒粉",
+      "cat": "餐饮",
+      "ex": "I like black pepper on my eggs.",
+      "tr": "我喜欢在鸡蛋上撒黑胡椒。",
+      "level": "A1"
+    },
+    {
+      "w": "garlic",
+      "ipa": "/ˈɡɑrlɪk/",
+      "zh": "大蒜",
+      "cat": "餐饮",
+      "ex": "Add some garlic to the soup.",
+      "tr": "在汤里加一些大蒜。",
+      "level": "A1"
+    },
+    {
+      "w": "ginger",
+      "ipa": "/ˈdʒɪndʒɚ/",
+      "zh": "生姜",
+      "cat": "餐饮",
+      "ex": "Fresh ginger gives the soup a nice flavor.",
+      "tr": "新鲜生姜能让汤的味道更好。",
+      "level": "A2"
+    },
+    {
+      "w": "cucumber",
+      "ipa": "/ˈkjuːˌkʌmbɚ/",
+      "zh": "黄瓜",
+      "cat": "餐饮",
+      "ex": "I bought a cucumber for the salad.",
+      "tr": "我买了一根黄瓜做沙拉。",
+      "level": "A1"
+    },
+    {
+      "w": "cabbage",
+      "ipa": "/ˈkæbɪdʒ/",
+      "zh": "卷心菜；圆白菜",
+      "cat": "餐饮",
+      "ex": "We had cabbage with dinner.",
+      "tr": "晚餐我们吃了卷心菜。",
+      "level": "A2"
+    },
+    {
+      "w": "spinach",
+      "ipa": "/ˈspɪnɪtʃ/",
+      "zh": "菠菜",
+      "cat": "餐饮",
+      "ex": "Spinach is good in salads and soups.",
+      "tr": "菠菜很适合做沙拉和汤。",
+      "level": "B1"
+    },
+    {
+      "w": "mushroom",
+      "ipa": "/ˈmʌʃruːm/",
+      "zh": "蘑菇；食用菌",
+      "cat": "餐饮",
+      "ex": "I added mushrooms to the pasta.",
+      "tr": "我在意大利面里加了蘑菇。",
+      "level": "A1"
+    },
+    {
+      "w": "hoodie",
+      "ipa": "/ˈhʊdi/",
+      "zh": "连帽衫",
+      "cat": "日常生活",
+      "ex": "I wear a hoodie when it's cool outside.",
+      "tr": "天气凉爽时，我会穿连帽衫。",
+      "level": "A2"
+    },
+    {
+      "w": "cardigan",
+      "ipa": "/ˈkɑrdɪɡən/",
+      "zh": "开襟毛衣；针织开衫",
+      "cat": "日常生活",
+      "ex": "He wore a cardigan over his shirt.",
+      "tr": "他在衬衫外面穿了一件开襟毛衣。",
+      "level": "B1"
+    },
+    {
+      "w": "vest",
+      "ipa": "/vɛst/",
+      "zh": "马甲；背心",
+      "cat": "日常生活",
+      "ex": "He wore a vest under his jacket.",
+      "tr": "他在夹克里面穿了一件背心。",
+      "level": "A2"
+    },
+    {
+      "w": "blazer",
+      "ipa": "/ˈbleɪzɚ/",
+      "zh": "休闲西装外套；西装便 jacket",
+      "cat": "日常生活",
+      "ex": "She wore a navy blazer to the interview.",
+      "tr": "她穿着一件藏蓝色休闲西装外套去参加面试。",
+      "level": "B1"
+    },
+    {
+      "w": "sneakers",
+      "ipa": "/ˈsniːkɚz/",
+      "zh": "运动鞋；休闲运动鞋",
+      "cat": "日常生活",
+      "ex": "I wear sneakers when I go for a walk.",
+      "tr": "我散步时穿运动鞋。",
+      "level": "A1"
+    },
+    {
+      "w": "bracelet",
+      "ipa": "/ˈbreɪslət/",
+      "zh": "手链；手镯",
+      "cat": "日常生活",
+      "ex": "She gave me a silver bracelet.",
+      "tr": "她送给我一条银手链。",
+      "level": "A2"
+    },
+    {
+      "w": "razor",
+      "ipa": "/ˈreɪzɚ/",
+      "zh": "剃须刀；刮胡刀",
+      "cat": "日常生活",
+      "ex": "He uses a razor every morning.",
+      "tr": "他每天早上都用剃须刀。",
+      "level": "A2"
+    },
+    {
+      "w": "shampoo",
+      "ipa": "/ʃæmˈpuː/",
+      "zh": "洗发水；洗发液",
+      "cat": "日常生活",
+      "ex": "I need to buy some shampoo.",
+      "tr": "我需要买一些洗发水。",
+      "level": "A1"
+    },
+    {
+      "w": "out of stock",
+      "ipa": "/ˌaʊt əv ˈstɑk/",
+      "zh": "缺货；无库存",
+      "cat": "购物",
+      "ex": "The size you want is out of stock.",
+      "tr": "你想要的尺码缺货了。",
+      "level": "A2"
+    },
+    {
+      "w": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "zh": "诊所；门诊",
+      "cat": "健康",
+      "ex": "There's a clinic near my apartment.",
+      "tr": "我住的公寓附近有一家诊所。",
+      "level": "A2"
+    },
+    {
+      "w": "prescription",
+      "ipa": "/prɪˈskrɪpʃən/",
+      "zh": "处方；医生开的药方",
+      "cat": "健康",
+      "ex": "The doctor gave me a prescription for the medicine.",
+      "tr": "医生给我开了这份药物处方。",
+      "level": "B1"
+    },
+    {
+      "w": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "zh": "救护车",
+      "cat": "健康",
+      "ex": "Call an ambulance if someone is seriously injured.",
+      "tr": "如果有人严重受伤，请呼叫救护车。",
       "level": "A2"
     }
   ]
