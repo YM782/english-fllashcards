@@ -3,12 +3,12 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 721,
+    "count": 742,
     "levels": {
-      "A1": 99,
-      "A2": 169,
-      "B1": 360,
-      "B2": 30,
+      "A1": 100,
+      "A2": 176,
+      "B1": 371,
+      "B2": 32,
       "C1": 34,
       "C2": 29
     },
@@ -3137,7 +3137,17 @@
       "cat": "健康",
       "ex": "It was difficult to breathe in the smoke.",
       "tr": "在烟雾中呼吸很困难。",
-      "level": "B1"
+      "level": "B1",
+      "pos": "v.",
+      "col": [
+        "breathe deeply",
+        "breathe in",
+        "breathe out",
+        "take a deep breath"
+      ],
+      "tip": "breathe 是动词，结尾 /ð/；breath /brɛθ/ 是名词，结尾 /θ/。",
+      "ex2": "Take a moment to breathe deeply.",
+      "tr2": "花一点时间深呼吸。"
     },
     {
       "w": "breeze",
@@ -4037,7 +4047,16 @@
       "cat": "日常生活",
       "ex": "Thank you for the invitation.",
       "tr": "谢谢你的邀请。",
-      "level": "A2"
+      "level": "A2",
+      "pos": "n.",
+      "col": [
+        "accept an invitation",
+        "send an invitation",
+        "an invitation to dinner"
+      ],
+      "tip": "invite 是动词，invitation 是名词；主要重音在 -ta- /teɪ/。",
+      "ex2": "I accepted her invitation to dinner.",
+      "tr2": "我接受了她的晚餐邀请。"
     },
     {
       "w": "celebrate",
@@ -6504,6 +6523,330 @@
       "ex": "Call an ambulance if someone is seriously injured.",
       "tr": "如果有人严重受伤，请呼叫救护车。",
       "level": "A2"
+    },
+    {
+      "w": "treat",
+      "ipa": "/triːt/",
+      "zh": "对待；治疗；请客；特别的享受",
+      "cat": "日常生活",
+      "ex": "I'll treat you to lunch.",
+      "tr": "我请你吃午饭。",
+      "level": "B1",
+      "pos": "v./n.",
+      "col": [
+        "treat someone well",
+        "treat someone to lunch",
+        "a special treat"
+      ],
+      "tip": "请客用 treat someone to something；tr 连读，ee 发长音 /iː/。"
+    },
+    {
+      "w": "houseboat",
+      "ipa": "/ˈhaʊsˌboʊt/",
+      "zh": "住家船；可以居住的船屋",
+      "cat": "旅行",
+      "ex": "They live on a houseboat.",
+      "tr": "他们住在一艘住家船上。",
+      "level": "B1",
+      "pos": "n.",
+      "col": [
+        "live on a houseboat",
+        "rent a houseboat"
+      ],
+      "tip": "house + boat；house 的 ou 为 /aʊ/，boat 的 oa 为 /oʊ/。"
+    },
+    {
+      "w": "klutzy",
+      "ipa": "/ˈklʌtsi/",
+      "zh": "笨手笨脚的（非正式，美式口语）",
+      "cat": "日常交流",
+      "ex": "I'm a little klutzy in the kitchen.",
+      "tr": "我在厨房里有点笨手笨脚。",
+      "level": "B2",
+      "pos": "adj.",
+      "col": [
+        "feel klutzy",
+        "a klutzy person"
+      ],
+      "tip": "重音在首音节；中间 tz 连起来读 /ts/。近义词 clumsy。"
+    },
+    {
+      "w": "informal invitations",
+      "ipa": "/ɪnˈfɔrməl ˌɪnvəˈteɪʃənz/",
+      "zh": "非正式的邀请（复数）",
+      "cat": "社交",
+      "ex": "We send informal invitations to our friends.",
+      "tr": "我们向朋友发出非正式邀请。",
+      "level": "B1",
+      "pos": "n. phrase",
+      "col": [
+        "informal invitation",
+        "send invitations",
+        "Would you like to come?"
+      ],
+      "tip": "拼写是 informal，不是 infomal；invitations 的末尾 -s 读 /z/。"
+    },
+    {
+      "w": "could come",
+      "ipa": "/kʊd kʌm/",
+      "zh": "可以来；可能会来（视语境而定）",
+      "cat": "社交",
+      "ex": "I was hoping you could come to dinner.",
+      "tr": "我本来希望你能来吃晚饭。",
+      "level": "A2",
+      "pos": "modal + v.",
+      "col": [
+        "You could come with us.",
+        "I hope you can come."
+      ],
+      "tip": "情态动词 could 后接动词原形 come；could 中 l 不发音。"
+    },
+    {
+      "w": "tour captain",
+      "ipa": "/tʊr ˈkæptən/",
+      "zh": "游览活动的船长或负责人（具体含义取决于语境）",
+      "cat": "旅行",
+      "ex": "Our tour captain welcomed us aboard.",
+      "tr": "我们的游览船长欢迎我们登船。",
+      "level": "B1",
+      "pos": "n. phrase",
+      "col": [
+        "boat captain",
+        "tour boat captain",
+        "tour guide"
+      ],
+      "tip": "如果特指观光船船长，tour boat captain 或 captain of the tour boat 更清楚；导游是 tour guide。captain 重音在首音节。"
+    },
+    {
+      "w": "bet",
+      "ipa": "/bɛt/",
+      "zh": "打赌；赌注；料想（口语）",
+      "cat": "日常交流",
+      "ex": "I bet you'll love this place.",
+      "tr": "我敢说你会喜欢这个地方。",
+      "level": "B1",
+      "pos": "v./n.",
+      "col": [
+        "I bet...",
+        "make a bet",
+        "You bet!"
+      ],
+      "tip": "I bet... 常表示非常相信或料想，未必真的打赌；e 发 /ɛ/。"
+    },
+    {
+      "w": "rid",
+      "ipa": "/rɪd/",
+      "zh": "使摆脱；去除",
+      "cat": "日常生活",
+      "ex": "I need to get rid of some old clothes.",
+      "tr": "我需要处理掉一些旧衣服。",
+      "level": "B1",
+      "pos": "v./adj.",
+      "col": [
+        "get rid of",
+        "rid someone of something",
+        "be rid of"
+      ],
+      "tip": "最常见的搭配 get rid of 表示摆脱、清除；i 发短音 /ɪ/。"
+    },
+    {
+      "w": "downsize",
+      "ipa": "/ˈdaʊnˌsaɪz/",
+      "zh": "缩小规模；搬到较小的住房；裁减人员",
+      "cat": "日常生活",
+      "ex": "We decided to downsize and move into a smaller home.",
+      "tr": "我们决定缩减居住空间，搬到一套较小的房子里。",
+      "level": "B2",
+      "pos": "v.",
+      "col": [
+        "downsize your home",
+        "downsize a business"
+      ],
+      "tip": "down /daʊn/ + size /saɪz/；谈住房可表示搬入较小的住所。"
+    },
+    {
+      "w": "stuff",
+      "ipa": "/stʌf/",
+      "zh": "东西；物品（非正式）；塞满",
+      "cat": "日常生活",
+      "ex": "I have too much stuff in my room.",
+      "tr": "我的房间里东西太多了。",
+      "level": "A2",
+      "pos": "n./v.",
+      "col": [
+        "too much stuff",
+        "pack your stuff",
+        "stuff a bag"
+      ],
+      "tip": "表示物品时通常是不可数名词，不说 many stuffs；u 发 /ʌ/。"
+    },
+    {
+      "w": "rocks",
+      "ipa": "/rɑks/",
+      "zh": "岩石；石头（复数）；很棒（rock 的第三人称单数，口语）；摇晃",
+      "cat": "自然",
+      "ex": "We sat on the rocks by the water.",
+      "tr": "我们坐在水边的岩石上。",
+      "level": "A2",
+      "pos": "n. pl./v.",
+      "col": [
+        "on the rocks",
+        "Geology rocks!",
+        "The boat rocks."
+      ],
+      "tip": "rock + -s，末尾 /ks/；Geology rocks! 意为地质学太棒了！"
+    },
+    {
+      "w": "floating",
+      "ipa": "/ˈfloʊtɪŋ/",
+      "zh": "漂浮的；漂浮（float 的现在分词）",
+      "cat": "自然",
+      "ex": "The boat is floating on the water.",
+      "tr": "船漂浮在水面上。",
+      "level": "B1",
+      "pos": "adj./v.-ing",
+      "col": [
+        "floating on water",
+        "a floating house",
+        "float on the surface"
+      ],
+      "tip": "float 的 oa 为 /oʊ/；float + ing。"
+    },
+    {
+      "w": "sharks",
+      "ipa": "/ʃɑrks/",
+      "zh": "鲨鱼（复数）",
+      "cat": "自然",
+      "ex": "We saw two sharks at the aquarium.",
+      "tr": "我们在水族馆看到了两条鲨鱼。",
+      "level": "A2",
+      "pos": "n. pl.",
+      "col": [
+        "sharks in the ocean",
+        "a great white shark"
+      ],
+      "tip": "sh 读 /ʃ/，复数末尾 /ks/。"
+    },
+    {
+      "w": "whales",
+      "ipa": "/weɪlz/",
+      "zh": "鲸（复数）",
+      "cat": "自然",
+      "ex": "We watched whales from the boat.",
+      "tr": "我们在船上观看鲸鱼。",
+      "level": "A2",
+      "pos": "n. pl.",
+      "col": [
+        "watch whales",
+        "whale watching"
+      ],
+      "tip": "wh 在常见美式读法中读 /w/；复数 -s 读 /z/。"
+    },
+    {
+      "w": "battled",
+      "ipa": "/ˈbætəld/",
+      "zh": "战斗过；奋力对抗（battle 的过去式和过去分词）",
+      "cat": "日常交流",
+      "ex": "They battled strong winds on the way home.",
+      "tr": "他们在回家途中与强风搏斗。",
+      "level": "B1",
+      "pos": "v. past/p.p.",
+      "col": [
+        "battle strong winds",
+        "battle against difficulties"
+      ],
+      "tip": "battle → battled → battled；-ed 在这里读 /d/，不是 /ɪd/。"
+    },
+    {
+      "w": "swan",
+      "ipa": "/swɑn/",
+      "zh": "天鹅",
+      "cat": "自然",
+      "ex": "A swan was swimming across the lake.",
+      "tr": "一只天鹅正在游过湖面。",
+      "level": "A2",
+      "pos": "n.",
+      "col": [
+        "a white swan",
+        "a swan on the lake"
+      ],
+      "tip": "sw 连读，美式元音 /ɑ/；复数 swans。"
+    },
+    {
+      "w": "duck boat",
+      "ipa": "/ˈdʌk ˌboʊt/",
+      "zh": "水陆两栖观光车（也可指鸭子造型的游船，依语境而定）",
+      "cat": "旅行",
+      "ex": "We took a duck boat tour of the city.",
+      "tr": "我们乘坐水陆两栖观光车游览了这座城市。",
+      "level": "B1",
+      "pos": "n. phrase",
+      "col": [
+        "duck boat tour",
+        "ride a duck boat"
+      ],
+      "tip": "duck 的 u 发 /ʌ/；boat 的 oa 发 /oʊ/。"
+    },
+    {
+      "w": "counts",
+      "ipa": "/kaʊnts/",
+      "zh": "计数；算数；重要（count 的第三人称单数）；计数结果（复数）",
+      "cat": "日常交流",
+      "ex": "Every minute counts.",
+      "tr": "每一分钟都很重要。",
+      "level": "A2",
+      "pos": "v./n. pl.",
+      "col": [
+        "every minute counts",
+        "It counts.",
+        "count the number"
+      ],
+      "tip": "count 的 ou 发 /aʊ/，末尾 /nts/；主语为第三人称单数时用 counts。"
+    },
+    {
+      "w": "rocking",
+      "ipa": "/ˈrɑkɪŋ/",
+      "zh": "摇晃；来回摆动（rock 的现在分词）",
+      "cat": "旅行",
+      "ex": "The boat was rocking in the waves.",
+      "tr": "船在波浪中摇晃。",
+      "level": "B1",
+      "pos": "v.-ing/adj.",
+      "col": [
+        "rocking back and forth",
+        "a rocking chair"
+      ],
+      "tip": "rock + ing；-ing 的尾音是 /ŋ/。"
+    },
+    {
+      "w": "shark net",
+      "ipa": "/ˈʃɑrk ˌnɛt/",
+      "zh": "防鲨网；用于减少鲨鱼接近游泳区域风险的网具",
+      "cat": "自然",
+      "ex": "There is a shark net near the beach.",
+      "tr": "海滩附近有一道防鲨网。",
+      "level": "B1",
+      "pos": "n. phrase",
+      "col": [
+        "shark nets",
+        "install a shark net"
+      ],
+      "tip": "shark /ʃɑrk/ + net /nɛt/。"
+    },
+    {
+      "w": "orange juice",
+      "ipa": "/ˈɔrɪndʒ ˌdʒuːs/",
+      "zh": "橙汁",
+      "cat": "餐饮",
+      "ex": "I'd like a glass of orange juice, please.",
+      "tr": "请给我一杯橙汁。",
+      "level": "A1",
+      "pos": "n. phrase",
+      "col": [
+        "a glass of orange juice",
+        "fresh orange juice"
+      ],
+      "tip": "juice 通常是不可数名词；一杯用 a glass of；juice 的 j 为 /dʒ/。"
     }
   ]
 }
