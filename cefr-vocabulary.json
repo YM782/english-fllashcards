@@ -3,13 +3,13 @@
     "title": "Curated CEFR English Vocabulary",
     "description": "Curated American English vocabulary from A1 to C2, with IPA, Chinese meanings, original everyday examples and translations.",
     "license": "Original educational content curated for YM782/english-fllashcards.",
-    "count": 742,
+    "count": 744,
     "levels": {
       "A1": 100,
       "A2": 176,
       "B1": 371,
-      "B2": 32,
-      "C1": 34,
+      "B2": 33,
+      "C1": 35,
       "C2": 29
     },
     "reference": "Cambridge English B1 Preliminary and Preliminary for Schools Vocabulary List (August 2025): https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
@@ -6847,6 +6847,24 @@
         "fresh orange juice"
       ],
       "tip": "juice 通常是不可数名词；一杯用 a glass of；juice 的 j 为 /dʒ/。"
+    },
+    {
+      "w": "Catholic",
+      "ipa": "/ˈkæθəlɪk/",
+      "zh": "天主教的；天主教徒",
+      "cat": "社会",
+      "ex": "She attended a Catholic school.",
+      "tr": "她曾就读于一所天主教学校。",
+      "level": "B2"
+    },
+    {
+      "w": "Jesuit",
+      "ipa": "/ˈdʒɛzuɪt/",
+      "zh": "耶稣会会士；耶稣会的",
+      "cat": "历史",
+      "ex": "A Jesuit priest founded the school.",
+      "tr": "一位耶稣会神父创办了这所学校。",
+      "level": "C1"
     }
   ]
 }
